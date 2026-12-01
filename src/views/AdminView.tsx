@@ -64,6 +64,7 @@ export const AdminView: React.FC<AdminViewProps> = ({
 }) => {
   const [activeTab, setActiveTab] = useState<'questions' | 'games' | 'import_export'>('questions');
   const [isSyncingCloud, setIsSyncingCloud] = useState(false);
+  const [cloudError, setCloudError] = useState<string | null>(null);
 
   // Filter state for questions
   const [filterSubject, setFilterSubject] = useState<SubjectId | 'all'>('all');
@@ -233,6 +234,7 @@ export const AdminView: React.FC<AdminViewProps> = ({
     };
 
     try {
+      setCloudError(null);
       setIsSyncingCloud(true);
       await onSaveQuestion(payload);
       showToast(
@@ -241,8 +243,10 @@ export const AdminView: React.FC<AdminViewProps> = ({
           : '☁️ Đã thêm câu hỏi mới và đồng bộ công khai!'
       );
       setShowQuestionModal(false);
-    } catch {
-      showToast('❌ Lỗi khi lưu lên đám mây. Vui lòng thử lại.');
+    } catch (err: any) {
+      const msg = err?.message || 'Lỗi khi lưu câu hỏi lên đám mây.';
+      setCloudError(msg);
+      showToast('❌ Lưu lên máy chủ thất bại! Xem chi tiết lỗi phía trên.');
     } finally {
       setIsSyncingCloud(false);
     }
@@ -253,11 +257,14 @@ export const AdminView: React.FC<AdminViewProps> = ({
     if (isSyncingCloud) return;
     playClickSound();
     try {
+      setCloudError(null);
       setIsSyncingCloud(true);
       await onDeleteQuestion(id);
       showToast('☁️ Đã xóa câu hỏi và đồng bộ công khai.');
-    } catch {
-      showToast('❌ Lỗi khi xóa câu hỏi trên máy chủ.');
+    } catch (err: any) {
+      const msg = err?.message || 'Lỗi khi xóa câu hỏi trên máy chủ.';
+      setCloudError(msg);
+      showToast('❌ Xóa trên máy chủ thất bại!');
     } finally {
       setIsSyncingCloud(false);
     }
@@ -270,11 +277,14 @@ export const AdminView: React.FC<AdminViewProps> = ({
     const target = games.find((g) => g.id === gameId);
     if (!target) return;
     try {
+      setCloudError(null);
       setIsSyncingCloud(true);
       await onSaveGame({ ...target, published: !target.published });
       showToast('☁️ Đã cập nhật trạng thái xuất bản công khai!');
-    } catch {
-      showToast('❌ Không thể lưu trạng thái xuất bản lên máy chủ.');
+    } catch (err: any) {
+      const msg = err?.message || 'Không thể lưu trạng thái xuất bản lên máy chủ.';
+      setCloudError(msg);
+      showToast('❌ Không thể lưu trạng thái xuất bản lên máy chủ!');
     } finally {
       setIsSyncingCloud(false);
     }
@@ -303,12 +313,15 @@ export const AdminView: React.FC<AdminViewProps> = ({
     };
 
     try {
+      setCloudError(null);
       setIsSyncingCloud(true);
       await onSaveGame(updatedGame);
       setEditingGame(null);
       showToast(`☁️ Đã lưu và đồng bộ cấu hình trò chơi "${updatedGame.title}" cho tất cả người dùng!`);
-    } catch {
-      showToast('❌ Lỗi khi lưu cấu hình trò chơi lên máy chủ.');
+    } catch (err: any) {
+      const msg = err?.message || 'Lỗi khi lưu cấu hình trò chơi lên máy chủ.';
+      setCloudError(msg);
+      showToast('❌ Lưu cấu hình trò chơi lên máy chủ thất bại!');
     } finally {
       setIsSyncingCloud(false);
     }
@@ -410,6 +423,27 @@ export const AdminView: React.FC<AdminViewProps> = ({
         <div className="fixed top-20 right-6 z-50 bg-[#183B72] text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-2 border border-sky-400 animate-slideLeft">
           <CheckCircle2 className="w-5 h-5 text-emerald-400" />
           <span className="text-sm font-bold">{notification}</span>
+        </div>
+      )}
+
+      {/* Cloud Write Error Alert */}
+      {cloudError && (
+        <div className="bg-rose-50 border-2 border-rose-300 rounded-2xl p-4 text-left flex items-start justify-between gap-3">
+          <div className="text-xs text-rose-800 font-semibold space-y-1">
+            <div className="font-extrabold text-rose-900">
+              ❌ Không thể đồng bộ thay đổi lên máy chủ Firebase:
+            </div>
+            <p className="break-all font-mono text-[11px] bg-white/80 p-2 rounded-lg border border-rose-200">
+              {cloudError}
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setCloudError(null)}
+            className="text-rose-500 hover:text-rose-700 p-1 cursor-pointer shrink-0"
+          >
+            <X className="w-4 h-4" />
+          </button>
         </div>
       )}
 

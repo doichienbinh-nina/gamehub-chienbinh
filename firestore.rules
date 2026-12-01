@@ -29,7 +29,7 @@ service cloud.firestore {
     }
 
     function isBootstrappedOwner() {
-      return isVerifiedUser() && request.auth.token.email == 'bachsuong2712@gmail.com';
+      return isVerifiedUser() && request.auth.token.email.lower() == 'bachsuong2712@gmail.com';
     }
 
     function isAdmin() {
@@ -63,7 +63,7 @@ service cloud.firestore {
       data.engine is string && data.engine in ['quiz', 'carrot', 'caro', 'memory', 'lucky_wheel', 'rocket', 'whack_mole', 'maze'] &&
       isValidSubjectId(data.subjectId) &&
       data.subjectIds is list && data.subjectIds.size() >= 1 && data.subjectIds.size() <= 10 && data.subjectIds[0] is string &&
-      data.grades is list && data.grades.size() >= 1 && data.grades.size() <= 5 && data.grades[0] is int &&
+      data.grades is list && data.grades.size() >= 1 && data.grades.size() <= 5 && data.grades[0] is number &&
       data.curriculum is list && data.curriculum.size() <= 10 && (data.curriculum.size() == 0 || data.curriculum[0] is string) &&
       data.difficulty is string && data.difficulty in ['Dễ', 'Trung bình', 'Thử thách'] &&
       data.questionDifficultyFilter is string && data.questionDifficultyFilter in ['all', 'easy', 'medium', 'hard'] &&
@@ -109,13 +109,13 @@ service cloud.firestore {
       data.isPublic is bool && data.isPublic == true &&
       data.questionType is string && data.questionType in ['multiple_choice', 'fill_in_blank', 'matching', 'ordering'] &&
       isValidSubjectId(data.subjectId) &&
-      data.grade is int && data.grade >= 1 && data.grade <= 5 &&
+      data.grade is number && data.grade >= 1 && data.grade <= 5 &&
       data.curriculum is string && data.curriculum.size() >= 1 && data.curriculum.size() <= 120 &&
       data.topic is string && data.topic.size() >= 1 && data.topic.size() <= 250 &&
       data.difficulty is string && data.difficulty in ['easy', 'medium', 'hard'] &&
       data.question is string && data.question.size() >= 1 && data.question.size() <= 2000 &&
       data.options is list && data.options.size() <= 10 && (data.options.size() == 0 || data.options[0] is string) &&
-      data.correctIndex is int && data.correctIndex >= 0 && data.correctIndex < 10 &&
+      data.correctIndex is number && data.correctIndex >= 0 && data.correctIndex < 10 &&
       (!('blankAnswers' in data) || (data.blankAnswers is list && data.blankAnswers.size() <= 20 && (data.blankAnswers.size() == 0 || data.blankAnswers[0] is string))) &&
       (!('wordBank' in data) || (data.wordBank is list && data.wordBank.size() <= 20 && (data.wordBank.size() == 0 || data.wordBank[0] is string))) &&
       (!('matchingPairs' in data) || (data.matchingPairs is list && data.matchingPairs.size() <= 15 && (data.matchingPairs.size() == 0 || data.matchingPairs[0] is map))) &&
@@ -137,7 +137,7 @@ service cloud.firestore {
       data.keys().hasOnly(['mode', 'isPublic', 'version', 'updatedBy', 'updatedAt']) &&
       data.mode is string && data.mode in ['merge_default', 'custom_only'] &&
       data.isPublic is bool && data.isPublic == true &&
-      data.version is int && data.version >= 1 &&
+      data.version is number && data.version >= 1 &&
       data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128 &&
       data.updatedAt == request.time;
     }
