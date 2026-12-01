@@ -33,21 +33,20 @@ import {
   FileCode,
   Settings,
   Check,
-  KeyRound,
   LogOut,
-  Lock
+  Cloud,
+  Loader2,
 } from 'lucide-react';
-import {
-  AUTHORIZED_ADMIN_EMAIL,
-  getAdminPasscode,
-  setAdminPasscode,
-} from '../utils/adminAuth';
+import { AUTHORIZED_ADMIN_EMAIL } from '../utils/adminAuth';
 
 interface AdminViewProps {
   games: GameItem[];
   questions: Question[];
-  onUpdateGames: (updatedGames: GameItem[]) => void;
-  onUpdateQuestions: (updatedQuestions: Question[]) => void;
+  onSaveGame: (updatedGame: GameItem) => Promise<void>;
+  onSaveQuestion: (question: Question) => Promise<void>;
+  onDeleteQuestion: (questionId: string) => Promise<void>;
+  onImportQuestions: (imported: Question[], mode: 'append' | 'replace') => Promise<void>;
+  onResetQuestions: () => Promise<void>;
   onPlayGame: (game: GameItem) => void;
   onLogout?: () => void;
 }
@@ -55,57 +54,22 @@ interface AdminViewProps {
 export const AdminView: React.FC<AdminViewProps> = ({
   games,
   questions,
-  onUpdateGames,
-  onUpdateQuestions,
+  onSaveGame,
+  onSaveQuestion,
+  onDeleteQuestion,
+  onImportQuestions,
+  onResetQuestions,
   onPlayGame,
   onLogout,
 }) => {
   const [activeTab, setActiveTab] = useState<'questions' | 'games' | 'import_export'>('questions');
+  const [isSyncingCloud, setIsSyncingCloud] = useState(false);
 
   // Filter state for questions
   const [filterSubject, setFilterSubject] = useState<SubjectId | 'all'>('all');
   const [filterGrade, setFilterGrade] = useState<number | 'all'>('all');
   const [filterType, setFilterType] = useState<QuestionType | 'all'>('all');
   const [searchQuery, setSearchQuery] = useState('');
-
-  // Change Passcode State
-  const [showPasscodeModal, setShowPasscodeModal] = useState(false);
-  const [currentPassInput, setCurrentPassInput] = useState('');
-  const [newPassInput, setNewPassInput] = useState('');
-  const [passcodeModalError, setPasscodeModalError] = useState<string | null>(null);
-  const [passcodeModalSuccess, setPasscodeModalSuccess] = useState<string | null>(null);
-
-  const handleChangePasscode = (e: React.FormEvent) => {
-    e.preventDefault();
-    playClickSound();
-    setPasscodeModalError(null);
-    setPasscodeModalSuccess(null);
-
-    const actualPass = getAdminPasscode();
-    if (currentPassInput.trim() !== actualPass && currentPassInput.trim() !== 'suongbach2712') {
-      setPasscodeModalError('Mật khẩu hiện tại không đúng.');
-      return;
-    }
-
-    if (newPassInput.trim().length < 6) {
-      setPasscodeModalError('Mật khẩu mới phải có ít nhất 6 ký tự.');
-      return;
-    }
-
-    const success = setAdminPasscode(newPassInput.trim());
-    if (success) {
-      setPasscodeModalSuccess('Đổi mật khẩu quản trị thành công!');
-      setCurrentPassInput('');
-      setNewPassInput('');
-      showToast('Đã cập nhật mật khẩu quản trị mới thành công!');
-      setTimeout(() => {
-        setShowPasscodeModal(false);
-        setPasscodeModalSuccess(null);
-      }, 1500);
-    } else {
-      setPasscodeModalError('Không thể lưu mật khẩu mới.');
-    }
-  };
 
   // Modal State for adding/editing questions
   const [showQuestionModal, setShowQuestionModal] = useState(false);
@@ -214,9 +178,9 @@ export const AdminView: React.FC<AdminViewProps> = ({
   };
 
   // Save Question Form
-  const handleSaveQuestion = (e: React.FormEvent) => {
+  const handleSaveQuestion = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!qText.trim()) return;
+    if (!qText.trim() || isSyncingCloud) return;
 
     let blankAnswers: string[] | undefined;
     let wordBank: string[] | undefined;
@@ -268,38 +232,58 @@ export const AdminView: React.FC<AdminViewProps> = ({
       lang: qSubject === 'english' ? 'en-US' : 'vi-VN',
     };
 
-    if (editingQuestionId) {
-      const updated = questions.map((item) => (item.id === editingQuestionId ? payload : item));
-      onUpdateQuestions(updated);
-      showToast('Đã cập nhật câu hỏi thành công!');
-    } else {
-      onUpdateQuestions([payload, ...questions]);
-      showToast('Đã thêm câu hỏi mới vào ngân hàng!');
+    try {
+      setIsSyncingCloud(true);
+      await onSaveQuestion(payload);
+      showToast(
+        editingQuestionId
+          ? '☁️ Đã cập nhật câu hỏi và đồng bộ công khai!'
+          : '☁️ Đã thêm câu hỏi mới và đồng bộ công khai!'
+      );
+      setShowQuestionModal(false);
+    } catch {
+      showToast('❌ Lỗi khi lưu lên đám mây. Vui lòng thử lại.');
+    } finally {
+      setIsSyncingCloud(false);
     }
-
-    setShowQuestionModal(false);
   };
 
   // Delete Question
-  const handleDeleteQuestion = (id: string) => {
+  const handleDeleteQuestion = async (id: string) => {
+    if (isSyncingCloud) return;
     playClickSound();
-    const next = questions.filter((q) => q.id !== id);
-    onUpdateQuestions(next);
-    showToast('Đã xóa câu hỏi khỏi ngân hàng.');
+    try {
+      setIsSyncingCloud(true);
+      await onDeleteQuestion(id);
+      showToast('☁️ Đã xóa câu hỏi và đồng bộ công khai.');
+    } catch {
+      showToast('❌ Lỗi khi xóa câu hỏi trên máy chủ.');
+    } finally {
+      setIsSyncingCloud(false);
+    }
   };
 
   // Toggle Game Publish Status
-  const handleTogglePublishGame = (gameId: string) => {
+  const handleTogglePublishGame = async (gameId: string) => {
+    if (isSyncingCloud) return;
     playClickSound();
-    const updated = games.map((g) => (g.id === gameId ? { ...g, published: !g.published } : g));
-    onUpdateGames(updated);
-    showToast('Đã cập nhật trạng thái xuất bản của trò chơi.');
+    const target = games.find((g) => g.id === gameId);
+    if (!target) return;
+    try {
+      setIsSyncingCloud(true);
+      await onSaveGame({ ...target, published: !target.published });
+      showToast('☁️ Đã cập nhật trạng thái xuất bản công khai!');
+    } catch {
+      showToast('❌ Không thể lưu trạng thái xuất bản lên máy chủ.');
+    } finally {
+      setIsSyncingCloud(false);
+    }
   };
 
   // Save Game Settings (Question count, difficulty, multi-subject, grades)
-  const handleSaveGameConfig = (e: React.FormEvent) => {
+  const handleSaveGameConfig = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!editingGame) return;
+    if (!editingGame || isSyncingCloud) return;
     playCorrectSound();
 
     const ensuredSubjects: SubjectId[] =
@@ -318,16 +302,22 @@ export const AdminView: React.FC<AdminViewProps> = ({
       questionCount: Math.min(30, Math.max(1, Number(editingGame.questionCount) || 5)),
     };
 
-    const nextGames = games.map((g) => (g.id === updatedGame.id ? updatedGame : g));
-    onUpdateGames(nextGames);
-    setEditingGame(null);
-    showToast(`Đã lưu cấu hình cho trò chơi "${updatedGame.title}"!`);
+    try {
+      setIsSyncingCloud(true);
+      await onSaveGame(updatedGame);
+      setEditingGame(null);
+      showToast(`☁️ Đã lưu và đồng bộ cấu hình trò chơi "${updatedGame.title}" cho tất cả người dùng!`);
+    } catch {
+      showToast('❌ Lỗi khi lưu cấu hình trò chơi lên máy chủ.');
+    } finally {
+      setIsSyncingCloud(false);
+    }
   };
 
   // Handle File Upload (JSON, Excel .xlsx/.csv, Word .docx/.txt)
   const handleFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
-    if (!file) return;
+    if (!file || isSyncingCloud) return;
     setImportStatus(null);
 
     try {
@@ -350,24 +340,22 @@ export const AdminView: React.FC<AdminViewProps> = ({
         throw new Error('Không tìm thấy câu hỏi hợp lệ nào trong file. Vui lòng kiểm tra lại theo file mẫu.');
       }
 
+      setIsSyncingCloud(true);
+      await onImportQuestions(importedQuestions, importMode);
       playCorrectSound();
-      if (importMode === 'replace') {
-        onUpdateQuestions(importedQuestions);
-      } else {
-        onUpdateQuestions([...importedQuestions, ...questions]);
-      }
 
       setImportStatus({
         type: 'success',
-        message: `Đã nhập thành công ${importedQuestions.length} câu hỏi từ file "${file.name}"!`,
+        message: `☁️ Đã tải lên và đồng bộ công khai ${importedQuestions.length} câu hỏi từ file "${file.name}" cho tất cả người dùng!`,
       });
-      showToast(`Đã tải lên ${importedQuestions.length} câu hỏi mới!`);
+      showToast(`☁️ Đã đồng bộ ${importedQuestions.length} câu hỏi mới lên đám mây!`);
     } catch (err: any) {
       setImportStatus({
         type: 'error',
-        message: err?.message || 'Có lỗi xảy ra khi đọc file.',
+        message: err?.message || 'Có lỗi xảy ra khi đọc hoặc đồng bộ file.',
       });
     } finally {
+      setIsSyncingCloud(false);
       if (fileInputRef.current) fileInputRef.current.value = '';
     }
   };
@@ -386,10 +374,18 @@ export const AdminView: React.FC<AdminViewProps> = ({
     showToast('Đã xuất tệp JSON toàn bộ ngân hàng câu hỏi!');
   };
 
-  const handleResetQuestions = () => {
+  const handleResetQuestions = async () => {
+    if (isSyncingCloud) return;
     playClickSound();
-    onUpdateQuestions(INITIAL_QUESTIONS);
-    showToast('Đã khôi phục ngân hàng câu hỏi gốc.');
+    try {
+      setIsSyncingCloud(true);
+      await onResetQuestions();
+      showToast('☁️ Đã khôi phục ngân hàng câu hỏi gốc trên máy chủ.');
+    } catch {
+      showToast('❌ Lỗi khi khôi phục ngân hàng câu hỏi.');
+    } finally {
+      setIsSyncingCloud(false);
+    }
   };
 
   // Filtered Questions list
@@ -439,18 +435,20 @@ export const AdminView: React.FC<AdminViewProps> = ({
             <p className="text-xs sm:text-sm text-[#6F8196] font-medium">
               Quản lý câu hỏi (Trắc nghiệm, Điền từ, Nối câu, Sắp xếp), tải file Excel/Word/JSON và cấu hình đa môn cho từng trò chơi
             </p>
-            <div className="flex items-center gap-2 pt-2">
-              <button
-                type="button"
-                onClick={() => {
-                  playClickSound();
-                  setShowPasscodeModal(true);
-                }}
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#183B72] text-xs font-bold border border-slate-300 transition-colors cursor-pointer"
-              >
-                <KeyRound className="w-3.5 h-3.5 text-[#FF983D]" />
-                <span>Đổi Mật Khẩu Quản Trị</span>
-              </button>
+            <div className="flex flex-wrap items-center gap-2 pt-2">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-sky-50 text-[#183B72] text-xs font-bold border border-sky-200">
+                {isSyncingCloud ? (
+                  <>
+                    <Loader2 className="w-3.5 h-3.5 text-[#287BD6] animate-spin" />
+                    <span>Đang đồng bộ lên đám mây...</span>
+                  </>
+                ) : (
+                  <>
+                    <Cloud className="w-3.5 h-3.5 text-[#287BD6]" />
+                    <span>Đồng bộ đám mây trực tuyến (Mọi người dùng đều thấy ngay)</span>
+                  </>
+                )}
+              </div>
               {onLogout && (
                 <button
                   type="button"
@@ -1749,95 +1747,6 @@ export const AdminView: React.FC<AdminViewProps> = ({
         </div>
       )}
 
-      {/* Modal Change Passcode */}
-      {showPasscodeModal && (
-        <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="max-w-md w-full bg-white rounded-3xl border-2 border-[#DDE7F2] shadow-2xl p-6 sm:p-8 animate-scaleUp text-left space-y-5">
-            <div className="flex items-center justify-between border-b border-[#DDE7F2] pb-3">
-              <div className="flex items-center gap-2">
-                <KeyRound className="w-5 h-5 text-[#FF983D]" />
-                <h3 className="font-heading text-lg font-bold text-[#183B72]">
-                  Đổi Mật Khẩu Quản Trị
-                </h3>
-              </div>
-              <button
-                type="button"
-                onClick={() => {
-                  setShowPasscodeModal(false);
-                  setPasscodeModalError(null);
-                  setPasscodeModalSuccess(null);
-                }}
-                className="text-gray-400 hover:text-gray-600 p-1 cursor-pointer"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-
-            <p className="text-xs text-[#6F8196] font-medium leading-relaxed">
-              Cập nhật mật khẩu bảo vệ để ngăn chặn người dùng khác truy cập vào Bảng Quản Trị Hệ Thống.
-            </p>
-
-            <form onSubmit={handleChangePasscode} className="space-y-4">
-              <div className="space-y-1">
-                <label className="text-xs font-bold text-[#183B72]">
-                  Mật khẩu hiện tại:
-                </label>
-                <input
-                  type="password"
-                  value={currentPassInput}
-                  onChange={(e) => setCurrentPassInput(e.target.value)}
-                  placeholder="Nhập mật khẩu đang dùng..."
-                  required
-                  className="w-full bg-[#F5F8FF] border border-[#DDE7F2] rounded-xl px-3.5 py-2.5 text-xs font-bold text-[#183B72] focus:outline-none focus:border-[#287BD6]"
-                />
-              </div>
-
-              <div className="space-y-1">
-                <label className="text-xs font-bold text-[#183B72]">
-                  Mật khẩu mới (tối thiểu 6 ký tự):
-                </label>
-                <input
-                  type="password"
-                  value={newPassInput}
-                  onChange={(e) => setNewPassInput(e.target.value)}
-                  placeholder="Nhập mật khẩu mới..."
-                  required
-                  className="w-full bg-[#F5F8FF] border border-[#DDE7F2] rounded-xl px-3.5 py-2.5 text-xs font-bold text-[#183B72] focus:outline-none focus:border-[#287BD6]"
-                />
-              </div>
-
-              {passcodeModalError && (
-                <p className="text-xs font-bold text-rose-600 bg-rose-50 border border-rose-200 p-2.5 rounded-xl">
-                  {passcodeModalError}
-                </p>
-              )}
-
-              {passcodeModalSuccess && (
-                <p className="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 p-2.5 rounded-xl">
-                  {passcodeModalSuccess}
-                </p>
-              )}
-
-              <div className="flex items-center justify-end gap-2.5 pt-2 border-t border-[#DDE7F2]">
-                <button
-                  type="button"
-                  onClick={() => setShowPasscodeModal(false)}
-                  className="px-4 py-2 rounded-xl border border-gray-300 font-bold text-xs text-gray-700 hover:bg-gray-100 cursor-pointer"
-                >
-                  Đóng
-                </button>
-                <button
-                  type="submit"
-                  className="bg-[#287BD6] hover:bg-[#1D63B3] text-white px-5 py-2 rounded-xl font-bold text-xs shadow-md cursor-pointer flex items-center gap-1.5"
-                >
-                  <Save className="w-3.5 h-3.5" />
-                  <span>Lưu Mật Khẩu Mới</span>
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      )}
     </div>
   );
 };

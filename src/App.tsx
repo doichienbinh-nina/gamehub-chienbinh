@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { GameItem, Question, SubjectId, AchievementBadge } from './types/game';
-import { INITIAL_GAMES, INITIAL_QUESTIONS } from './data/gamesData';
+import { INITIAL_GAMES } from './data/gamesData';
 import {
   ACHIEVEMENT_BADGES,
   loadUnlockedBadges,
@@ -17,7 +17,24 @@ import { PlayGameView } from './views/PlayGameView';
 import { AdminView } from './views/AdminView';
 import { AboutView } from './views/AboutView';
 import { AdminLoginGate } from './components/AdminLoginGate';
-import { isAdminAuthenticated, logoutAdmin } from './utils/adminAuth';
+import {
+  isAdminAuthenticated,
+  logoutAdmin,
+  subscribeToAdminAuth,
+} from './utils/adminAuth';
+import {
+  BankSyncMode,
+  CloudQuestionDoc,
+  subscribeToGames,
+  subscribeToBankState,
+  subscribeToCustomQuestions,
+  mergeQuestionBank,
+  saveGameToCloud,
+  saveQuestionToCloud,
+  deleteQuestionFromCloud,
+  importQuestionsToCloud,
+  resetQuestionsInCloud,
+} from './services/firestoreSync';
 import { playClickSound, playVictorySound } from './utils/audio';
 
 export default function App() {
@@ -27,8 +44,8 @@ export default function App() {
   >('home');
   const [selectedGame, setSelectedGame] = useState<GameItem | null>(null);
 
-  // Admin authentication state (Only bachsuong2712@gmail.com has access)
-  const [isAdminLoggedIn, setIsAdminLoggedIn] = useState(isAdminAuthenticated());
+  // Firebase Auth Owner state (Strictly verified Google account of Owner)
+  const [isAdminLoggedIn, setIsAdminLoggedIn] = useState<boolean>(isAdminAuthenticated());
 
   // Selected grade, subject, topic & difficulty when launching a game
   const [playGrade, setPlayGrade] = useState<number | null>(null);
@@ -44,12 +61,12 @@ export default function App() {
   // Modal state for Achievement Badges
   const [showBadgesModal, setShowBadgesModal] = useState(false);
 
-  // LocalStorage persisted Achievement Badges
+  // LocalStorage persisted Achievement Badges (per-student local progress)
   const [unlockedBadges, setUnlockedBadges] = useState<Record<string, string>>(() =>
     loadUnlockedBadges()
   );
 
-  // Local storage persisted favorites
+  // Local storage persisted favorites (per-student local favorites)
   const [favorites, setFavorites] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem('gamehub_favorites');
@@ -59,31 +76,50 @@ export default function App() {
     }
   });
 
-  // Local storage persisted custom games (v8 with Toán 2, Tin học 3, Tiếng Anh 4, Lịch sử & Địa lí 4)
-  const [games, setGames] = useState<GameItem[]>(() => {
-    try {
-      localStorage.removeItem('gamehub_games_v6');
-      localStorage.removeItem('gamehub_games_v7');
-      const saved = localStorage.getItem('gamehub_games_v8');
-      return saved ? JSON.parse(saved) : INITIAL_GAMES;
-    } catch {
-      return INITIAL_GAMES;
-    }
-  });
+  // Live Cloud-Synced Games & Questions from Firestore
+  const [games, setGames] = useState<GameItem[]>(INITIAL_GAMES);
+  const [bankSyncMode, setBankSyncMode] = useState<BankSyncMode>('merge_default');
+  const [cloudQuestionDocs, setCloudQuestionDocs] = useState<CloudQuestionDoc[]>([]);
 
-  // Local storage persisted questions (v4 with 1,105 standardized questions including Toán 2)
-  const [questions, setQuestions] = useState<Question[]>(() => {
-    try {
-      localStorage.removeItem('gamehub_questions_v2');
-      localStorage.removeItem('gamehub_questions_v3');
-      const saved = localStorage.getItem('gamehub_questions_v4');
-      return saved ? JSON.parse(saved) : INITIAL_QUESTIONS;
-    } catch {
-      return INITIAL_QUESTIONS;
-    }
-  });
+  const questions = useMemo<Question[]>(
+    () => mergeQuestionBank(bankSyncMode, cloudQuestionDocs),
+    [bankSyncMode, cloudQuestionDocs]
+  );
 
-  // Save favorites
+  // Subscribe to Firebase Auth state changes
+  useEffect(() => {
+    const unsub = subscribeToAdminAuth((isOwner) => {
+      setIsAdminLoggedIn(isOwner);
+    });
+    return () => unsub();
+  }, []);
+
+  // Subscribe in real time to Firestore collections so ALL visitors see admin updates instantly
+  useEffect(() => {
+    const unsubGames = subscribeToGames((liveGames) => {
+      setGames(liveGames);
+      setSelectedGame((prev) => {
+        if (!prev) return prev;
+        return liveGames.find((g) => g.id === prev.id) || prev;
+      });
+    });
+
+    const unsubBankState = subscribeToBankState((mode) => {
+      setBankSyncMode(mode);
+    });
+
+    const unsubQuestions = subscribeToCustomQuestions((docs) => {
+      setCloudQuestionDocs(docs);
+    });
+
+    return () => {
+      unsubGames();
+      unsubBankState();
+      unsubQuestions();
+    };
+  }, []);
+
+  // Save favorites locally
   useEffect(() => {
     try {
       localStorage.setItem('gamehub_favorites', JSON.stringify(favorites));
@@ -114,28 +150,30 @@ export default function App() {
     });
   };
 
-  // Save games
-  const handleUpdateGames = (updated: GameItem[]) => {
-    setGames(updated);
-    if (selectedGame) {
-      const refreshed = updated.find((g) => g.id === selectedGame.id);
-      if (refreshed) setSelectedGame(refreshed);
-    }
-    try {
-      localStorage.setItem('gamehub_games_v8', JSON.stringify(updated));
-    } catch {
-      // ignore
-    }
+  // Cloud Admin Mutations (Firestore -> Real-time sync for all users)
+  const handleSaveGame = async (updatedGame: GameItem) => {
+    await saveGameToCloud(updatedGame);
   };
 
-  // Save questions
-  const handleUpdateQuestions = (updated: Question[]) => {
-    setQuestions(updated);
-    try {
-      localStorage.setItem('gamehub_questions_v4', JSON.stringify(updated));
-    } catch {
-      // ignore
-    }
+  const handleSaveQuestion = async (question: Question) => {
+    await saveQuestionToCloud(question);
+  };
+
+  const handleDeleteQuestion = async (questionId: string) => {
+    await deleteQuestionFromCloud(questionId);
+  };
+
+  const handleImportQuestions = async (
+    importedQuestions: Question[],
+    mode: 'append' | 'replace'
+  ) => {
+    const existingCloudIds = cloudQuestionDocs.map((d) => d.id);
+    await importQuestionsToCloud(importedQuestions, mode, existingCloudIds);
+  };
+
+  const handleResetQuestions = async () => {
+    const existingCloudIds = cloudQuestionDocs.map((d) => d.id);
+    await resetQuestionsInCloud(existingCloudIds);
   };
 
   // Toggle favorite
@@ -199,8 +237,8 @@ export default function App() {
         totalBadgeCount={ACHIEVEMENT_BADGES.length}
         onOpenBadgesModal={() => setShowBadgesModal(true)}
         isAdminLoggedIn={isAdminLoggedIn}
-        onAdminLogout={() => {
-          logoutAdmin();
+        onAdminLogout={async () => {
+          await logoutAdmin();
           setIsAdminLoggedIn(false);
           if (currentView === 'admin') {
             handleNavigate('home');
@@ -298,16 +336,19 @@ export default function App() {
           />
         )}
 
-        {currentView === 'admin' && (
-          isAdminLoggedIn ? (
+        {currentView === 'admin' &&
+          (isAdminLoggedIn ? (
             <AdminView
               games={games}
               questions={questions}
-              onUpdateGames={handleUpdateGames}
-              onUpdateQuestions={handleUpdateQuestions}
+              onSaveGame={handleSaveGame}
+              onSaveQuestion={handleSaveQuestion}
+              onDeleteQuestion={handleDeleteQuestion}
+              onImportQuestions={handleImportQuestions}
+              onResetQuestions={handleResetQuestions}
               onPlayGame={(g) => handlePlayGame(g)}
-              onLogout={() => {
-                logoutAdmin();
+              onLogout={async () => {
+                await logoutAdmin();
                 setIsAdminLoggedIn(false);
                 handleNavigate('home');
               }}
@@ -317,8 +358,7 @@ export default function App() {
               onLoginSuccess={() => setIsAdminLoggedIn(true)}
               onBackToHome={() => handleNavigate('home')}
             />
-          )
-        )}
+          ))}
 
         {currentView === 'about' && (
           <AboutView

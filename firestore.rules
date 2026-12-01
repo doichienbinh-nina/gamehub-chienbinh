@@ -1,0 +1,221 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ================= GLOBAL SAFETY NET (DEFAULT DENY) =================
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ================= GLOBAL HARDENED PRIMITIVES =================
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedOwner() {
+      return isVerifiedUser() && request.auth.token.email == 'bachsuong2712@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedOwner() ||
+        (isVerifiedUser() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    function isValidSubjectId(s) {
+      return s is string && s in ['english', 'math', 'science', 'vietnamese', 'history_geo', 'stem_it', 'lich_su_dia_li', 'tin_hoc'];
+    }
+
+    function isValidGameConfig(data, docId) {
+      return data.keys().hasAll([
+        'id', 'slug', 'title', 'subtitle', 'thumbnail', 'engine', 'subjectId',
+        'subjectIds', 'grades', 'curriculum', 'difficulty', 'questionDifficultyFilter',
+        'gameType', 'durationMinutes', 'questionCount', 'learningObjectives',
+        'rules', 'published', 'playCount', 'isPublic', 'updatedBy', 'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'id', 'slug', 'title', 'subtitle', 'thumbnail', 'engine', 'subjectId',
+        'subjectIds', 'grades', 'curriculum', 'difficulty', 'questionDifficultyFilter',
+        'gameType', 'durationMinutes', 'questionCount', 'learningObjectives',
+        'rules', 'featured', 'isNew', 'published', 'playCount', 'isPublic',
+        'updatedBy', 'updatedAt'
+      ]) &&
+      data.id is string && data.id == docId && isValidId(data.id) &&
+      data.slug is string && data.slug.size() >= 1 && data.slug.size() <= 128 &&
+      data.title is string && data.title.size() >= 1 && data.title.size() <= 200 &&
+      data.subtitle is string && data.subtitle.size() <= 500 &&
+      data.thumbnail is string && data.thumbnail.size() <= 500 &&
+      data.engine is string && data.engine in ['quiz', 'carrot', 'caro', 'memory', 'lucky_wheel', 'rocket', 'whack_mole', 'maze'] &&
+      isValidSubjectId(data.subjectId) &&
+      data.subjectIds is list && data.subjectIds.size() >= 1 && data.subjectIds.size() <= 10 && data.subjectIds[0] is string &&
+      data.grades is list && data.grades.size() >= 1 && data.grades.size() <= 5 && data.grades[0] is int &&
+      data.curriculum is list && data.curriculum.size() <= 10 && (data.curriculum.size() == 0 || data.curriculum[0] is string) &&
+      data.difficulty is string && data.difficulty in ['Dễ', 'Trung bình', 'Thử thách'] &&
+      data.questionDifficultyFilter is string && data.questionDifficultyFilter in ['all', 'easy', 'medium', 'hard'] &&
+      data.gameType is string && data.gameType in ['Cá nhân', 'Đấu đối kháng', 'Tốc độ'] &&
+      data.durationMinutes is number && data.durationMinutes >= 1 && data.durationMinutes <= 120 &&
+      data.questionCount is number && data.questionCount >= 1 && data.questionCount <= 50 &&
+      data.learningObjectives is list && data.learningObjectives.size() <= 15 && (data.learningObjectives.size() == 0 || data.learningObjectives[0] is string) &&
+      data.rules is list && data.rules.size() <= 15 && (data.rules.size() == 0 || data.rules[0] is string) &&
+      (!('featured' in data) || data.featured is bool) &&
+      (!('isNew' in data) || data.isNew is bool) &&
+      data.published is bool &&
+      data.playCount is number && data.playCount >= 0 &&
+      data.isPublic is bool && data.isPublic == true &&
+      data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128 &&
+      data.updatedAt == request.time;
+    }
+
+    function isValidQuestionTombstone(data, docId) {
+      return data.keys().hasAll(['id', 'isDeleted', 'isPublic', 'updatedBy', 'updatedAt']) &&
+      data.keys().hasOnly(['id', 'isDeleted', 'isPublic', 'updatedBy', 'updatedAt']) &&
+      data.id is string && data.id == docId && isValidId(data.id) &&
+      data.isDeleted is bool && data.isDeleted == true &&
+      data.isPublic is bool && data.isPublic == true &&
+      data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128 &&
+      data.updatedAt == request.time;
+    }
+
+    function isValidActiveQuestion(data, docId) {
+      return data.keys().hasAll([
+        'id', 'isDeleted', 'isPublic', 'questionType', 'subjectId', 'grade',
+        'curriculum', 'topic', 'difficulty', 'question', 'options',
+        'correctIndex', 'explanation', 'lang', 'updatedBy', 'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'id', 'isDeleted', 'isPublic', 'questionType', 'subjectId', 'grade',
+        'curriculum', 'topic', 'difficulty', 'question', 'options',
+        'correctIndex', 'blankAnswers', 'wordBank', 'matchingPairs',
+        'orderingItems', 'explanation', 'hint', 'pronounceText', 'lang',
+        'updatedBy', 'updatedAt'
+      ]) &&
+      data.id is string && data.id == docId && isValidId(data.id) &&
+      data.isDeleted is bool && data.isDeleted == false &&
+      data.isPublic is bool && data.isPublic == true &&
+      data.questionType is string && data.questionType in ['multiple_choice', 'fill_in_blank', 'matching', 'ordering'] &&
+      isValidSubjectId(data.subjectId) &&
+      data.grade is int && data.grade >= 1 && data.grade <= 5 &&
+      data.curriculum is string && data.curriculum.size() >= 1 && data.curriculum.size() <= 120 &&
+      data.topic is string && data.topic.size() >= 1 && data.topic.size() <= 250 &&
+      data.difficulty is string && data.difficulty in ['easy', 'medium', 'hard'] &&
+      data.question is string && data.question.size() >= 1 && data.question.size() <= 2000 &&
+      data.options is list && data.options.size() <= 10 && (data.options.size() == 0 || data.options[0] is string) &&
+      data.correctIndex is int && data.correctIndex >= 0 && data.correctIndex < 10 &&
+      (!('blankAnswers' in data) || (data.blankAnswers is list && data.blankAnswers.size() <= 20 && (data.blankAnswers.size() == 0 || data.blankAnswers[0] is string))) &&
+      (!('wordBank' in data) || (data.wordBank is list && data.wordBank.size() <= 20 && (data.wordBank.size() == 0 || data.wordBank[0] is string))) &&
+      (!('matchingPairs' in data) || (data.matchingPairs is list && data.matchingPairs.size() <= 15 && (data.matchingPairs.size() == 0 || data.matchingPairs[0] is map))) &&
+      (!('orderingItems' in data) || (data.orderingItems is list && data.orderingItems.size() <= 15 && (data.orderingItems.size() == 0 || data.orderingItems[0] is string))) &&
+      data.explanation is string && data.explanation.size() <= 3000 &&
+      (!('hint' in data) || (data.hint is string && data.hint.size() <= 1000)) &&
+      (!('pronounceText' in data) || (data.pronounceText is string && data.pronounceText.size() <= 500)) &&
+      data.lang is string && data.lang in ['en-US', 'vi-VN'] &&
+      data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128 &&
+      data.updatedAt == request.time;
+    }
+
+    function isValidCustomQuestion(data, docId) {
+      return isValidQuestionTombstone(data, docId) || isValidActiveQuestion(data, docId);
+    }
+
+    function isValidBankStateConfig(data) {
+      return data.keys().hasAll(['mode', 'isPublic', 'version', 'updatedBy', 'updatedAt']) &&
+      data.keys().hasOnly(['mode', 'isPublic', 'version', 'updatedBy', 'updatedAt']) &&
+      data.mode is string && data.mode in ['merge_default', 'custom_only'] &&
+      data.isPublic is bool && data.isPublic == true &&
+      data.version is int && data.version >= 1 &&
+      data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128 &&
+      data.updatedAt == request.time;
+    }
+
+    function isValidAdminRole(data, docId) {
+      return data.keys().hasAll(['uid', 'role', 'createdAt']) &&
+      data.keys().hasOnly(['uid', 'role', 'createdAt']) &&
+      data.uid is string && data.uid == docId && isValidId(data.uid) &&
+      data.role is string && data.role == 'admin' &&
+      data.createdAt == request.time;
+    }
+
+    // ================= GAMES CATALOG COLLECTION =================
+    match /games/{gameId} {
+      allow get: if isValidId(gameId) && ((resource != null && existing().isPublic == true) || isAdmin());
+      allow list: if resource.data.isPublic == true || isBootstrappedOwner();
+      allow create: if isSignedIn() && isValidId(gameId) && isValidGameConfig(incoming(), gameId) && isAdmin();
+      allow update: if isSignedIn() && isValidId(gameId) && isValidGameConfig(incoming(), gameId) &&
+        incoming().id == existing().id &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'slug', 'title', 'subtitle', 'thumbnail', 'engine', 'subjectId',
+            'subjectIds', 'grades', 'curriculum', 'difficulty', 'questionDifficultyFilter',
+            'gameType', 'durationMinutes', 'questionCount', 'learningObjectives',
+            'rules', 'featured', 'isNew', 'published', 'playCount', 'isPublic',
+            'updatedBy', 'updatedAt'
+          ])
+        );
+      allow delete: if isSignedIn() && isValidId(gameId) && isAdmin();
+    }
+
+    // ================= CUSTOM QUESTIONS & OVERRIDES COLLECTION =================
+    match /custom_questions/{questionId} {
+      allow get: if isValidId(questionId) && ((resource != null && existing().isPublic == true) || isAdmin());
+      allow list: if resource.data.isPublic == true || isBootstrappedOwner();
+      allow create: if isSignedIn() && isValidId(questionId) && isValidCustomQuestion(incoming(), questionId) && isAdmin();
+      allow update: if isSignedIn() && isValidId(questionId) && isValidCustomQuestion(incoming(), questionId) &&
+        incoming().id == existing().id &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'isDeleted', 'isPublic', 'questionType', 'subjectId', 'grade',
+            'curriculum', 'topic', 'difficulty', 'question', 'options',
+            'correctIndex', 'blankAnswers', 'wordBank', 'matchingPairs',
+            'orderingItems', 'explanation', 'hint', 'pronounceText', 'lang',
+            'updatedBy', 'updatedAt'
+          ])
+        );
+      allow delete: if isSignedIn() && isValidId(questionId) && isAdmin();
+    }
+
+    // ================= APP CONFIG COLLECTION (e.g. bank_state) =================
+    match /app_config/{configId} {
+      allow get: if isValidId(configId) && (
+        (resource == null && configId == 'bank_state') ||
+        (resource != null && existing().isPublic == true) ||
+        isAdmin()
+      );
+      allow list: if resource.data.isPublic == true || isBootstrappedOwner();
+      allow create: if isSignedIn() && isValidId(configId) && configId == 'bank_state' && isValidBankStateConfig(incoming()) && isAdmin();
+      allow update: if isSignedIn() && isValidId(configId) && configId == 'bank_state' && isValidBankStateConfig(incoming()) &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'mode', 'isPublic', 'version', 'updatedBy', 'updatedAt'
+          ])
+        );
+      allow delete: if isSignedIn() && isValidId(configId) && isAdmin();
+    }
+
+    // ================= ADMINS COLLECTION (STRICTLY OWNER ONLY) =================
+    match /admins/{adminUid} {
+      allow get: if isSignedIn() && isValidId(adminUid) && (request.auth.uid == adminUid || isBootstrappedOwner());
+      allow list: if isBootstrappedOwner();
+      allow create: if isSignedIn() && isValidId(adminUid) && isValidAdminRole(incoming(), adminUid) && isBootstrappedOwner();
+      allow update: if false;
+      allow delete: if isSignedIn() && isValidId(adminUid) && isBootstrappedOwner();
+    }
+  }
+}

@@ -1,21 +1,13 @@
 import React, { useState } from 'react';
-import { ASSETS } from '../data/assets';
-import {
-  AUTHORIZED_ADMIN_EMAIL,
-  loginAdmin,
-} from '../utils/adminAuth';
+import { signInAdminWithGoogle } from '../utils/adminAuth';
 import { playClickSound, playVictorySound } from '../utils/audio';
 import {
   Shield,
   Lock,
-  KeyRound,
   AlertCircle,
-  Eye,
-  EyeOff,
-  CheckCircle2,
   ArrowLeft,
-  Mail,
-  UserCheck,
+  Cloud,
+  Loader2,
 } from 'lucide-react';
 
 interface AdminLoginGateProps {
@@ -27,34 +19,23 @@ export const AdminLoginGate: React.FC<AdminLoginGateProps> = ({
   onLoginSuccess,
   onBackToHome,
 }) => {
-  const [email, setEmail] = useState('');
-  const [passcode, setPasscode] = useState('');
-  const [showPasscode, setShowPasscode] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
+  const handleGoogleSignIn = async () => {
     playClickSound();
     setIsLoading(true);
     setErrorMessage(null);
 
-    setTimeout(() => {
-      const res = loginAdmin(email, passcode);
-      setIsLoading(false);
-      if (res.success) {
-        playVictorySound();
-        onLoginSuccess();
-      } else {
-        setErrorMessage(res.error || 'Đăng nhập không thành công.');
-      }
-    }, 250);
-  };
+    const res = await signInAdminWithGoogle();
+    setIsLoading(false);
 
-  const handleUseOwnerEmail = () => {
-    playClickSound();
-    setEmail(AUTHORIZED_ADMIN_EMAIL);
-    setErrorMessage(null);
+    if (res.success) {
+      playVictorySound();
+      onLoginSuccess();
+    } else {
+      setErrorMessage(res.error || 'Đăng nhập không thành công.');
+    }
   };
 
   return (
@@ -73,11 +54,11 @@ export const AdminLoginGate: React.FC<AdminLoginGateProps> = ({
             Xác Thực Quyền Quản Trị Viên
           </h2>
           <p className="text-xs sm:text-sm text-sky-100/90 mt-1.5 max-w-md mx-auto font-medium">
-            Hệ thống GameHub Chiến Binh đã xuất bản công khai. Khu vực này chỉ dành riêng cho Chủ sở hữu hệ thống.
+            Khu vực này chỉ dành riêng cho Chủ sở hữu. Người dùng khác không được truy cập.
           </p>
         </div>
 
-        {/* Notice Box for Public Users */}
+        {/* Body */}
         <div className="p-6 sm:p-8 space-y-6">
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex items-start gap-3 text-left">
             <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
@@ -86,124 +67,71 @@ export const AdminLoginGate: React.FC<AdminLoginGateProps> = ({
             </div>
           </div>
 
-          {/* Form */}
-          <form onSubmit={handleSubmit} className="space-y-4 text-left">
-            {/* Email Field */}
-            <div className="space-y-1.5">
-              <div className="flex items-center justify-between">
-                <label className="text-xs font-bold text-[#183B72] flex items-center gap-1.5">
-                  <Mail className="w-4 h-4 text-[#287BD6]" />
-                  <span>Email Quản Trị Viên (Chủ sở hữu):</span>
-                </label>
-                <button
-                  type="button"
-                  onClick={handleUseOwnerEmail}
-                  className="text-[11px] font-bold text-[#287BD6] hover:underline cursor-pointer"
-                >
-                  Điền email của tôi
-                </button>
-              </div>
-              <div className="relative">
-                <input
-                  type="email"
-                  value={email}
-                  onChange={(e) => {
-                    setEmail(e.target.value);
-                    if (errorMessage) setErrorMessage(null);
-                  }}
-                  placeholder="Nhập email quản trị viên..."
-                  required
-                  className="w-full bg-[#F5F8FF] border border-[#DDE7F2] rounded-xl px-4 py-3 text-sm font-bold text-[#183B72] focus:outline-none focus:border-[#287BD6] focus:bg-white transition-all"
-                />
-                <div className="absolute right-3.5 top-1/2 -translate-y-1/2">
-                  {email.trim().length > 0 &&
-                    (email.trim().toLowerCase() === AUTHORIZED_ADMIN_EMAIL.toLowerCase() ? (
-                      <span
-                        title="Tài khoản Chủ sở hữu hợp lệ"
-                        className="flex items-center text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200"
-                      >
-                        <UserCheck className="w-3.5 h-3.5 mr-1" />
-                        Chủ sở hữu
-                      </span>
-                    ) : (
-                      <span
-                        title="Không phải tài khoản quản trị"
-                        className="flex items-center text-xs font-bold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-md border border-rose-200"
-                      >
-                        Người dùng khác
-                      </span>
-                    ))}
-                </div>
-              </div>
+          <div className="bg-sky-50/70 border border-sky-200 rounded-2xl p-4 flex items-start gap-3 text-left">
+            <Cloud className="w-5 h-5 text-[#287BD6] shrink-0 mt-0.5" />
+            <div className="text-xs text-[#183B72] leading-relaxed font-medium">
+              <strong>Đồng bộ dữ liệu đám mây trực tuyến:</strong> Sau khi xác thực bằng tài khoản Google của Chủ sở hữu, mọi chỉnh sửa trò chơi và câu hỏi sẽ được lưu trực tuyến và cập nhật ngay cho tất cả người dùng.
             </div>
+          </div>
 
-            {/* Passcode Field */}
-            <div className="space-y-1.5">
-              <label className="text-xs font-bold text-[#183B72] flex items-center gap-1.5">
-                <KeyRound className="w-4 h-4 text-[#FF983D]" />
-                <span>Mật khẩu Quản trị hệ thống:</span>
-              </label>
-              <div className="relative">
-                <input
-                  type={showPasscode ? 'text' : 'password'}
-                  value={passcode}
-                  onChange={(e) => {
-                    setPasscode(e.target.value);
-                    if (errorMessage) setErrorMessage(null);
-                  }}
-                  placeholder="Nhập mật khẩu quản trị..."
-                  required
-                  className="w-full bg-[#F5F8FF] border border-[#DDE7F2] rounded-xl px-4 py-3 text-sm font-bold text-[#183B72] focus:outline-none focus:border-[#287BD6] focus:bg-white transition-all pr-12 tracking-wider"
-                />
-                <button
-                  type="button"
-                  onClick={() => setShowPasscode(!showPasscode)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#183B72] p-1 cursor-pointer"
-                  title={showPasscode ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
-                >
-                  {showPasscode ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-                </button>
-              </div>
+          {/* Error Notification */}
+          {errorMessage && (
+            <div className="bg-rose-50 border border-rose-200 text-rose-700 px-4 py-3 rounded-xl text-xs font-bold flex items-start gap-2 text-left animate-shake">
+              <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+              <span>{errorMessage}</span>
             </div>
+          )}
 
-            {/* Error Notification */}
-            {errorMessage && (
-              <div className="bg-rose-50 border border-rose-200 text-rose-700 px-4 py-3 rounded-xl text-xs font-bold flex items-start gap-2 animate-shake">
-                <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
-                <span>{errorMessage}</span>
-              </div>
-            )}
+          {/* Actions */}
+          <div className="pt-1 space-y-3">
+            <button
+              type="button"
+              disabled={isLoading}
+              onClick={handleGoogleSignIn}
+              className="w-full bg-[#287BD6] hover:bg-[#1D63B3] disabled:opacity-60 text-white py-3.5 px-6 rounded-xl font-extrabold text-sm shadow-md transition-transform active:scale-95 cursor-pointer flex items-center justify-center gap-2.5 btn-3d"
+            >
+              {isLoading ? (
+                <>
+                  <Loader2 className="w-4 h-4 animate-spin" />
+                  <span>Đang xác thực tài khoản Google...</span>
+                </>
+              ) : (
+                <>
+                  <svg className="w-5 h-5 bg-white rounded-full p-0.5 shrink-0" viewBox="0 0 24 24">
+                    <path
+                      fill="#4285F4"
+                      d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"
+                    />
+                    <path
+                      fill="#34A853"
+                      d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"
+                    />
+                    <path
+                      fill="#FBBC05"
+                      d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 000 10.76l3.98-3.09z"
+                    />
+                    <path
+                      fill="#EA4335"
+                      d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"
+                    />
+                  </svg>
+                  <span>Đăng Nhập Google Để Mở Khóa Quản Trị</span>
+                </>
+              )}
+            </button>
 
-            {/* Actions */}
-            <div className="pt-2 space-y-3">
-              <button
-                type="submit"
-                disabled={isLoading}
-                className="w-full bg-[#287BD6] hover:bg-[#1D63B3] disabled:opacity-60 text-white py-3.5 px-6 rounded-xl font-extrabold text-sm shadow-md transition-transform active:scale-95 cursor-pointer flex items-center justify-center gap-2 btn-3d"
-              >
-                {isLoading ? (
-                  <span>Đang xác thực bảo mật...</span>
-                ) : (
-                  <>
-                    <CheckCircle2 className="w-4 h-4 text-emerald-300" />
-                    <span>Mở Khóa Bảng Quản Trị</span>
-                  </>
-                )}
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  playClickSound();
-                  onBackToHome();
-                }}
-                className="w-full bg-[#F5F8FF] hover:bg-[#EEF6FF] text-[#183B72] py-3 px-6 rounded-xl font-bold text-xs border border-[#DDE7F2] transition-colors cursor-pointer flex items-center justify-center gap-2"
-              >
-                <ArrowLeft className="w-4 h-4" />
-                <span>Quay về Thư Viện Trò Chơi (Dành cho học sinh & người dùng)</span>
-              </button>
-            </div>
-          </form>
+            <button
+              type="button"
+              onClick={() => {
+                playClickSound();
+                onBackToHome();
+              }}
+              className="w-full bg-[#F5F8FF] hover:bg-[#EEF6FF] text-[#183B72] py-3 px-6 rounded-xl font-bold text-xs border border-[#DDE7F2] transition-colors cursor-pointer flex items-center justify-center gap-2"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              <span>Quay về Thư Viện Trò Chơi (Dành cho học sinh & người dùng)</span>
+            </button>
+          </div>
 
           {/* Footer watermark */}
           <div className="pt-2 border-t border-[#DDE7F2] text-center text-xs text-[#6F8196] font-semibold flex items-center justify-center gap-2">

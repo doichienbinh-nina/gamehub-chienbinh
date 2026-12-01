@@ -1,0 +1,327 @@
+{
+  "entities": {
+    "GameConfig": {
+      "title": "GameConfig",
+      "description": "Configuration and publication state of a learning game in GameHub Chiến Binh.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique identifier of the game."
+        },
+        "slug": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "URL-friendly slug."
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Display title of the game."
+        },
+        "subtitle": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Short description of the game."
+        },
+        "thumbnail": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Path to thumbnail asset."
+        },
+        "engine": {
+          "type": "string",
+          "enum": ["quiz", "carrot", "caro", "memory", "lucky_wheel", "rocket", "whack_mole", "maze"],
+          "description": "Game engine type."
+        },
+        "subjectId": {
+          "type": "string",
+          "enum": ["english", "math", "science", "vietnamese", "history_geo", "stem_it", "lich_su_dia_li", "tin_hoc"],
+          "description": "Primary subject ID."
+        },
+        "subjectIds": {
+          "type": "array",
+          "description": "Supported subject IDs (max 10)."
+        },
+        "grades": {
+          "type": "array",
+          "description": "Supported grade numbers 1-5 (max 5)."
+        },
+        "curriculum": {
+          "type": "array",
+          "description": "Supported curricula (max 10)."
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["Dễ", "Trung bình", "Thử thách"],
+          "description": "Game difficulty label."
+        },
+        "questionDifficultyFilter": {
+          "type": "string",
+          "enum": ["all", "easy", "medium", "hard"],
+          "description": "Default difficulty filter for questions."
+        },
+        "gameType": {
+          "type": "string",
+          "enum": ["Cá nhân", "Đấu đối kháng", "Tốc độ"],
+          "description": "Gameplay mode label."
+        },
+        "durationMinutes": {
+          "type": "number",
+          "description": "Estimated play duration in minutes."
+        },
+        "questionCount": {
+          "type": "number",
+          "description": "Number of questions per round (1-30)."
+        },
+        "learningObjectives": {
+          "type": "array",
+          "description": "Learning objectives (max 15)."
+        },
+        "rules": {
+          "type": "array",
+          "description": "Game rules (max 15)."
+        },
+        "featured": {
+          "type": "boolean",
+          "description": "Whether the game is featured."
+        },
+        "isNew": {
+          "type": "boolean",
+          "description": "Whether the game shows a new badge."
+        },
+        "published": {
+          "type": "boolean",
+          "description": "Whether the game is visible to public students."
+        },
+        "playCount": {
+          "type": "number",
+          "description": "Display play count."
+        },
+        "isPublic": {
+          "type": "boolean",
+          "description": "Catalog visibility marker (always true, contains no PII)."
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "UID of the admin who last updated this game."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "title",
+        "subtitle",
+        "thumbnail",
+        "engine",
+        "subjectId",
+        "subjectIds",
+        "grades",
+        "curriculum",
+        "difficulty",
+        "questionDifficultyFilter",
+        "gameType",
+        "durationMinutes",
+        "questionCount",
+        "learningObjectives",
+        "rules",
+        "published",
+        "playCount",
+        "isPublic",
+        "updatedBy",
+        "updatedAt"
+      ]
+    },
+    "CustomQuestion": {
+      "title": "CustomQuestion",
+      "description": "An admin-created, edited, imported, or tombstoned question synced globally.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique question identifier."
+        },
+        "isDeleted": {
+          "type": "boolean",
+          "description": "True if this document marks a deleted default question."
+        },
+        "isPublic": {
+          "type": "boolean",
+          "description": "Catalog visibility marker (always true, contains no PII)."
+        },
+        "questionType": {
+          "type": "string",
+          "enum": ["multiple_choice", "fill_in_blank", "matching", "ordering"],
+          "description": "Type of question."
+        },
+        "subjectId": {
+          "type": "string",
+          "enum": ["english", "math", "science", "vietnamese", "history_geo", "stem_it", "lich_su_dia_li", "tin_hoc"],
+          "description": "Subject ID."
+        },
+        "grade": {
+          "type": "number",
+          "description": "Primary grade level (1-5)."
+        },
+        "curriculum": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Curriculum name."
+        },
+        "topic": {
+          "type": "string",
+          "maxLength": 250,
+          "description": "Lesson or unit name."
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["easy", "medium", "hard"],
+          "description": "Question difficulty."
+        },
+        "question": {
+          "type": "string",
+          "maxLength": 2000,
+          "description": "Question prompt text."
+        },
+        "options": {
+          "type": "array",
+          "description": "Answer options (max 10)."
+        },
+        "correctIndex": {
+          "type": "number",
+          "description": "Index of correct option."
+        },
+        "blankAnswers": {
+          "type": "array",
+          "description": "Accepted fill-in-the-blank answers (max 20)."
+        },
+        "wordBank": {
+          "type": "array",
+          "description": "Suggested words for fill-in-the-blank (max 20)."
+        },
+        "matchingPairs": {
+          "type": "array",
+          "description": "Left/right matching pairs (max 15)."
+        },
+        "orderingItems": {
+          "type": "array",
+          "description": "Correctly ordered sequence items (max 15)."
+        },
+        "explanation": {
+          "type": "string",
+          "maxLength": 3000,
+          "description": "Pedagogical explanation."
+        },
+        "hint": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "Optional hint text."
+        },
+        "pronounceText": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Optional pronunciation text."
+        },
+        "lang": {
+          "type": "string",
+          "enum": ["en-US", "vi-VN"],
+          "description": "Speech synthesis language."
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "UID of the admin who updated this question."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": ["id", "isDeleted", "isPublic", "updatedBy", "updatedAt"]
+    },
+    "BankStateConfig": {
+      "title": "BankStateConfig",
+      "description": "Global configuration for how the bundled question bank merges with cloud overrides.",
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["merge_default", "custom_only"],
+          "description": "Whether to merge with bundled INITIAL_QUESTIONS or use custom_questions exclusively."
+        },
+        "isPublic": {
+          "type": "boolean",
+          "description": "Always true so all visitors can read bank sync mode."
+        },
+        "version": {
+          "type": "number",
+          "description": "Monotonically increasing sync version number."
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "UID of the admin who updated bank state."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": ["mode", "isPublic", "version", "updatedBy", "updatedAt"]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Trusted admin allowlist entry.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the admin."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin"],
+          "description": "Admin role marker."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when admin record was created."
+        }
+      },
+      "required": ["uid", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/games/{gameId}": {
+      "schema": { "$ref": "#/entities/GameConfig" },
+      "description": "Publicly readable game catalog configurations; writable strictly by verified owner/admin."
+    },
+    "/custom_questions/{questionId}": {
+      "schema": { "$ref": "#/entities/CustomQuestion" },
+      "description": "Publicly readable admin-added, edited, imported, or tombstoned questions; writable strictly by verified owner/admin."
+    },
+    "/app_config/{configId}": {
+      "schema": { "$ref": "#/entities/BankStateConfig" },
+      "description": "Publicly readable app sync configuration (e.g. bank_state); writable strictly by verified owner/admin."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminRole" },
+      "description": "Admin role records; readable only by owner/admin, writable only by bootstrapped owner."
+    }
+  }
+}
