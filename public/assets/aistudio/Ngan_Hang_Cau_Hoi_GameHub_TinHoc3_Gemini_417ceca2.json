@@ -1,0 +1,4183 @@
+[
+  {
+    "id": "th3_b1_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "easy",
+    "question": "Trong cuộc sống hằng ngày, những điều em biết được gọi là gì?",
+    "options": [
+      "Quyết định",
+      "Thông tin",
+      "Hành động",
+      "Suy nghĩ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 trang 6: 'Những điều em biết là thông tin'.",
+    "hint": "Thông tin là toàn bộ những điều em biết, tiếp nhận được từ thế giới xung quanh.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "easy",
+    "question": "Từ thông tin thu được, sau khi suy nghĩ em sẽ đưa ra điều gì?",
+    "options": [
+      "Thông tin mới",
+      "Quyết định của mình",
+      "Hình ảnh",
+      "Tiếng chuông"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK trang 6: 'Từ thông tin thu được, sau khi suy nghĩ, em sẽ đưa ra quyết định của mình'.",
+    "hint": "Từ thông tin nhận được, bộ não xử lý để đưa ra quyết định hành động phù hợp.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "easy",
+    "question": "Khi nghe tiếng chuông đồng hồ báo thức reo vào buổi sáng, bạn Minh đã nhận được thông tin gì?",
+    "options": [
+      "Đã đến giờ đi đá bóng",
+      "Đã đến giờ đi ngủ trưa",
+      "Sắp đến giờ đi học",
+      "Đã đến giờ ăn cơm tối"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo SGK trang 5-6: Tiếng chuông báo thức mỗi sáng nhắc bạn Minh sắp đến giờ đi học.",
+    "hint": "Gợi ý: Tiếng chuông báo thức mỗi sáng nhắc bạn Minh sắp đến giờ đi học.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "easy",
+    "question": "Trong tình huống 'Minh thấy An vui vẻ, hòa đồng, dễ nói chuyện. Minh muốn kết bạn với An', câu nào là thông tin Minh thu nhận được?",
+    "options": [
+      "Minh muốn kết bạn với An",
+      "Minh thấy An vui vẻ, hòa đồng, dễ nói chuyện",
+      "An rủ Minh lên thư viện",
+      "Minh mặc đồng phục đi học"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK trang 6 (",
+    "hint": "Gợi ý: Theo SGK trang 6 (",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "easy",
+    "question": "Trong tình huống 'Thấy trời mưa, Khoa đưa áo mưa cho mẹ', đâu là quyết định của Khoa?",
+    "options": [
+      "Trời bắt đầu mưa",
+      "Khoa đưa áo mưa cho mẹ",
+      "Mẹ chuẩn bị đi làm",
+      "Mẹ nhắc Khoa đi ngủ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK trang 6 (",
+    "hint": "Gợi ý: Theo SGK trang 6 (",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "easy",
+    "question": "Bạn Minh quyết định mặc bộ quần áo thể thao và đi đôi giày yêu thích khi ra khỏi nhà vì lý do gì?",
+    "options": [
+      "Minh ra khỏi nhà để đi học",
+      "Minh ra khỏi nhà để đi đá bóng",
+      "Minh ra khỏi nhà để lên thư viện",
+      "Minh ra khỏi nhà để đi ngủ trưa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK trang 5-6: Dự định ra khỏi nhà để đi đá bóng là thông tin giúp Minh quyết định mặc quần áo thể thao và đi giày yêu thích.",
+    "hint": "Gợi ý: Dự định ra khỏi nhà để đi đá bóng là thông tin giúp Minh quyết định mặc quần áo thể thao và đi giày yêu thích.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "medium",
+    "question": "Ba dạng thông tin thường gặp xung quanh chúng ta là gì?",
+    "options": [
+      "Dạng chữ, dạng âm thanh, dạng hình ảnh",
+      "Dạng chữ, dạng con số, dạng bảng",
+      "Dạng hình ảnh, dạng video, dạng ánh sáng",
+      "Dạng âm thanh, dạng tiếng nói, dạng kí hiệu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo SGK trang 7: 'Có ba dạng thông tin thường gặp là dạng chữ, dạng hình ảnh và dạng âm thanh'.",
+    "hint": "Ba dạng thông tin chính: Dạng chữ (văn bản), Dạng hình ảnh (tranh ảnh, biển báo), Dạng âm thanh (tiếng nói, còi, chuông).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "medium",
+    "question": "Khi hai bạn Minh và An đi đến cổng trường, dòng chữ tên trường ghi trên biển cổng trường thuộc dạng thông tin nào?",
+    "options": [
+      "Dạng âm thanh",
+      "Dạng hình ảnh",
+      "Dạng chữ",
+      "Dạng kí hiệu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo SGK trang 7 (Hoạt động 3): Dòng chữ tên trường là thông tin dạng chữ.",
+    "hint": "Ba dạng thông tin chính: Dạng chữ (văn bản), Dạng hình ảnh (tranh ảnh, biển báo), Dạng âm thanh (tiếng nói, còi, chuông).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "medium",
+    "question": "Tiếng chim hót mà hai bạn Minh và An nghe thấy ở cổng trường thuộc dạng thông tin nào?",
+    "options": [
+      "Dạng chữ",
+      "Dạng âm thanh",
+      "Dạng hình ảnh",
+      "Dạng bản đồ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK trang 7 (Hoạt động 3): Tiếng chim hót hai bạn nghe thấy là thông tin dạng âm thanh.",
+    "hint": "Ba dạng thông tin chính: Dạng chữ (văn bản), Dạng hình ảnh (tranh ảnh, biển báo), Dạng âm thanh (tiếng nói, còi, chuông).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "medium",
+    "question": "Bức tranh vẽ minh họa cạnh cổng trường thuộc dạng thông tin nào?",
+    "options": [
+      "Dạng âm thanh",
+      "Dạng chữ",
+      "Dạng hình ảnh",
+      "Dạng văn bản"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo SGK trang 7: Hình vẽ trên bức tranh cạnh cổng trường là thông tin dạng hình ảnh.",
+    "hint": "Ba dạng thông tin chính: Dạng chữ (văn bản), Dạng hình ảnh (tranh ảnh, biển báo), Dạng âm thanh (tiếng nói, còi, chuông).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "hard",
+    "question": "Theo thời khóa biểu, hôm nay có tiết Giáo dục thể chất nên Minh mang giày thể thao đi học. Thông tin nào giúp Minh đưa ra quyết định mang giày thể thao?",
+    "options": [
+      "Hôm nay trời mưa",
+      "Hôm nay có tiết Giáo dục thể chất",
+      "Ở thư viện có quyển Truyện cổ tích",
+      "Minh muốn kết bạn với An"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK trang 6 (Mục 2): Thông tin 'hôm nay có tiết Giáo dục thể chất' đã đưa tới quyết định đi học bằng đôi giày thể thao.",
+    "hint": "Gợi ý: Thông tin 'hôm nay có tiết Giáo dục thể chất' đã đưa tới quyết định đi học bằng đôi giày thể thao.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b1_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "hard",
+    "question": "Tấm biển ở hành lang lớp học có ghi câu: 'Muốn biết thì hỏi, Muốn giỏi thì học'. Thông tin trên tấm biển này thuộc dạng thông tin nào?",
+    "options": [
+      "Dạng chữ",
+      "Dạng âm thanh",
+      "Dạng hình ảnh",
+      "Dạng chữ và dạng âm thanh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo SGK trang 7 (Hình 2): Dòng chữ ghi câu khẩu hiệu trên biển hành lang thuộc dạng chữ.",
+    "hint": "Ba dạng thông tin chính: Dạng chữ (văn bản), Dạng hình ảnh (tranh ảnh, biển báo), Dạng âm thanh (tiếng nói, còi, chuông).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "easy",
+    "question": "Quá trình xử lý thông tin của con người diễn ra theo thứ tự nào sau đây?",
+    "options": [
+      "Thu nhận thông tin -> Quyết định/Hành động -> Xử lý thông tin",
+      "Thu nhận thông tin -> Xử lý thông tin -> Quyết định/Hành động",
+      "Xử lý thông tin -> Thu nhận thông tin -> Quyết định/Hành động",
+      "Quyết định/Hành động -> Thu nhận thông tin -> Xử lý thông tin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sơ đồ quá trình xử lý thông tin của con người trong SGK Tin học 3 (trang 9) gồm 3 bước theo đúng thứ tự: Thu nhận thông tin -> Xử lý thông tin -> Quyết định (Hành động).",
+    "hint": "Quy trình xử lý thông tin gồm 3 bước: Thu nhận thông tin -> Xử lý thông tin -> Ra quyết định/hành động.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "easy",
+    "question": "Bộ phận nào của con người đóng vai trò là nơi xử lý thông tin, tạo ra quyết định và điều khiển suy nghĩ, hành động?",
+    "options": [
+      "Đôi mắt",
+      "Đôi tai",
+      "Bộ não",
+      "Đôi bàn tay"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo hộp kiến thức SGK Tin học 3 (trang 10): '**Bộ não** là nơi xử lý thông tin, tạo ra quyết định, điều khiển các suy nghĩ và hành động của con người'.",
+    "hint": "Bộ não là trung tâm xử lý thông tin và điều khiển mọi suy nghĩ, quyết định của con người.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "easy",
+    "question": "Khi em hát theo một video ca nhạc, tai nghe tiếng nhạc và mắt nhìn lời bài hát. Hai giác quan này thực hiện nhiệm vụ gì?",
+    "options": [
+      "Xử lý thông tin",
+      "Thu nhận thông tin",
+      "Ra quyết định",
+      "Lưu trữ lâu dài"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo mục 1 SGK Tin học 3 (trang 9): 'Mắt theo dõi lời bài hát, tai nghe tiếng nhạc...' làm nhiệm vụ thu nhận thông tin đầu vào cho bộ não.",
+    "hint": "Con người thu nhận thông tin qua các giác quan như mắt (thị giác), tai (thính giác)...",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "easy",
+    "question": "Trong tình huống thả diều: 'Khi dây diều bị chùng, diều không lên cao, người đó quyết định chạy ngược chiều gió để dây diều căng ra'. Kết quả của việc xử lý thông tin là gì?",
+    "options": [
+      "Mắt quan sát thấy diều chùng dây",
+      "Gió bắt đầu thổi mạnh",
+      "Chạy ngược chiều gió để dây diều căng ra",
+      "Dây diều bị đứt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo Bài tập 2 (trang 10 SGK): Thông tin thu nhận và xử lý là 'Dây diều bị chùng, diều không lên cao'. Kết quả của việc xử lý thông tin là hành động '**Chạy ngược chiều gió để dây diều căng ra**'.",
+    "hint": "Thông tin là toàn bộ những điều em biết, tiếp nhận được từ thế giới xung quanh.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "easy",
+    "question": "Bố vừa kể cho Minh nghe một câu chuyện hay. Minh nghĩ là sẽ kể lại cho An và Khoa. Thông tin bộ não Minh tiếp nhận là gì?",
+    "options": [
+      "Quyết định sẽ kể lại cho An và Khoa",
+      "Câu chuyện hay mà Minh được bố kể cho nghe",
+      "Tiếng cười của An và Khoa",
+      "Quyển sách cổ tích trên bàn"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo Luyện tập 1 (trang 12 SGK): '",
+    "hint": "Bộ não là trung tâm xử lý thông tin và điều khiển mọi suy nghĩ, quyết định của con người.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "easy",
+    "question": "Khi em nhấn nút phím số 3 trên điều khiển từ xa của ti vi, ti vi chuyển đến kênh VTV3. Thông tin ti vi nhận được là gì?",
+    "options": [
+      "Chương trình thời sự",
+      "Màn hình ti vi bị tắt",
+      "Tín hiệu phím số 3",
+      "Âm thanh tiếng hát"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo ví dụ Hình 5 SGK (trang 11): 'khi em bấm phím 3, thông tin ti vi nhận được là số 3. Khi đó, bộ phận xử lý trong ti vi quyết định chuyển kênh VTV3'.",
+    "hint": "Gợi ý: 'khi em bấm phím 3, thông tin ti vi nhận được là số 3. Khi đó, bộ phận xử lý trong ti vi quyết định chuyển kênh VTV3'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "medium",
+    "question": "Hiện nay, một số loại ti vi thông minh có thể điều khiển bằng giọng nói. Khi đó, thông tin ti vi nhận được thuộc dạng nào?",
+    "options": [
+      "Dạng chữ",
+      "Dạng âm thanh",
+      "Dạng hình ảnh",
+      "Dạng bảng số"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo đoạn văn SGK (trang 11): 'Hiện nay đã có ti vi được điều khiển bằng giọng nói. Khi đó, thông tin ti vi nhận được thuộc dạng âm thanh'.",
+    "hint": "Gợi ý: 'Hiện nay đã có ti vi được điều khiển bằng giọng nói. Khi đó, thông tin ti vi nhận được thuộc dạng âm thanh'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "medium",
+    "question": "Khi em dùng điện thoại thông minh chụp ảnh một cánh đồng lúa, điện thoại thu nhận thông tin thuộc dạng gì và sau khi xử lý kết quả là gì?",
+    "options": [
+      "Thu nhận dạng âm thanh, kết quả là một đoạn nhạc",
+      "Thu nhận dạng chữ, kết quả là một trang văn bản",
+      "Thu nhận dạng hình ảnh, kết quả là bức ảnh lưu trong máy",
+      "Thu nhận dạng số, kết quả là một phép tính"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo Câu hỏi 1 (trang 11 SGK): 'Minh chụp ảnh cánh đồng lúa bằng điện thoại thông minh. Thông tin thu nhận thuộc dạng hình ảnh, kết quả xử lý là bức ảnh'.",
+    "hint": "Gợi ý: 'Minh chụp ảnh cánh đồng lúa bằng điện thoại thông minh. Thông tin thu nhận thuộc dạng hình ảnh, kết quả xử lý là bức ảnh'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "medium",
+    "question": "Trong hoạt động của chiếc quạt điện có điều khiển từ xa, khi em nhấn nút bật quạt trên điều khiển, chiếc quạt điện đã thực hiện quyết định hành động gì?",
+    "options": [
+      "Phát ra tiếng nhạc",
+      "Bắt đầu quay cánh quạt để tạo ra gió",
+      "Hiển thị dòng chữ chào mừng",
+      "Tự động di chuyển đến vị trí khác"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo Câu hỏi 2 (trang 11 SGK): Khi quạt tiếp nhận tín hiệu bật từ điều khiển từ xa, bộ phận xử lý của quạt quyết định cho động cơ quay cánh quạt để tạo ra gió.",
+    "hint": "Gợi ý: Khi quạt tiếp nhận tín hiệu bật từ điều khiển từ xa, bộ phận xử lý của quạt quyết định cho động cơ quay cánh quạt để tạo ra gió.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "medium",
+    "question": "Khi em nhấn vào nút dấu cộng (+) trên mặt bếp từ, bếp tiếp nhận thông tin gì và quyết định hành động như thế nào?",
+    "options": [
+      "Bếp nhận thông tin tăng nhiệt độ và quyết định tăng mức nhiệt",
+      "Bếp nhận thông tin tắt bếp và quyết định ngắt điện",
+      "Bếp nhận thông tin hẹn giờ và quyết định báo chuông",
+      "Bếp nhận thông tin giảm nhiệt độ và quyết định giảm mức nhiệt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo Luyện tập 2 (trang 12 SGK): Nút dấu cộng (+) trên bếp từ là lệnh tăng nhiệt độ; bếp tiếp nhận thông tin đó và quyết định tăng công suất/nhiệt độ đun nấu.",
+    "hint": "Gợi ý: Nút dấu cộng (+) trên bếp từ là lệnh tăng nhiệt độ; bếp tiếp nhận thông tin đó và quyết định tăng công suất/nhiệt độ đun nấu.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "hard",
+    "question": "Điểm giống nhau giữa con người và các thiết bị máy móc (như ti vi, quạt điện, bếp từ) trong việc xử lý thông tin là gì?",
+    "options": [
+      "Đều có bộ não giống hệt con người",
+      "Đều tiếp nhận thông tin để quyết định hành động/kết quả tương ứng",
+      "Đều tự suy nghĩ và cảm nhận được tình cảm",
+      "Đều không cần nhận thông tin từ bên ngoài"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo Hộp kiến thức mục 2 (trang 11) và Vận dụng 2 (trang 12 SGK): Cả con người và máy móc đều giống nhau ở điểm 'tiếp nhận thông tin để quyết định hành động/kết quả'.",
+    "hint": "Thông tin là toàn bộ những điều em biết, tiếp nhận được từ thế giới xung quanh.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b2_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "hard",
+    "question": "Khi con người cung cấp thông tin cho một thiết bị điện (như bấm nút điều khiển ti vi), thiết bị đó sẽ làm gì?",
+    "options": [
+      "Không phản ứng gì",
+      "Xử lý thông tin nhận được và thực hiện yêu cầu của người điều khiển",
+      "Tự động tắt nguồn ngay lập tức",
+      "Chuyển thông tin cho các thiết bị khác trong nhà"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo mục 2 SGK (trang 10): 'Con người điều khiển một thiết bị bằng cách cung cấp thông tin cho nó. Từ thông tin nhận được, thiết bị sẽ xử lý và thực hiện yêu cầu của người điều khiển'.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Xử lý thông tin'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "easy",
+    "question": "Máy tính để bàn gồm có mấy thành phần cơ bản?",
+    "options": [
+      "2 thành phần",
+      "3 thành phần",
+      "4 thành phần",
+      "5 thành phần"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK Tin học 3 (trang 13) quy định rõ: Máy tính để bàn gồm **4 thành phần** cơ bản là màn hình, thân máy, bàn phím và chuột.",
+    "hint": "Gợi ý: Máy tính để bàn gồm 4 thành phần cơ bản là màn hình, thân máy, bàn phím và chuột.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "easy",
+    "question": "Thành phần nào của máy tính để bàn có chức năng hiển thị kết quả làm việc của máy tính?",
+    "options": [
+      "Bàn phím",
+      "Màn hình",
+      "Chuột",
+      "Thân máy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3, màn hình hiển thị kết quả làm việc của máy tính (như chữ, hình ảnh, đoạn phim,...).",
+    "hint": "Gợi ý: Theo SGK Tin học 3, màn hình hiển thị kết quả làm việc của máy tính (như chữ, hình ảnh, đoạn phim,...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "easy",
+    "question": "Thành phần nào của máy tính để bàn chứa bộ não của máy tính, thực hiện các lệnh và xử lý thông tin?",
+    "options": [
+      "Thân máy",
+      "Màn hình",
+      "Bàn phím",
+      "Chuột"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 nêu rõ: **Thân máy** chứa bộ não của máy tính, thực hiện các lệnh và xử lý thông tin.",
+    "hint": "Bộ não là trung tâm xử lý thông tin và điều khiển mọi suy nghĩ, quyết định của con người.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "easy",
+    "question": "Bàn phím máy tính được dùng để làm gì?",
+    "options": [
+      "Hiển thị hình ảnh",
+      "Nhập thông tin vào máy tính",
+      "Phát ra âm thanh",
+      "Lưu trữ điện"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bàn phím gồm các phím chữ, phím số, phím ký hiệu... dùng để nhập thông tin vào máy tính khi ta gõ phím.",
+    "hint": "Gợi ý: Bàn phím gồm các phím chữ, phím số, phím ký hiệu... dùng để nhập thông tin vào máy tính khi ta gõ phím.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "easy",
+    "question": "Chuột máy tính giúp em làm gì khi sử dụng máy tính?",
+    "options": [
+      "Nhập chữ và số",
+      "Điều khiển máy tính nhanh chóng và thuận tiện",
+      "In tài liệu ra giấy",
+      "Hiển thị video"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chuột máy tính giúp em điều khiển máy tính nhanh chóng và thuận tiện bằng các thao tác nhấp chuột, di chuyển con trỏ.",
+    "hint": "Gợi ý: Chuột máy tính giúp em điều khiển máy tính nhanh chóng và thuận tiện bằng các thao tác nhấp chuột, di chuyển con trỏ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "easy",
+    "question": "Máy tính xách tay (laptop) có đặc điểm gì so với máy tính để bàn?",
+    "options": [
+      "Không có màn hình",
+      "Bàn phím và vùng cảm ứng chuột được gắn liền với thân máy",
+      "Không có bàn phím",
+      "Kích thước rất to và nặng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 14), máy tính xách tay có màn hình, bàn phím và vùng cảm ứng chuột (touchpad) gắn liền với thân máy.",
+    "hint": "Gợi ý: Theo SGK Tin học 3 (trang 14), máy tính xách tay có màn hình, bàn phím và vùng cảm ứng chuột (touchpad) gắn liền với thân máy.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "medium",
+    "question": "Thành phần nào sau đây thay thế chuột máy tính ở máy tính xách tay?",
+    "options": [
+      "Màn hình cảm ứng",
+      "Vùng cảm ứng chuột (touchpad)",
+      "Nút nguồn",
+      "Đĩa quang"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trên máy tính xách tay, vùng cảm ứng chuột (touchpad) thay thế cho chuột máy tính rời để điều khiển con trỏ.",
+    "hint": "Gợi ý: Trên máy tính xách tay, vùng cảm ứng chuột (touchpad) thay thế cho chuột máy tính rời để điều khiển con trỏ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "medium",
+    "question": "Máy tính bảng có đặc điểm nổi bật nào giúp em điều khiển dễ dàng bằng ngón tay?",
+    "options": [
+      "Bàn phím cơ rời rất to",
+      "Màn hình cảm ứng liền với thân máy",
+      "Có chuột dây đi kèm",
+      "Có quạt gió bên ngoài"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 ghi rõ: Máy tính bảng có màn hình cảm ứng liền với thân máy, em điều khiển trực tiếp bằng cách chạm ngón tay vào màn hình.",
+    "hint": "Gợi ý: Máy tính bảng có màn hình cảm ứng liền với thân máy, em điều khiển trực tiếp bằng cách chạm ngón tay vào màn hình.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "medium",
+    "question": "Thiết bị nào sau đây giúp em nghe được âm thanh phát ra từ máy tính mà không làm ảnh hưởng đến người xung quanh?",
+    "options": [
+      "Micro",
+      "Camera",
+      "Tai nghe",
+      "Bàn phím"
+    ],
+    "correctIndex": 2,
+    "explanation": "**Tai nghe** được đeo trực tiếp vào tai giúp em nghe rõ âm thanh từ máy tính mà không làm ồn xung quanh.",
+    "hint": "Gợi ý: Tai nghe được đeo trực tiếp vào tai giúp em nghe rõ âm thanh từ máy tính mà không làm ồn xung quanh.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "medium",
+    "question": "Thiết bị nào giúp thu âm tiếng nói của em vào máy tính khi học trực tuyến?",
+    "options": [
+      "Loa",
+      "Micro",
+      "Màn hình",
+      "Chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Micro** có chức năng thu tiếng nói/âm thanh từ bên ngoài và truyền vào máy tính.",
+    "hint": "Gợi ý: Micro có chức năng thu tiếng nói/âm thanh từ bên ngoài và truyền vào máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "hard",
+    "question": "Tư thế ngồi đúng khi sử dụng máy tính là gì?",
+    "options": [
+      "Cúi sát mắt vào màn hình",
+      "Lưng thẳng, mắt cách màn hình khoảng 50 cm đến 80 cm",
+      "Nằm ra bàn để dùng máy tính",
+      "Ngồi lệch sang một bên"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (trang 15) yêu cầu: Ngồi thẳng lưng, hai chân đặt bằng phẳng trên sàn, mắt nhìn ngang tầm màn hình khoảng 50 - 80 cm.",
+    "hint": "Ngồi thẳng lưng, hai bàn chân chạm sàn, khoảng cách từ mắt đến màn hình từ 50 cm đến 80 cm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b3_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "hard",
+    "question": "Để đảm bảo an toàn về điện, em KHÔNG nên làm điều nào sau đây?",
+    "options": [
+      "Nhờ người lớn bật công tắc nguồn máy tính",
+      "Tự ý cắm hoặc rút dây điện máy tính khi tay ướt",
+      "Ngồi học nơi đủ ánh sáng",
+      "Nghỉ ngơi mắt sau 30 phút sử dụng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tuyệt đối không tự ý cắm/rút phích cắm điện khi tay ướt hoặc chạm vào các thiết bị rò rỉ điện để tránh nguy hiểm giật điện.",
+    "hint": "Tuyệt đối không chạm tay ướt hoặc tự ý cắm, rút dây nguồn thiết bị điện để tránh nguy cơ giật điện.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "easy",
+    "question": "Tư thế ngồi đúng khi làm việc với máy tính cần giữ khoảng cách từ mắt đến màn hình là bao nhiêu?",
+    "options": [
+      "10 cm - 20 cm",
+      "30 cm - 40 cm",
+      "50 cm - 80 cm",
+      "Trên 100 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo SGK Tin học 3 (trang 19): Mắt hướng ngang tầm màn hình và cách xa màn hình khoảng 50 - 80 cm.",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "easy",
+    "question": "Ngồi đúng tư thế khi sử dụng máy tính giúp em tránh được nguy cơ mắc những bệnh nào?",
+    "options": [
+      "Đau tai và đau họng",
+      "Vẹo cột sống và cận thị",
+      "Đau chân và đau tay",
+      "Sốt và ho"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 19): Ngồi đúng tư thế giúp em tránh được các bệnh về cột sống và mắt (như cận thị, vẹo cột sống).",
+    "hint": "Ngồi thẳng lưng, hai bàn chân chạm sàn, khoảng cách từ mắt đến màn hình từ 50 cm đến 80 cm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "easy",
+    "question": "Sau khoảng bao lâu làm việc với máy tính, em nên dừng lại nghỉ ngơi và thư giãn mắt?",
+    "options": [
+      "10 phút",
+      "30 phút",
+      "60 phút",
+      "120 phút"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 19): Em nên dừng lại, nghỉ ngơi và thư giãn sau khoảng **30 phút** sử dụng máy tính.",
+    "hint": "Gợi ý: Em nên dừng lại, nghỉ ngơi và thư giãn sau khoảng 30 phút sử dụng máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "easy",
+    "question": "Chuột máy tính thông dụng thường gồm có các bộ phận cơ bản nào?",
+    "options": [
+      "Màn hình và bàn phím",
+      "Nút trái, nút phải và nút cuộn",
+      "Thân máy và dây cắm",
+      "Loa và micro"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 20): Chuột thường có nút trái, nút phải và nút cuộn.",
+    "hint": "Gợi ý: Chuột thường có nút trái, nút phải và nút cuộn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "easy",
+    "question": "Ngón tay trỏ và ngón tay giữa được đặt vào vị trí nào khi cầm chuột đúng cách?",
+    "options": [
+      "Ngón trỏ đặt vào nút phải, ngón giữa đặt vào nút cuộn",
+      "Ngón trỏ đặt vào nút trái, ngón giữa đặt vào nút phải",
+      "Ngón trỏ đặt vào nút cuộn, ngón giữa đặt vào nút trái",
+      "Ngón trỏ giữ thân chuột, ngón giữa đặt nút trái"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 20): Cách cầm chuột: Cầm chuột bằng tay phải, ngón trỏ đặt vào nút trái chuột, ngón giữa đặt vào nút phải chuột.",
+    "hint": "Gợi ý: Cách cầm chuột: Cầm chuột bằng tay phải, ngón trỏ đặt vào nút trái chuột, ngón giữa đặt vào nút phải chuột.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "easy",
+    "question": "Thao tác dùng ngón trỏ nhấn nút trái chuột một lần rồi thả tay ra gọi là gì?",
+    "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Nháy nút phải chuột",
+      "Kéo thả chuột"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo SGK Tin học 3 (trang 20): **Nháy chuột**: Dùng ngón trỏ nhấn nút trái chuột một lần.",
+    "hint": "Gợi ý: Nháy chuột: Dùng ngón trỏ nhấn nút trái chuột một lần.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "medium",
+    "question": "Thao tác dùng ngón trỏ nhấn nút trái chuột nhanh hai lần liên tiếp gọi là gì?",
+    "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột",
+      "Nháy nút phải chuột",
+      "Kéo thả chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 20): **Nháy đúp chuột**: Dùng ngón trỏ nhấn nút trái chuột nhanh hai lần liên tiếp.",
+    "hint": "Gợi ý: Nháy đúp chuột: Dùng ngón trỏ nhấn nút trái chuột nhanh hai lần liên tiếp.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "medium",
+    "question": "Thao tác nhấn giữ nút trái chuột, di chuyển con trỏ chuột đến vị trí mới rồi thả tay ra gọi là gì?",
+    "options": [
+      "Di chuyển chuột",
+      "Nháy chuột",
+      "Kéo thả chuột",
+      "Nháy nút phải chuột"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo SGK Tin học 3 (trang 20): **Kéo thả chuột**: Nhấn giữ nút trái chuột, di chuyển con trỏ chuột đến vị trí mới thì thả ngón tay.",
+    "hint": "Chuột máy tính giúp điều khiển con trỏ và thao tác chọn, mở đối tượng nhanh chóng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "medium",
+    "question": "Màn hình xuất hiện ngay sau khi máy tính khởi động xong được gọi là gì?",
+    "options": [
+      "Màn hình nền (Desktop)",
+      "Cửa sổ ứng dụng",
+      "Bảng chọn Start",
+      "Màn hình tắt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo SGK Tin học 3 (trang 21): Sau khi khởi động xong, quan sát màn hình máy tính (màn hình nền - Desktop).",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "medium",
+    "question": "Để khởi động một phần mềm ứng dụng trên màn hình nền, em thực hiện thao tác chuột nào?",
+    "options": [
+      "Nháy chuột",
+      "Nháy đúp chuột vào biểu tượng phần mềm",
+      "Kéo thả chuột",
+      "Di chuyển chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 22): Nháy đúp chuột vào biểu tượng trên màn hình nền để khởi động phần mềm ứng dụng.",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "hard",
+    "question": "Các bước tắt máy tính đúng cách theo trình tự chuẩn là gì?",
+    "options": [
+      "Nhấn nút công tắc trên thân máy -> Rút dây điện",
+      "Nháy nút Start -> Nháy chọn Power -> Nháy chọn Shut down",
+      "Rút phích cắm điện ngay lập tức",
+      "Nhấn nút công tắc màn hình"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 23): Các bước tắt máy tính: Nháy chuột vào Start -> Nháy chuột vào Power -> Nháy chuột vào Shut down.",
+    "hint": "Gợi ý: Các bước tắt máy tính: Nháy chuột vào Start -> Nháy chuột vào Power -> Nháy chuột vào Shut down.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b4_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "hard",
+    "question": "Thao tác nào sau đây là KHÔNG ĐÚNG khi làm việc với máy tính?",
+    "options": [
+      "Đóng các phần mềm trước khi tắt máy",
+      "Nhấn nút công tắc trên thân máy để tắt máy tính",
+      "Nháy chuột vào nút Start để tắt máy",
+      "Giữ đúng khoảng cách mắt với màn hình"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 (trang 24): Không nhấn nút công tắc trên thân máy để tắt máy tính.",
+    "hint": "Gợi ý: Không nhấn nút công tắc trên thân máy để tắt máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Khu vực chính của bàn phím máy tính gồm có mấy hàng phím?",
+    "options": [
+      "3 hàng phím",
+      "4 hàng phím",
+      "5 hàng phím",
+      "6 hàng phím"
+    ],
+    "correctIndex": 2,
+    "explanation": "Khu vực chính của bàn phím gồm **5 hàng phím**: hàng phím số, hàng phím trên, hàng phím cơ sở, hàng phím dưới và hàng phím chứa phím dấu cách (SGK trang 25-26).",
+    "hint": "Gợi ý: hàng phím số, hàng phím trên, hàng phím cơ sở, hàng phím dưới và hàng phím chứa phím dấu cách (SGK trang 25-26).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Hàng phím quan trọng nhất, nơi đặt các ngón tay ở vị trí xuất phát khi gõ bàn phím là hàng phím nào?",
+    "options": [
+      "Hàng phím số",
+      "Hàng phím trên",
+      "Hàng phím cơ sở",
+      "Hàng phím dưới"
+    ],
+    "correctIndex": 2,
+    "explanation": "Khi gõ bàn phím em đặt tay ở vị trí xuất phát trên hàng phím cơ sở (SGK trang 26).",
+    "hint": "Bàn phím dùng để nhập thông tin (chữ, số, ký hiệu) vào máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Hai phím có gờ trên hàng phím cơ sở là hai phím nào?",
+    "options": [
+      "F và G",
+      "F và J",
+      "J và K",
+      "D và F"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hai ngón trỏ đặt lên hai phím có gờ là **F và J** trên hàng phím cơ sở (SGK trang 26).",
+    "hint": "Hai phím có gờ định vị ngón trỏ trên hàng phím cơ sở là phím F và phím J.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Khi đặt tay ở vị trí xuất phát trên hàng phím cơ sở, hai ngón trỏ của tay trái và tay phải được đặt lên hai phím nào?",
+    "options": [
+      "Phím A và phím L",
+      "Phím S và phím K",
+      "Phím F và phím J",
+      "Phím D và phím H"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hai ngón trỏ đặt lên hai phím có gờ F và J, ngón trỏ tay trái đặt phím F, ngón trỏ tay phải đặt phím J (SGK trang 26).",
+    "hint": "Hai phím có gờ định vị ngón trỏ trên hàng phím cơ sở là phím F và phím J.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Hai ngón tay cái của hai bàn tay được đặt vào phím nào trên bàn phím?",
+    "options": [
+      "Phím Enter",
+      "Phím Shift",
+      "Phím Dấu cách (Spacebar)",
+      "Phím Caps Lock"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cách đặt tay ở vị trí xuất phát: hai ngón cái đặt vào phím cách (SGK trang 26).",
+    "hint": "Gợi ý: hai ngón cái đặt vào phím cách (SGK trang 26).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Quy tắc quan trọng nhất sau khi ngón tay di chuyển để gõ xong một phím là gì?",
+    "options": [
+      "Để ngón tay nguyên tại phím vừa gõ",
+      "Đưa ngón tay về vị trí xuất phát trên hàng phím cơ sở",
+      "Rút cả hai tay ra khỏi bàn phím",
+      "Nhấn phím Enter ngay lập tức"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mỗi khi gõ xong, em đưa ngón tay về vị trí xuất phát trên hàng phím cơ sở (SGK trang 26).",
+    "hint": "Gợi ý: Mỗi khi gõ xong, em đưa ngón tay về vị trí xuất phát trên hàng phím cơ sở (SGK trang 26).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "medium",
+    "question": "Phím Dấu cách (Spacebar) nằm ở hàng phím nào trong khu vực chính của bàn phím?",
+    "options": [
+      "Hàng phím số",
+      "Hàng phím trên",
+      "Hàng phím dưới",
+      "Hàng phím chứa phím dấu cách"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phím dấu cách nằm ở hàng phím dưới cùng của khu vực chính, gọi là hàng phím chứa phím dấu cách (SGK trang 26).",
+    "hint": "Phím Cách (Spacebar) là phím dài nhất, nằm ở hàng phím dưới cùng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "medium",
+    "question": "Phím Enter có chức năng gì khi em gõ văn bản?",
+    "options": [
+      "Gõ dấu cách giữa hai từ",
+      "Xuống dòng mới hoặc thực hiện lệnh",
+      "Bật tắt chế độ gõ chữ hoa",
+      "Xóa kí tự đằng trước"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phím Enter dùng để xuống dòng mới khi gõ văn bản hoặc xác nhận thực hiện một lệnh trong phần mềm.",
+    "hint": "Gợi ý: Phím Enter dùng để xuống dòng mới khi gõ văn bản hoặc xác nhận thực hiện một lệnh trong phần mềm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "medium",
+    "question": "Khi muốn gõ chữ hoa hoặc kí tự trên của phím có hai kí tự, em nhấn giữ phím nào kết hợp với phím chữ?",
+    "options": [
+      "Phím Alt",
+      "Phím Shift",
+      "Phím Ctrl",
+      "Phím Tab"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Phím Shift** kết hợp với phím chữ dùng để gõ chữ hoa hoặc gõ kí tự phía trên của phím có hai kí tự.",
+    "hint": "Gợi ý: Phím Shift kết hợp với phím chữ dùng để gõ chữ hoa hoặc gõ kí tự phía trên của phím có hai kí tự.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "medium",
+    "question": "Trên hàng phím cơ sở, các phím A, S, D, F do tay nào phụ trách gõ?",
+    "options": [
+      "Tay phải",
+      "Tay trái",
+      "Cả hai tay",
+      "Không tay nào"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bàn tay trái phụ trách các phím A, S, D, F trên hàng phím cơ sở (SGK trang 26, Hình 33).",
+    "hint": "Hai phím có gờ định vị ngón trỏ trên hàng phím cơ sở là phím F và phím J.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "hard",
+    "question": "Phần mềm nào được giới thiệu trong SGK Tin học 3 giúp em luyện tập gõ bàn phím bằng 10 ngón?",
+    "options": [
+      "Kiran's Typing Tutor",
+      "Basic Mouse Skills",
+      "Kids Games Learning Science",
+      "Microsoft Word"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 giới thiệu phần mềm **Kiran's Typing Tutor** để tập gõ 10 ngón (SGK trang 27).",
+    "hint": "Bàn phím dùng để nhập thông tin (chữ, số, ký hiệu) vào máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b5_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "hard",
+    "question": "Trong phần mềm Kiran's Typing Tutor, để chọn luyện tập với hàng phím cơ sở, em chọn mục nào trong ô Course?",
+    "options": [
+      "HomeKeys-Qwerty",
+      "UpperKeys-Qwerty",
+      "LowerKeys-Qwerty",
+      "NumericKeys-Qwerty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong mục Course, chọn **HomeKeys-Qwerty** để luyện tập hàng phím cơ sở (SGK trang 28, Hình 36).",
+    "hint": "Hai phím có gờ định vị ngón trỏ trên hàng phím cơ sở là phím F và phím J.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "easy",
+    "question": "Khi truy cập Internet, em có thể xem được những nội dung nào sau đây?",
+    "options": [
+      "Tin tức trong nước và thế giới",
+      "Các chương trình giải trí như phim hoạt hình, ca nhạc",
+      "Lịch thi đấu thể thao và dự báo thời tiết",
+      "Cả A, B và C"
+    ],
+    "correctIndex": 3,
+    "explanation": "SGK trang 30-31 khẳng định: Khi truy cập Internet, em có thể xem tin tức (trong nước, thế giới, thời tiết, thể thao) và các chương trình giải trí (phim hoạt hình, ca nhạc, du lịch...).",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Khám phá thông tin trên Internet'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "easy",
+    "question": "Phát biểu nào sau đây là ĐÚNG khi nói về Internet?",
+    "options": [
+      "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên",
+      "Mọi thông tin trên đời đều đã lưu sẵn trong máy tính cá nhân",
+      "Internet chỉ chứa các thông tin dạng chữ, không có video hay hình ảnh",
+      "Học sinh tiểu học có thể tự do truy cập mọi trang web trên Internet"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hộp kiến thức SGK trang 32 ghi rõ: 'Internet là kho thông tin khổng lồ. Khi cần, chúng ta có thể tìm thông tin trên Internet' và thông tin được cập nhật thường xuyên.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Khám phá thông tin trên Internet'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "easy",
+    "question": "Tình huống nào sau đây cho thấy thông tin KHÔNG có sẵn trong máy tính nhưng có thể tìm thấy trên Internet?",
+    "options": [
+      "Xem lại tệp ảnh gia đình đã lưu trong ổ đĩa D của máy tính",
+      "Mở tệp bài hát Đội ca đã tải về từ trước",
+      "Tìm kiếm video hướng dẫn quàng khăn đỏ đúng nghi thức Đội trên YouTube",
+      "Đọc tệp văn bản bài tập gõ chữ đã lưu trên màn hình nền"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hoạt động 2 SGK trang 31 minh họa bạn An tìm video 'Cách quàng khăn quàng đỏ đúng nghi thức Đội' trên YouTube. Đây là thông tin không có sẵn trong máy tính.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "easy",
+    "question": "Trong gia đình bạn Khoa (trang 30 SGK), bố của Khoa sử dụng Internet trên điện thoại thông minh để làm gì?",
+    "options": [
+      "Tìm công thức nấu ăn",
+      "Đọc tin tức trong nước và thế giới",
+      "Tìm hiểu về đội bóng đá yêu thích",
+      "Xem phim hoạt hình"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 30 mô tả: 'Bố ngồi cạnh Khoa đọc tin tức trong nước và thế giới trên Internet bằng điện thoại thông minh'.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "easy",
+    "question": "Mẹ và chị gái của bạn Khoa truy cập Internet nhằm mục đích gì?",
+    "options": [
+      "Xem dự báo thời tiết",
+      "Đọc báo thể thao",
+      "Tìm một số công thức nấu ăn",
+      "Học gõ bàn phím 10 ngón"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK trang 30 mô tả: 'Mẹ và chị gái của Khoa cũng sử dụng Internet để tìm một số công thức nấu ăn'.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "easy",
+    "question": "Thông tin nào sau đây trên Internet KHÔNG phù hợp với học sinh tiểu học?",
+    "options": [
+      "Trang thông tin về các trò chơi dân gian",
+      "Trang thông tin về lịch sử, địa lí",
+      "Trang thông tin có nội dung bạo lực",
+      "Trang thông tin xem phim hoạt hình thiếu nhi"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK trang 33 chỉ rõ trang thông tin có nội dung bạo lực là không phù hợp với lứa tuổi học sinh tiểu học.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "medium",
+    "question": "Vì sao học sinh tiểu học cần có sự hướng dẫn và cho phép của thầy cô hoặc bố mẹ khi sử dụng Internet?",
+    "options": [
+      "Vì trên Internet có những thông tin không chính xác hoặc không phù hợp với lứa tuổi",
+      "Vì học sinh chưa biết cách bật công tắc màn hình",
+      "Vì Internet chỉ hoạt động vào ban đêm",
+      "Vì máy tính sẽ bị hỏng ngay khi mở Internet"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 33 giải thích: Thông tin trên Internet rất đa dạng nhưng cũng có thông tin không chính xác, khó hiểu hoặc nội dung xấu, dọa nạt. Do đó cần có sự cho phép và hướng dẫn của người lớn.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Khám phá thông tin trên Internet'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "medium",
+    "question": "Bạn An truy cập Internet để xem dự báo thời tiết cho tuần tới. Thông tin dự báo thời tiết giúp ích gì cho lớp bạn An?",
+    "options": [
+      "Biết được nhiệt độ và thời tiết để quyết định tổ chức lễ Kết nạp Đội viên trong lớp hay ngoài sân trường",
+      "Biết được giá tiền mua sách giáo khoa",
+      "Biết được kết quả thi học kì",
+      "Biết được cách sửa chữa máy tính"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 32 đưa ra tình huống dự báo thời tiết giúp lớp bạn An đưa ra quyết định tổ chức Lễ kết nạp Đội viên phù hợp với thời tiết mưa/nắng.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "medium",
+    "question": "Nếu em gặp phải một trang web có nội dung xấu, dọa nạt hoặc làm em lo lắng, sợ hãi khi dùng Internet, em nên làm gì?",
+    "options": [
+      "Giấu kín không cho ai biết",
+      "Chia sẻ ngay với thầy cô hoặc bố mẹ - người lớn mà em tin cậy",
+      "Nhấn vào xem tiếp toàn bộ nội dung",
+      "Gửi trang web đó cho các bạn trong lớp cùng xem"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 33 khuyên: 'Hãy chia sẻ với người lớn mà em tin cậy về những vấn đề gặp phải khi sử dụng Internet'.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "medium",
+    "question": "Ý nào dưới đây KHÔNG PHẢI là đặc điểm của thông tin trên Internet?",
+    "options": [
+      "Được cập nhật thường xuyên",
+      "Đa dạng và phong phú",
+      "Đáng tin cậy 100%, luôn luôn chính xác tuyệt đối",
+      "Là kho thông tin khổng lồ"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK trang 33 và bài tập Luyện tập 2 khẳng định: Ý 'Đáng tin cậy, luôn chính xác' KHÔNG PHẢI là đặc điểm của thông tin trên Internet vì có cả thông tin sai lệch.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "hard",
+    "question": "Tình huống nào sau đây Internet giúp ích cho em trong học tập và cuộc sống?",
+    "options": [
+      "Xem lại những bàn thắng đẹp mắt của đội bóng yêu thích",
+      "Tìm biết kỉ lục xoay ru-bíc (Rubik) 3x3x3 trên thế giới",
+      "Nói chuyện, hỏi thăm ông bà, người thân ở xa",
+      "Cả A, B và C"
+    ],
+    "correctIndex": 3,
+    "explanation": "SGK trang 33 phần Luyện tập 1 liệt kê các tình huống A, C, D (xem bóng đá, tìm kỉ lục Rubik, trò chuyện với người thân) đều là những tình huống Internet giúp ích.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Khám phá thông tin trên Internet'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b6_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Khám phá thông tin trên Internet",
+    "difficulty": "hard",
+    "question": "Khi em muốn tìm hiểu thông tin phân loại thực vật theo rễ để làm bài tập nhưng thấy toàn thông tin khó hiểu, em nên làm gì?",
+    "options": [
+      "Bỏ không làm bài tập nữa",
+      "Bấm bừa vào tất cả các đường link trên mạng",
+      "Nhờ sự trợ giúp của bố mẹ/thầy cô để tìm trang thông tin phù hợp",
+      "Tự ý tải các phần mềm lạ về máy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hoạt động 3 SGK trang 32 bạn Minh kể: khi gặp thông tin khó hiểu về phân loại thực vật, Minh đã nhờ sự trợ giúp của mẹ để tìm được trang phù hợp.",
+    "hint": "Gợi ý: khi gặp thông tin khó hiểu về phân loại thực vật, Minh đã nhờ sự trợ giúp của mẹ để tìm được trang phù hợp.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "easy",
+    "question": "Sắp xếp các đồ vật hợp lý giúp chúng ta điều gì?",
+    "options": [
+      "Quản lý đồ vật dễ dàng hơn",
+      "Quản lý đồ vật để người khác khó tìm",
+      "Tìm kiếm đồ vật nhanh hơn",
+      "Cả A và C đều đúng"
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án D.** SGK trang 35: Sắp xếp đồ vật hợp lý giúp quản lý đồ vật dễ dàng và tìm kiếm nhanh hơn.",
+    "hint": "Gợi ý: Sắp xếp đồ vật hợp lý giúp quản lý đồ vật dễ dàng và tìm kiếm nhanh hơn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "easy",
+    "question": "Khi các đồ vật cùng loại được sắp xếp thành một nhóm hợp lý, khi cần tìm một đồ vật em chỉ cần làm gì?",
+    "options": [
+      "Tìm kiếm trong tất cả các phòng",
+      "Tìm trong nhóm tương ứng đã được sắp xếp",
+      "Mua đồ vật mới",
+      "Nhờ người khác tìm hộ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án B.** SGK trang 35: Khi có nhu cầu tìm một đồ vật, ta chỉ cần tìm trong nhóm tương ứng đã được sắp xếp.",
+    "hint": "Gợi ý: Khi có nhu cầu tìm một đồ vật, ta chỉ cần tìm trong nhóm tương ứng đã được sắp xếp.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "easy",
+    "question": "Trong tủ quần áo gia đình, quần áo của em nên được sắp xếp như thế nào để dễ tìm?",
+    "options": [
+      "Để tất cả vào một đống lớn",
+      "Chia thành các ngăn riêng như ngăn đựng quần, ngăn đựng áo",
+      "Giấu xuống dưới gầm giường",
+      "Treo lộn xộn không phân loại"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án B.** SGK trang 35: Trong tủ quần áo, chia thành các ngăn riêng (ngăn quần, ngăn áo) giúp dễ tìm kiếm.",
+    "hint": "Gợi ý: Trong tủ quần áo, chia thành các ngăn riêng (ngăn quần, ngăn áo) giúp dễ tìm kiếm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "easy",
+    "question": "Cho các thiết bị: Màn hình, Chuột, Nồi cơm điện, Thân máy, Tủ lạnh, Bàn phím, Quạt điện. Nhóm thiết bị máy tính gồm?",
+    "options": [
+      "Màn hình, Chuột, Thân máy, Bàn phím",
+      "Nồi cơm điện, Tủ lạnh, Quạt điện",
+      "Màn hình, Tủ lạnh, Bàn phím",
+      "Chuột, Máy sấy tóc, Thân máy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án A.** SGK trang 35: **Màn hình, Chuột, Thân máy, Bàn phím** là nhóm thiết bị máy tính.",
+    "hint": "Thân máy tính chứa bộ não của máy tính, thực hiện các lệnh và xử lý thông tin.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "easy",
+    "question": "Sắp xếp là việc phân loại đồ vật, dữ liệu vào các nhóm sao cho các đồ vật, dữ liệu trong mỗi nhóm có đặc điểm gì?",
+    "options": [
+      "Hoàn toàn khác nhau",
+      "Có một số đặc điểm chung",
+      "Có màu sắc giống hệt nhau",
+      "Có kích thước bằng nhau"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án B.** SGK trang 36: Sắp xếp là phân loại đồ vật, dữ liệu vào các nhóm sao cho mỗi nhóm có một số đặc điểm chung.",
+    "hint": "Gợi ý: Sắp xếp là phân loại đồ vật, dữ liệu vào các nhóm sao cho mỗi nhóm có một số đặc điểm chung.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "easy",
+    "question": "Khi phân loại thẻ tên con vật thành hai nhóm 'Dưới nước' và 'Trên cạn', những con vật nào thuộc nhóm sống dưới nước?",
+    "options": [
+      "Con mèo, con chó",
+      "Con voi, con ngựa",
+      "Cá mập, tôm, cá hề",
+      "Sư tử, con hổ"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án C.** SGK trang 36: **Cá mập, tôm, cá hề** là các con vật sống dưới nước.",
+    "hint": "Gợi ý: Cá mập, tôm, cá hề là các con vật sống dưới nước.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "medium",
+    "question": "Khi tiếp tục phân loại nhóm 'Các con vật sống trên cạn' thành 'Sống trong rừng' và 'Vật nuôi', con voi thuộc nhóm nào?",
+    "options": [
+      "Các con vật sống dưới nước",
+      "Các con vật sống trong rừng",
+      "Các vật nuôi trong gia đình",
+      "Nhóm gia cầm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án B.** SGK trang 36: Con voi là con vật sống trong rừng (thuộc nhóm sống trên cạn).",
+    "hint": "Gợi ý: Con voi là con vật sống trong rừng (thuộc nhóm sống trên cạn).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "medium",
+    "question": "Khi sắp xếp sách lên giá sách thành 3 nhóm: 'Sách giáo khoa', 'Truyện, thơ', 'Vở viết', quyển sách 'Toán 3' thuộc nhóm nào?",
+    "options": [
+      "Nhóm Truyện, thơ",
+      "Nhóm Vở viết",
+      "Nhóm Sách giáo khoa",
+      "Nhóm Đồ chơi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án C.** SGK trang 36: Sách Toán 3 xếp vào nhóm Sách giáo khoa.",
+    "hint": "Gợi ý: Sách Toán 3 xếp vào nhóm Sách giáo khoa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "medium",
+    "question": "Quyển sách 'Dế Mèn phưu lưu kí' thuộc nhóm nào khi sắp xếp trên giá sách?",
+    "options": [
+      "Nhóm Sách giáo khoa",
+      "Nhóm Truyện, thơ",
+      "Nhóm Vở viết",
+      "Nhóm Báo nhi đồng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án B.** SGK trang 36: Dế Mèn phưu lưu kí xếp vào nhóm Truyện, thơ.",
+    "hint": "Gợi ý: Dế Mèn phưu lưu kí xếp vào nhóm Truyện, thơ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "medium",
+    "question": "Cho các loại rau củ quả: Su hào, Cà rốt, Dưa hấu, Mít, Mồng tơi, Bắp cải. Nhóm 'Rau' gồm những loại nào?",
+    "options": [
+      "Su hào, Cà rốt",
+      "Dưa hấu, Mít",
+      "Mồng tơi, Bắp cải",
+      "Cà rốt, Dưa hấu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án C.** SGK trang 37: Mồng tơi, bắp cải xếp vào nhóm Rau.",
+    "hint": "Gợi ý: Mồng tơi, bắp cải xếp vào nhóm Rau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "hard",
+    "question": "Cho các số từ 1 đến 20. Nếu sắp xếp các số này thành hai nhóm: 'Nhóm số lẻ' và 'Nhóm số chẵn', mỗi nhóm sẽ có bao nhiêu số?",
+    "options": [
+      "5 số",
+      "10 số",
+      "15 số",
+      "20 số"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án B.** SGK trang 37: Số từ 1 đến 20 có **10 số** lẻ và 10 số chẵn.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b7_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sắp xếp để dễ tìm",
+    "difficulty": "hard",
+    "question": "Việc sắp xếp đồ vật hợp lý có tác dụng gì quan trọng nhất khi chúng ta cần dùng đến đồ vật đó?",
+    "options": [
+      "Tìm kiếm đúng và nhanh hơn nhờ quy tắc sắp xếp",
+      "Giúp đồ vật không bao giờ bị cũ",
+      "Giúp đồ vật tự động di chuyển",
+      "Làm cho nhà rộng hơn"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án A.** SGK trang 35: **Tìm kiếm đúng và nhanh hơn nhờ quy tắc sắp xếp**.",
+    "hint": "Gợi ý: Tìm kiếm đúng và nhanh hơn nhờ quy tắc sắp xếp.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "easy",
+    "question": "Sơ đồ hình cây là loại sơ đồ có đặc điểm gì nổi bật?",
+    "options": [
+      "Bắt đầu với một 'gốc', phân thành các nhánh, mỗi nhánh lại phân thành nhánh con hoặc lá",
+      "Là hình tròn khép kín không có nhánh",
+      "Chỉ bao gồm các con số ngẫu nhiên",
+      "Chỉ có một dòng chữ kéo dài"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 39 ghi rõ: 'Sơ đồ hình cây bắt đầu với một gốc, phân thành các nhánh. Mỗi nhánh lại phân thành các nhánh con hoặc lá...'.",
+    "hint": "Sơ đồ hình cây bắt đầu từ một 'gốc', chia ra các 'nhánh' lớn, rồi đến các nhánh nhỏ và 'lá'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "easy",
+    "question": "Để biểu diễn một cách sắp xếp, phân loại cụ thể một cách đơn giản, trực quan, chúng ta dùng sơ đồ nào?",
+    "options": [
+      "Sơ đồ hình tròn",
+      "Sơ đồ hình cây",
+      "Bảng số liệu",
+      "Sơ đồ hình cột"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 39 xác nhận: 'Có thể biểu diễn một cách sắp xếp, phân loại cụ thể bằng sơ đồ hình cây.'",
+    "hint": "Gợi ý: 'Có thể biểu diễn một cách sắp xếp, phân loại cụ thể bằng sơ đồ hình cây.'",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "easy",
+    "question": "Thông tin trong máy tính được lưu trữ dưới dạng các đối tượng cơ bản nào?",
+    "options": [
+      "Tệp (File)",
+      "Công tắc điện",
+      "Chuột máy tính",
+      "Bàn phím máy tính"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 40 ghi rõ: 'Tệp: Thông tin trong máy tính được lưu trữ thành các tệp (tệp văn bản, tệp hình ảnh, tệp video...)'.",
+    "hint": "Gợi ý: 'Tệp: Thông tin trong máy tính được lưu trữ thành các tệp (tệp văn bản, tệp hình ảnh, tệp video...)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "easy",
+    "question": "Để dễ quản lý và tìm kiếm, các tệp trong máy tính được sắp xếp trong các đối tượng nào?",
+    "options": [
+      "Màn hình",
+      "Thư mục (Folder)",
+      "Dây cáp",
+      "Loa máy tính"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 40 ghi rõ: 'Thư mục: Các tệp được sắp xếp trong các thư mục để dễ quản lý và tìm kiếm...'.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "easy",
+    "question": "Biểu tượng của thư mục trong máy tính thường có hình dạng giống vật gì?",
+    "options": [
+      "Hình chiếc kẹp giấy (hoặc kẹp hồ sơ/bìa màu vàng)",
+      "Hình đĩa nhạc",
+      "Hình ngọn núi",
+      "Hình bức tranh"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 40 ghi rõ: 'Biểu tượng của thư mục thường là hình kẹp giấy' (hoặc hình kẹp hồ sơ màu vàng trên màn hình máy tính).",
+    "hint": "Thư mục thường có biểu tượng hình kẹp hồ sơ màu vàng, dùng để chứa các tệp và thư mục con.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "easy",
+    "question": "Thư mục nằm bên trong một thư mục khác được gọi là gì?",
+    "options": [
+      "Thư mục gốc",
+      "Thư mục con",
+      "Tệp văn bản",
+      "Ổ đĩa"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 40 ghi rõ: 'Một thư mục có thể chứa các thư mục khác gọi là các thư mục con.'",
+    "hint": "Gợi ý: 'Một thư mục có thể chứa các thư mục khác gọi là các thư mục con.'",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "medium",
+    "question": "Phát biểu nào sau đây là BẮT BUỘC đúng đối với tên các thư mục con?",
+    "options": [
+      "Các thư mục con trong CÙNG một thư mục KHÔNG ĐƯỢC trùng tên",
+      "Tất cả các thư mục con trong máy tính phải trùng tên",
+      "Thư mục con không được phép đặt tên bằng tiếng Việt",
+      "Thư mục con bắt buộc phải có chữ số"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 40 nêu quy tắc bắt buộc: 'Các thư mục con trong cùng thư mục không được trùng tên.'",
+    "hint": "Gợi ý: 'Các thư mục con trong cùng thư mục không được trùng tên.'",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "medium",
+    "question": "Các thư mục và tệp trong máy tính được lưu trữ lớn nhất trong đối tượng nào?",
+    "options": [
+      "Bàn phím",
+      "Ổ đĩa (C:, D:, E:...)",
+      "Chuột",
+      "Màn hình"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 40 ghi rõ: 'Ổ đĩa: Các thư mục và tệp được lưu trữ trong các ổ đĩa. Ổ đĩa thường được đặt tên là C:, D:, E:...'.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "medium",
+    "question": "Ổ đĩa trong máy tính (như C:, D:) còn được gọi là gì?",
+    "options": [
+      "Thư mục con",
+      "Thư mục gốc",
+      "Tệp hình ảnh",
+      "Tệp video"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 40 ghi rõ: 'Ổ đĩa còn gọi là thư mục gốc.'",
+    "hint": "Gợi ý: 'Ổ đĩa còn gọi là thư mục gốc.'",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "medium",
+    "question": "Ổ đĩa, thư mục và tệp trong máy tính được tổ chức, sắp xếp dưới dạng cấu trúc nào?",
+    "options": [
+      "Sơ đồ hình cây (cấu trúc cây thư mục)",
+      "Dạng đường thẳng kéo dài",
+      "Dạng lưới ngẫu nhiên",
+      "Dạng vòng tròn"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 41 kết luận: 'Ổ đĩa, thư mục và tệp trong máy tính được tổ chức, sắp xếp dưới dạng sơ đồ hình cây.'",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "hard",
+    "question": "Phát biểu nào sau đây là ĐÚNG khi nói về việc lưu trữ tệp và thư mục?",
+    "options": [
+      "Hai tệp cùng tên CÓ THỂ nằm ở hai thư mục khác nhau",
+      "Một ổ đĩa chỉ chứa được tối đa 1 thư mục",
+      "Một thư mục không thể chứa tệp nào",
+      "Thư mục con được phép trùng tên trong cùng một thư mục cha"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 41 (Hộp kiểm tra câu 1): 'Có thể có hai tệp cùng tên nằm ở hai thư mục khác nhau' là khẳng định đúng.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b8_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+    "difficulty": "hard",
+    "question": "Trong cây thư mục: Ổ đĩa D: -> Truyen tranh -> Co-nan, tệp Anh.jpg nằm trong thư mục Truyen tranh. Thư mục mẹ của Co-nan là thư mục nào?",
+    "options": [
+      "Truyen tranh",
+      "Truyen co tich",
+      "Co-nan",
+      "Ổ đĩa C:"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dựa vào Hình 50 SGK trang 40, thư mục Co-nan nằm bên trong thư mục **Truyen tranh**, do đó Truyen tranh là thư mục mẹ của Co-nan.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "easy",
+    "question": "Để tạo một thư mục mới trong cửa sổ quản lý tệp, em nháy chuột phải vào vùng trống và chọn lệnh nào?",
+    "options": [
+      "New -> Folder",
+      "New -> File",
+      "Copy -> Paste",
+      "Delete -> Folder"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Theo SGK Tin học 3 Bài 9 trang 42, quy trình tạo thư mục mới bằng chuột: Nháy chuột phải vào vùng trống -> chọn New -> chọn Folder.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "easy",
+    "question": "Muốn mở một thư mục để xem các tệp bên trong, em thực hiện thao tác chuột nào?",
+    "options": [
+      "Nháy chuột vào thư mục",
+      "Nháy đúp chuột vào thư mục",
+      "Nháy chuột phải vào thư mục",
+      "Kéo thả thư mục"
+    ],
+    "correctIndex": 1,
+    "explanation": "*Theo SGK Tin học 3 Bài 9, thao tác nháy đúp chuột (nhấn nhanh hai lần nút trái chuột) vào biểu tượng thư mục dùng để mở thư mục đó.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "easy",
+    "question": "Khi muốn đổi tên một thư mục đã có, em nháy chuột phải vào thư mục đó và chọn lệnh nào?",
+    "options": [
+      "Delete",
+      "Rename",
+      "Cut",
+      "Copy"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK Tin học 3 Bài 9 trang 43 hướng dẫn: Nháy chuột phải vào thư mục cần đổi tên -> chọn **Rename**, sau đó gõ tên mới và nhấn Enter.",
+    "hint": "Gợi ý: Nháy chuột phải vào thư mục cần đổi tên -> chọn Rename, sau đó gõ tên mới và nhấn Enter.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "easy",
+    "question": "Để xóa một thư mục không còn sử dụng, em nháy chuột phải vào thư mục đó và chọn lệnh nào?",
+    "options": [
+      "Rename",
+      "Delete",
+      "Open",
+      "Paste"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK Tin học 3 Bài 9 trang 44 hướng dẫn: Nháy chuột phải vào thư mục cần xóa -> chọn **Delete** để thực hiện xóa thư mục khỏi máy tính.",
+    "hint": "Lệnh Delete dùng để xóa thư mục hoặc tệp không còn sử dụng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "easy",
+    "question": "Bước cuối cùng sau khi gõ tên mới cho thư mục khi đổi tên là gì?",
+    "options": [
+      "Nhấn phím Enter",
+      "Nhấn phím Spacebar",
+      "Nhấn phím Shift",
+      "Tắt máy tính"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Sau khi gõ tên thư mục mới, em phải nhấn phím Enter trên bàn phím để máy tính ghi nhận và hoàn tất việc đổi tên.",
+    "hint": "Gợi ý: Sau khi gõ tên thư mục mới, em phải nhấn phím Enter trên bàn phím để máy tính ghi nhận và hoàn tất việc đổi tên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "easy",
+    "question": "Để đóng cửa sổ thư mục đang mở, em nháy chuột vào nút nào ở góc trên bên phải cửa sổ?",
+    "options": [
+      "Nút dấu trừ (-)",
+      "Nút ô vuông ([])",
+      "Nút dấu nhân (x)",
+      "Nút mũi tên"
+    ],
+    "correctIndex": 2,
+    "explanation": "***Nút dấu nhân (x)** màu đỏ ở góc trên bên phải cửa sổ dùng để đóng cửa sổ ứng dụng hoặc cửa sổ thư mục.",
+    "hint": "Gợi ý: Nút dấu nhân (x) màu đỏ ở góc trên bên phải cửa sổ dùng để đóng cửa sổ ứng dụng hoặc cửa sổ thư mục.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "medium",
+    "question": "Trong thực hành, bạn An muốn tạo thư mục 'HOC TAP' trong ổ đĩa D:. Đầu tiên An phải làm gì?",
+    "options": [
+      "Mở ổ đĩa D:",
+      "Nhấn nút Shut down",
+      "Xóa ổ đĩa D:",
+      "Mở máy in"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Muốn tạo thư mục tại vị trí nào, em phải di chuyển mở đúng vị trí đó (ở đây là mở ổ đĩa D:) trước khi thực hiện lệnh tạo thư mục.",
+    "hint": "Gợi ý: ) trước khi thực hiện lệnh tạo thư mục.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "medium",
+    "question": "Khi thực hiện đổi tên thư mục 'Toan' thành 'Toan 3', tên thư mục sau khi đổi là gì?",
+    "options": [
+      "Toan",
+      "Toan 3",
+      "ToanToan 3",
+      "Thư mục mới"
+    ],
+    "correctIndex": 1,
+    "explanation": "*Lệnh Rename sẽ thay thế tên cũ ('Toan') bằng tên mới được gõ vào ('**Toan 3**').",
+    "hint": "Gợi ý: Lệnh Rename sẽ thay thế tên cũ ('Toan') bằng tên mới được gõ vào ('Toan 3').",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "medium",
+    "question": "Sau khi xóa thư mục 'Thu nhap', thư mục đó sẽ như thế nào?",
+    "options": [
+      "Vẫn còn nguyên vị trí cũ",
+      "Không còn xuất hiện trong thư mục chứa nó nữa",
+      "Tự động đổi tên",
+      "Biến thành tệp ảnh"
+    ],
+    "correctIndex": 1,
+    "explanation": "*Lệnh Delete làm biến mất thư mục và các nội dung bên trong khỏi danh sách hiển thị của thư mục chứa nó.",
+    "hint": "Lệnh Delete dùng để xóa thư mục hoặc tệp không còn sử dụng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "medium",
+    "question": "Ngoài cách nháy chuột phải -> New -> Folder, em có thể tạo nhanh thư mục mới bằng nút nào trên dải lệnh cửa sổ?",
+    "options": [
+      "New folder",
+      "Delete",
+      "Rename",
+      "Close"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Trên thanh công cụ / dải lệnh của cửa sổ File Explorer có sẵn nút lệnh '**New folder**' giúp tạo nhanh thư mục mới chỉ bằng một nháy chuột.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Thực hành với tệp và thư mục trong máy tính'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "hard",
+    "question": "Để xem danh sách các tệp và thư mục con nằm trong thư mục 'TIN HOC', em cần làm gì?",
+    "options": [
+      "Đổi tên thư mục 'TIN HOC'",
+      "Mở thư mục 'TIN HOC'",
+      "Xóa thư mục 'TIN HOC'",
+      "Tắt màn hình"
+    ],
+    "correctIndex": 1,
+    "explanation": "*Chỉ khi mở thư mục 'TIN HOC' (bằng cách nháy đúp chuột), các tệp và thư mục con bên trong mới hiển thị trên màn hình.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b9_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "hard",
+    "question": "Ý nào sau đây là lưu ý quan trọng khi thao tác với tệp và thư mục trong máy tính?",
+    "options": [
+      "Không tự ý xóa thư mục hoặc tệp không phải của mình",
+      "Xóa hết tất cả thư mục trong máy tính",
+      "Đổi tên tất cả thư mục hệ thống",
+      "Tạo hàng trăm thư mục trùng tên"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK lưu ý tính văn minh và an toàn dữ liệu: Tuyệt đối không xóa hay đổi tên các tệp/thư mục của người khác hoặc các tệp hệ thống.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "easy",
+    "question": "Những thông tin cá nhân và gia đình nào sau đây có thể được lưu trữ trong máy tính?",
+    "options": [
+      "Họ tên, ngày sinh, địa chỉ nhà, số điện thoại",
+      "Ảnh gia đình, video kỉ niệm",
+      "Mật khẩu tài khoản và thông tin ngân hàng",
+      "Tất cả các thông tin trên"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trích SGK Tin học 3 trang 46: Tuỳ mục đích sử dụng, nhiều thông tin cá nhân và gia đình có thể được lưu trữ trong máy tính như: họ tên, ngày sinh, địa chỉ, số điện thoại, ảnh, video, mật khẩu, thông tin ngân hàng...",
+    "hint": "Giữ bí mật mật khẩu và thông tin gia đình; không chia sẻ với người lạ trên mạng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "easy",
+    "question": "Thông tin lưu trữ trong máy tính có thể được trao đổi với các máy tính khác thông qua những cách nào?",
+    "options": [
+      "Chỉ thông qua mạng Internet",
+      "Thông qua mạng Internet hoặc các thiết bị lưu trữ như USB, thẻ nhớ",
+      "Chỉ bằng cách in ra giấy",
+      "Không thể trao đổi được với máy tính khác"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 47: Thông tin lưu trữ trong máy tính có thể gửi đến các máy tính khác thông qua Internet hoặc các thiết bị lưu trữ như USB, thẻ nhớ...",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Bảo vệ thông tin khi dùng máy tính'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "easy",
+    "question": "Thiết bị nào sau đây được dùng để lưu trữ và trao đổi thông tin giữa các máy tính mà không cần mạng Internet?",
+    "options": [
+      "Bàn phím máy tính",
+      "Thẻ nhớ hoặc ổ đĩa USB",
+      "Màn hình máy tính",
+      "Con trỏ chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 47: USB và thẻ nhớ là các thiết bị lưu trữ và trao đổi thông tin trực tiếp giữa các máy tính.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "easy",
+    "question": "Việc người xấu lợi dụng thông tin cá nhân hoặc gia đình em có thể gây ra hậu quả nguy hiểm nào?",
+    "options": [
+      "Gửi các nội dung xấu, độc hại hoặc dụ dỗ tham gia trò chơi trực tuyến",
+      "Sử dụng thông tin bí mật để đe dọa, bắt nạt trên Internet",
+      "Mạo danh, lừa đảo hoặc tống tiền gia đình",
+      "Tất cả các hậu quả trên"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trích SGK Tin học 3 trang 48: Nếu thông tin rơi vào tay kẻ xấu, chúng có thể gửi trang web xấu, đe dọa, bắt nạt trên Internet, lừa đảo, mạo danh hoặc tống tiền gia đình.",
+    "hint": "Giữ bí mật mật khẩu và thông tin gia đình; không chia sẻ với người lạ trên mạng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "easy",
+    "question": "Để bảo vệ thông tin cá nhân khi giao tiếp qua máy tính, em NÊN làm điều nào sau đây?",
+    "options": [
+      "Cung cấp ngay họ tên và địa chỉ nhà cho bất kì ai hỏi trên mạng",
+      "Giữ bí mật mật khẩu khi dùng máy tính và tài khoản",
+      "Tự ý gửi ảnh gia đình cho người lạ trên Internet",
+      "Đăng số điện thoại của bố mẹ lên các trang web lạ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 48 (Hộp kiến thức): Bảo vệ thông tin cá nhân và gia đình bằng cách: không cung cấp tên và địa chỉ cho người lạ, bảo vệ mật khẩu khi dùng máy tính.",
+    "hint": "Giữ bí mật mật khẩu và thông tin gia đình; không chia sẻ với người lạ trên mạng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "easy",
+    "question": "Em KHÔNG NÊN chia sẻ rộng rãi thông tin nào sau đây trên mạng Internet?",
+    "options": [
+      "Một bài thơ em yêu thích",
+      "Tên cuốn sách em vừa đọc xong",
+      "Họ tên, địa chỉ nhà và số điện thoại của bố mẹ",
+      "Bức tranh em tự vẽ phong cảnh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trích SGK Tin học 3 trang 48-49: Không nên chia sẻ rộng rãi thông tin cá nhân và gia đình như họ tên, địa chỉ nhà, số điện thoại của bố mẹ để tránh bị kẻ xấu lợi dụng.",
+    "hint": "Internet là kho thông tin khổng lồ và được cập nhật thường xuyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "medium",
+    "question": "Khi có một người lạ trên Internet hỏi xin địa chỉ nhà và số điện thoại của bố mẹ em, em nên xử lý như thế nào?",
+    "options": [
+      "Cho ngay vì nghĩ bạn đó muốn làm quen",
+      "Tuyệt đối không cung cấp và báo ngay với bố mẹ hoặc thầy cô",
+      "Đổi lấy đồ chơi của người đó",
+      "Nhập địa chỉ nhà của bạn khác"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 48: Không tùy tiện cung cấp thông tin cá nhân cho người lạ và cần báo ngay cho người lớn tin cậy khi gặp tình huống nghi ngờ.",
+    "hint": "Giữ bí mật mật khẩu và thông tin gia đình; không chia sẻ với người lạ trên mạng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "medium",
+    "question": "Mật khẩu máy tính hoặc tài khoản giúp chúng ta điều gì?",
+    "options": [
+      "Làm máy tính chạy nhanh hơn",
+      "Ngăn người khác tự ý truy cập và sử dụng thông tin trong máy tính của em",
+      "Tự động kết nối Internet",
+      "Thay đổi màu sắc bàn phím"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 49: Đặt mật khẩu cho máy tính để người khác không thể tự ý sử dụng thông tin trong máy tính.",
+    "hint": "Giữ bí mật mật khẩu và thông tin gia đình; không chia sẻ với người lạ trên mạng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "medium",
+    "question": "Nếu em nhận được một tệp tin hoặc đường link từ một người hoàn toàn không quen biết gửi qua Internet, em nên làm gì?",
+    "options": [
+      "Mở ngay ra xem có gì hay không",
+      "Không tự ý mở hay tải về, thông báo với người lớn mà em tin cậy",
+      "Tải về và gửi cho tất cả các bạn trong lớp",
+      "Lưu tệp đó vào ổ đĩa D: ngay lập tức"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 48: Không gửi và nhận tệp từ người không quen biết để phòng tránh virus, mã độc hoặc nội dung xấu.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "medium",
+    "question": "Việc người xấu mạo danh em hoặc người thân trên Internet để làm việc xấu gọi là gì?",
+    "options": [
+      "Hành vi học tập trực tuyến",
+      "Hành vi lợi dụng, lừa đảo thông tin cá nhân",
+      "Trò chơi giải trí thông thường",
+      "Thao tác lưu trữ dữ liệu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 48: Kẻ xấu có thể mạo danh em hoặc các thành viên trong gia đình để lừa đảo, làm việc xấu hoặc tống tiền.",
+    "hint": "Gợi ý: Kẻ xấu có thể mạo danh em hoặc các thành viên trong gia đình để lừa đảo, làm việc xấu hoặc tống tiền.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "hard",
+    "question": "Khi em gặp rắc rối, bị đe dọa hoặc làm phiền bởi người xấu trên Internet, em nên làm gì đầu tiên?",
+    "options": [
+      "Giấu kín không cho ai biết vì sợ bị mắng",
+      "Chia sẻ ngay với bố mẹ hoặc thầy cô giáo - người lớn em tin cậy",
+      "Cãi nhau với người xấu trên mạng",
+      "Tắt máy tính và không bao giờ học nữa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 48: Hãy chia sẻ ngay với người lớn mà em tin cậy (bố mẹ, thầy cô) để nhận sự giúp đỡ và bảo vệ kịp thời.",
+    "hint": "Gợi ý: Hãy chia sẻ ngay với người lớn mà em tin cậy (bố mẹ, thầy cô) để nhận sự giúp đỡ và bảo vệ kịp thời.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b10_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bảo vệ thông tin khi dùng máy tính",
+    "difficulty": "hard",
+    "question": "Hành động nào sau đây thể hiện ý thức bảo vệ thông tin khi dùng máy tính?",
+    "options": [
+      "Cho bạn thân biết mật khẩu máy tính của mình",
+      "Đặt mật khẩu cá nhân cho máy tính và không tiết lộ cho người lạ",
+      "Dán mật khẩu lên màn hình máy tính",
+      "Để mật khẩu là '123456' cho dễ nhớ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trích SGK Tin học 3 trang 48-49: Cần có ý thức bảo vệ mật khẩu, không tiết lộ mật khẩu cho người khác để giữ an toàn dữ liệu.",
+    "hint": "Gợi ý: Cần có ý thức bảo vệ mật khẩu, không tiết lộ mật khẩu cho người khác để giữ an toàn dữ liệu.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "easy",
+    "question": "Biểu tượng của phần mềm trình chiếu Microsoft PowerPoint trên màn hình nền thường có đặc điểm gì?",
+    "options": [
+      "Biểu tượng hình chữ P màu đỏ sẫm/cam",
+      "Biểu tượng hình chữ W màu xanh dương",
+      "Biểu tượng hình kẹp giấy màu vàng",
+      "Biểu tượng hình chiếc bàn phím"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Trang 50 SGK Tin học 3 chỉ rõ biểu tượng của phần mềm trình chiếu Microsoft PowerPoint có hình chữ P nổi bật trên màn hình nền.",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "easy",
+    "question": "Để khởi động phần mềm trình chiếu PowerPoint trên màn hình nền, em thực hiện thao tác chuột nào?",
+    "options": [
+      "Nháy chuột vào biểu tượng",
+      "Nháy đúp chuột vào biểu tượng phần mềm",
+      "Nháy nút phải chuột",
+      "Kéo thả chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "*Theo SGK trang 50 (Nhiệm vụ 1), để khởi động phần mềm trình chiếu, em nháy đúp chuột vào biểu tượng hình chữ P trên màn hình nền.",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "easy",
+    "question": "Trang đầu tiên khi mở một bài trình chiếu mới thường được gọi là gì và có sẵn các khung văn bản nào?",
+    "options": [
+      "Trang tiêu đề (chứa khung tên bài và tên người trình bày)",
+      "Trang kết thúc",
+      "Trang nội dung chi tiết",
+      "Trang chèn hình ảnh"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK trang 51 mô tả: Trang đầu tiên của bài trình chiếu thường có sẵn hai Khung văn bản gồm tên bài trình chiếu (tiêu đề) và tên người trình bày.",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "easy",
+    "question": "Để gõ chữ vào trang chiếu, em thực hiện thao tác nào trước tiên?",
+    "options": [
+      "Nháy chuột vào Khung văn bản để xuất hiện con trỏ soạn thảo",
+      "Nhấn nút công tắc màn hình",
+      "Rút dây cắm chuột",
+      "Nháy đúp chuột vào thanh tiêu đề"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK trang 51 ghi rõ: Nháy chuột vào Khung văn bản để nhập nội dung chữ vào trang chiếu.",
+    "hint": "Nhấn phím F5 trên bàn phím để bắt đầu bài trình chiếu toàn màn hình từ trang đầu tiên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "easy",
+    "question": "Muốn thêm một trang chiếu mới vào bài trình chiếu, em chọn nút lệnh nào trong dải lệnh Home?",
+    "options": [
+      "New Slide",
+      "Delete Slide",
+      "Save",
+      "Layout"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Theo SGK trang 51 (Bước 2), trong dải lệnh Home, em nháy chuột vào nút lệnh **New Slide** để thêm một trang chiếu mới.",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "easy",
+    "question": "Để đưa một hình ảnh từ máy tính vào trang chiếu, em nháy chuột vào nút lệnh Picture trong dải lệnh nào?",
+    "options": [
+      "Dải lệnh Home",
+      "Dải lệnh Insert",
+      "Dải lệnh Design",
+      "Dải lệnh View"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK trang 52 (Bước 3) hướng dẫn: Trong dải lệnh Insert, nháy chuột vào nút lệnh Picture để chèn hình ảnh vào trang chiếu.",
+    "hint": "Nhấn phím F5 trên bàn phím để bắt đầu bài trình chiếu toàn màn hình từ trang đầu tiên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "medium",
+    "question": "Khi chèn hình ảnh vào trang chiếu, xung quanh hình ảnh xuất hiện bao nhiêu nút tròn để điều chỉnh kích thước?",
+    "options": [
+      "2 nút tròn",
+      "4 nút tròn",
+      "8 nút tròn",
+      "10 nút tròn"
+    ],
+    "correctIndex": 2,
+    "explanation": "*SGK trang 52 mô tả: Khi nháy chuột chọn hình ảnh trên trang chiếu, xung quanh hình ảnh sẽ xuất hiện **8 nút tròn**.",
+    "hint": "Nhấn phím F5 trên bàn phím để bắt đầu bài trình chiếu toàn màn hình từ trang đầu tiên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "medium",
+    "question": "Để phóng to hoặc thu nhỏ hình ảnh trên trang chiếu, em di chuyển con trỏ chuột đến nút tròn ở góc đến khi con trỏ có dạng mũi tên 2 chiều rồi thực hiện thao tác nào?",
+    "options": [
+      "Nháy chuột",
+      "Kéo thả chuột",
+      "Nháy đúp chuột",
+      "Nháy nút phải chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK trang 52 hướng dẫn: Di chuyển con trỏ chuột đến nút tròn ở góc đến khi có dạng mũi tên hai chiều thì kéo thả chuột để phóng to hoặc thu nhỏ hình ảnh.",
+    "hint": "Chuột máy tính giúp điều khiển con trỏ và thao tác chọn, mở đối tượng nhanh chóng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "medium",
+    "question": "Phím nào trên bàn phím được dùng để bắt đầu trình chiếu bài trình chiếu toàn màn hình?",
+    "options": [
+      "Phím F5 (hoặc nút Slide show)",
+      "Phím Enter",
+      "Phím Spacebar",
+      "Phím Esc"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Theo SGK trang 53 (Lưu ý): Nhấn phím F5 (hoặc nháy chuột vào nút Slide show) để trình chiếu bài trình chiếu toàn màn hình.",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "medium",
+    "question": "Khi đang ở chế độ trình chiếu toàn màn hình, em nhấn phím nào để thoát khỏi chế độ trình chiếu?",
+    "options": [
+      "Phím Esc",
+      "Phím Enter",
+      "Phím F5",
+      "Phím Shift"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK trang 53 ghi chú: Nhấn phím Esc trên bàn phím để tắt chế độ trình chiếu và quay lại màn hình soạn thảo.",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "hard",
+    "question": "Nếu gõ sai một kí tự trong lúc nhập văn bản trên trang chiếu, em nhấn phím nào để xóa?",
+    "options": [
+      "Phím Backspace",
+      "Phím Shift",
+      "Phím Caps Lock",
+      "Phím Alt"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK trang 53 ghi rõ: Nếu gõ sai, em nhấn phím Backspace để xóa kí tự gõ sai.",
+    "hint": "Lệnh Delete dùng để xóa thư mục hoặc tệp không còn sử dụng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b11_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài trình chiếu của em",
+    "difficulty": "hard",
+    "question": "Để lưu bài trình chiếu lần đầu tiên, em chọn lệnh Save trong bảng chọn File, sau đó nhập tên tệp vào ô nào trong cửa sổ Save As?",
+    "options": [
+      "Ô File name",
+      "Ô Save as type",
+      "Ô Search",
+      "Ô New folder"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Theo SGK trang 54 (Nhiệm vụ 3), trong cửa sổ Save As, em chọn thư mục lưu tệp, gõ tên tệp vào ô File name rồi nháy nút Save.",
+    "hint": "Tệp (file) là đối tượng chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video) trong máy tính.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "easy",
+    "question": "Phần mềm nào được giới thiệu trong SGK Tin học 3 Bài 12 giúp em khám phá thế giới tự nhiên?",
+    "options": [
+      "Kiran's Typing Tutor",
+      "Basic Mouse Skills",
+      "Kids Games Learning Science",
+      "Microsoft PowerPoint"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK Tin học 3 (Trang 55) giới thiệu phần mềm **Kids Games Learning Science** giúp học sinh khám phá thế giới tự nhiên như Hệ Mặt Trời và vòng đời động vật.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Tìm hiểu về thế giới tự nhiên'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "easy",
+    "question": "Nhờ sử dụng máy tính, con người có thể tìm hiểu về thế giới tự nhiên như thế nào?",
+    "options": [
+      "Rất khó khăn và tốn nhiều thời gian",
+      "Sinh động và trực quan",
+      "Chỉ xem được chữ, không có hình ảnh",
+      "Chỉ quan sát được các đồ vật trong phòng"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 55) nêu rõ: Nhờ sử dụng máy tính mà con người quan sát được và biết thêm về thế giới tự nhiên một cách sinh động và trực quan.",
+    "hint": "Gợi ý: Nhờ sử dụng máy tính mà con người quan sát được và biết thêm về thế giới tự nhiên một cách sinh động và trực quan.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "easy",
+    "question": "Biểu tượng 'SPACE MISSION' trong phần mềm Kids Games Learning Science dùng để khám phá nội dung nào?",
+    "options": [
+      "Vòng đời của loài sâu bướm",
+      "Các loài cây trồng trong vườn",
+      "Hệ Mặt Trời và các hành tinh",
+      "Kĩ năng gõ 10 ngón"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK Tin học 3 (Trang 55-56) hướng dẫn nháy chuột vào biểu tượng Space Mission để tìm hiểu về **Hệ Mặt Trời và các hành tinh**.",
+    "hint": "Gợi ý: SGK Tin học 3 (Trang 55-56) hướng dẫn nháy chuột vào biểu tượng Space Mission để tìm hiểu về Hệ Mặt Trời và các hành tinh.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "easy",
+    "question": "Trong phần mềm, để chọn khám phá một hành tinh trong Hệ Mặt Trời, trước tiên em phải thực hiện thao tác lắp ráp thiết bị nào?",
+    "options": [
+      "Lắp ráp tàu ngầm",
+      "Lắp ráp tên lửa",
+      "Lắp ráp ô tô",
+      "Lắp ráp máy bay"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 56 - Hình 71) yêu cầu kéo thả các bộ phận vào đúng vị trí để lắp ráp tên lửa trước khi điều khiển tên lửa đến các hành tinh.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Tìm hiểu về thế giới tự nhiên'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "easy",
+    "question": "Khi điều khiển tên lửa trong phần mềm, em nháy chuột sang trái hoặc sang phải tên lửa nhằm mục đích gì?",
+    "options": [
+      "Thu thập các ngôi sao và tránh thiên thạch, vật thể bay",
+      "Đổi màu sơn cho tên lửa",
+      "Bật tiếng nhạc nền",
+      "Đóng phần mềm ngay lập tức"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 56 - Bước 6) hướng dẫn nháy chuột sang trái hoặc sang phải tên lửa để điều khiển tên lửa lấy sao hoặc tránh các thiên thạch.",
+    "hint": "Chuột máy tính giúp điều khiển con trỏ và thao tác chọn, mở đối tượng nhanh chóng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "easy",
+    "question": "Quan sát Kim tinh (Venus) qua phần mềm, em biết được đặc điểm nổi bật nào của hành tinh này?",
+    "options": [
+      "Kim tinh là hành tinh có kích thước lớn nhất",
+      "Kim tinh là hành tinh sáng nhất và nóng nhất",
+      "Kim tinh là hành tinh gần Mặt Trời nhất",
+      "Kim tinh là hành tinh duy nhất có sự sống"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 58 -",
+    "hint": "Gợi ý: SGK Tin học 3 (Trang 58 -",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "medium",
+    "question": "Vòng đời phát triển của loài bướm (sâu bướm) gồm có mấy giai đoạn chính?",
+    "options": [
+      "2 giai đoạn",
+      "3 giai đoạn",
+      "4 giai đoạn",
+      "5 giai đoạn"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK Tin học 3 (Trang 57 - 58) nêu rõ vòng đời của bướm gồm **4 giai đoạn** phát triển.",
+    "hint": "Gợi ý: SGK Tin học 3 (Trang 57 - 58) nêu rõ vòng đời của bướm gồm 4 giai đoạn phát triển.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "medium",
+    "question": "Bốn giai đoạn phát triển trong vòng đời của loài sâu bướm xếp theo đúng thứ tự là gì?",
+    "options": [
+      "Sâu bướm -> Trứng -> Con nhộng -> Con bướm",
+      "Trứng -> Con nhộng -> Sâu bướm -> Con bướm",
+      "Trứng -> Sâu bướm -> Con nhộng -> Con bướm",
+      "Con nhộng -> Trứng -> Sâu bướm -> Con bướm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trình tự phát triển chuẩn trong SGK (Trang 57): Eggs (Trứng) -> Caterpillar (Sâu bướm) -> Pupa (Con nhộng) -> Butterfly (Con bướm).",
+    "hint": "Gợi ý: Eggs (Trứng) -> Caterpillar (Sâu bướm) -> Pupa (Con nhộng) -> Butterfly (Con bướm).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "medium",
+    "question": "Trong phần mềm, từ tiếng Anh 'Caterpillar' biểu diễn giai đoạn nào trong vòng đời của sâu bướm?",
+    "options": [
+      "Những quả trứng (Eggs)",
+      "Sâu bướm (Caterpillar)",
+      "Con nhộng (Pupa)",
+      "Con bướm (Butterfly)"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 57) ghi chú thuật ngữ: Caterpillar có nghĩa là Sâu bướm.",
+    "hint": "Gợi ý: Caterpillar có nghĩa là Sâu bướm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "medium",
+    "question": "Ngoài sâu bướm, em còn có thể sử dụng phần mềm để quan sát vòng đời của những loài động vật nào sau đây?",
+    "options": [
+      "Gà, cá, rùa, bọ rùa, ếch",
+      "Chó, mèo, lợn, trâu",
+      "Sư tử, hổ, báo, voi",
+      "Cá mập, cá hề, cá voi"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 58 - Luyện tập 2) liệt kê các loài động vật có thể quan sát vòng đời: gà, cá, rùa, bọ rùa, ếch.",
+    "hint": "Gợi ý: gà, cá, rùa, bọ rùa, ếch.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "hard",
+    "question": "Thao tác chuột chủ yếu em cần sử dụng khi xếp các hình ảnh vào đúng vị trí vòng đời phát triển của động vật trong phần mềm là gì?",
+    "options": [
+      "Nháy đúp chuột",
+      "Kéo thả chuột",
+      "Nháy nút phải chuột",
+      "Lăn nút cuộn chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 57 - Nhiệm vụ 2) hướng dẫn: Chọn hình ảnh và kéo thả vào vị trí tương ứng.",
+    "hint": "Gợi ý: Chọn hình ảnh và kéo thả vào vị trí tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b12_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "hard",
+    "question": "Lợi ích lớn nhất khi sử dụng máy tính để khám phá các hành tinh trong Hệ Mặt Trời là gì?",
+    "options": [
+      "Giúp em bay trực tiếp lên vũ trụ ngay lập tức",
+      "Giúp em quan sát được các hành tinh ở rất xa mà mắt thường không thấy được",
+      "Thay thế hoàn toàn các môn học khác",
+      "Tự động làm hết bài tập cho học sinh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Máy tính cung cấp mô phỏng hình ảnh 3D và dữ liệu sống động về vũ trụ, giúp học sinh quan sát sinh động những sự vật ở quá xa mà mắt thường không thể quan sát được.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Tìm hiểu về thế giới tự nhiên'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "easy",
+    "question": "Cách cầm chuột máy tính bằng tay phải đúng quy tắc là gì?",
+    "options": [
+      "Ngón trỏ đặt nút trái, ngón giữa đặt nút phải, các ngón còn lại giữ hai bên thân chuột",
+      "Ngón giữa đặt nút trái, ngón trỏ đặt nút phải",
+      "Đặt cả 5 ngón tay lên nút trái chuột",
+      "Cầm chuột bằng tay trái tùy thích"
+    ],
+    "correctIndex": 0,
+    "explanation": "*Theo SGK Tin học 3 (trang 20 & 59), cách cầm chuột đúng bằng tay phải: Ngón trỏ đặt lên nút trái chuột, ngón giữa đặt lên nút phải chuột, ngón cái và các ngón còn lại giữ hai bên thân chuột.",
+    "hint": "Gợi ý: Ngón trỏ đặt lên nút trái chuột, ngón giữa đặt lên nút phải chuột, ngón cái và các ngón còn lại giữ hai bên thân chuột.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "easy",
+    "question": "Phần mềm luyện tập thao tác chuột được giới thiệu trong SGK Tin học 3 Bài 13 có tên là gì?",
+    "options": [
+      "Kiran's Typing Tutor",
+      "Basic Mouse Skills",
+      "Kids Games Learning Science",
+      "PowerPoint 2010"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK Tin học 3 (trang 59) giới thiệu phần mềm **Basic Mouse Skills** để rèn luyện các thao tác di chuyển chuột, nháy chuột, nháy đúp chuột, nháy nút phải chuột và kéo thả chuột.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Luyện tập sử dụng chuột'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "easy",
+    "question": "Để khởi động phần mềm Basic Mouse Skills trên màn hình nền, em thực hiện thao tác chuột nào?",
+    "options": [
+      "Nháy chuột vào biểu tượng",
+      "Nháy đúp chuột vào biểu tượng Basic Mouse Skills",
+      "Nháy nút phải chuột",
+      "Kéo thả chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK Tin học 3 (trang 59): Để khởi động một phần mềm ứng dụng trên màn hình nền, ta thực hiện thao tác nháy đúp chuột (nhấn nút trái chuột nhanh 2 lần liên tiếp) vào biểu tượng phần mềm.",
+    "hint": "Màn hình giúp hiển thị kết quả làm việc của máy tính (chữ, hình ảnh, đoạn phim...).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "easy",
+    "question": "Mức 1 (Stage 1) trong phần mềm Basic Mouse Skills dùng để luyện tập thao tác chuột nào?",
+    "options": [
+      "Thao tác di chuyển chuột",
+      "Thao tác nháy chuột",
+      "Thao tác nháy đúp chuột",
+      "Thao tác kéo thả chuột"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK Tin học 3 (trang 60): Mức 1 luyện tập thao tác di chuyển chuột (di chuyển con trỏ chuột đến đúng vị trí hình vuông xuất hiện ngẫu nhiên).",
+    "hint": "Phần mềm Basic Mouse Skills gồm 5 mức luyện tập: di chuyển, nháy chuột, nháy đúp, nháy nút phải và kéo thả.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "easy",
+    "question": "Mức 2 (Stage 2) trong phần mềm Basic Mouse Skills dùng để luyện tập thao tác nào?",
+    "options": [
+      "Di chuyển chuột",
+      "Nháy chuột (Single Click)",
+      "Nháy đúp chuột",
+      "Nháy nút phải chuột"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK Tin học 3 (trang 60): Mức 2 luyện tập thao tác nháy chuột (dùng ngón trỏ nhấn nút trái chuột 1 lần vào hình vuông).",
+    "hint": "Gợi ý: Mức 2 luyện tập thao tác nháy chuột (dùng ngón trỏ nhấn nút trái chuột 1 lần vào hình vuông).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "easy",
+    "question": "Mức 3 (Stage 3) trong phần mềm Basic Mouse Skills dùng để luyện tập thao tác nào?",
+    "options": [
+      "Di chuyển chuột",
+      "Nháy chuột",
+      "Nháy đúp chuột (Double Click)",
+      "Kéo thả chuột"
+    ],
+    "correctIndex": 2,
+    "explanation": "*SGK Tin học 3 (trang 60): Mức 3 luyện tập thao tác nháy đúp chuột (dùng ngón trỏ nhấn nút trái chuột nhanh hai lần liên tiếp).",
+    "hint": "Gợi ý: Mức 3 luyện tập thao tác nháy đúp chuột (dùng ngón trỏ nhấn nút trái chuột nhanh hai lần liên tiếp).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "medium",
+    "question": "Mức 4 (Stage 4) trong phần mềm Basic Mouse Skills dùng để luyện tập thao tác nào?",
+    "options": [
+      "Nháy nút phải chuột (Right Click)",
+      "Nháy chuột trái",
+      "Kéo thả chuột",
+      "Di chuyển chuột"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK Tin học 3 (trang 60): Mức 4 luyện tập thao tác nháy nút phải chuột (dùng ngón giữa nhấn nút phải chuột một lần).",
+    "hint": "Gợi ý: Mức 4 luyện tập thao tác nháy nút phải chuột (dùng ngón giữa nhấn nút phải chuột một lần).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "medium",
+    "question": "Nhiệm vụ của học sinh ở Mức 5 (Stage 5) trong phần mềm Basic Mouse Skills là gì?",
+    "options": [
+      "Nháy đúp vào hình vuông",
+      "Kéo thả biểu tượng vào trong cửa sổ nhỏ",
+      "Lăn nút cuộn chuột",
+      "Nháy nút phải chuột vào ô màu vàng"
+    ],
+    "correctIndex": 1,
+    "explanation": "*SGK Tin học 3 (trang 60 - 61): Ở mức 5, trên màn hình có một cửa sổ nhỏ và một biểu tượng. Nhiệm vụ của em là kéo thả biểu tượng vào trong cửa sổ nhỏ đó.",
+    "hint": "Gợi ý: Ở mức 5, trên màn hình có một cửa sổ nhỏ và một biểu tượng. Nhiệm vụ của em là kéo thả biểu tượng vào trong cửa sổ nhỏ đó.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "medium",
+    "question": "Trong phần mềm Basic Mouse Skills, khi muốn chuyển sang mức luyện tập tiếp theo, em nhấn phím nào?",
+    "options": [
+      "Phím N",
+      "Phím F2",
+      "Phím Q",
+      "Phím Enter"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK Tin học 3 (trang 61): Nhấn phím N để chuyển sang mức tiếp theo (hoặc luyện tập riêng với mức đó).",
+    "hint": "Gợi ý: Nhấn phím N để chuyển sang mức tiếp theo (hoặc luyện tập riêng với mức đó).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "medium",
+    "question": "Phím tắt F2 và Q trong phần mềm Basic Mouse Skills dùng để làm gì?",
+    "options": [
+      "F2 để luyện tập lại từ đầu, Q để kết thúc/thoát",
+      "F2 để thoát, Q để mở lại",
+      "F2 để lưu bài, Q để xóa bài",
+      "F2 để cuộn trang, Q để chọn mức"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK Tin học 3 (trang 61): Nhấn phím F2 để luyện tập lại từ đầu. Nhấn phím Q để kết thúc luyện tập (Quit).",
+    "hint": "Gợi ý: Nhấn phím F2 để luyện tập lại từ đầu. Nhấn phím Q để kết thúc luyện tập (Quit).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "hard",
+    "question": "Khi mở tệp trình chiếu PowerPoint và đưa con trỏ chuột vào vùng soạn thảo, em lăn nút cuộn tiến sẽ có tác dụng gì?",
+    "options": [
+      "Chuyển tới trang chiếu trước trang chiếu hiện tại",
+      "Chuyển tới trang chiếu sau trang chiếu hiện tại",
+      "Xóa trang chiếu hiện tại",
+      "Phóng to chữ"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK Tin học 3 (trang 62): Lăn nút cuộn tiến có tác dụng chuyển tới trang chiếu trước trang chiếu hiện tại. Lăn nút cuộn lùi có tác dụng chuyển tới trang chiếu sau trang chiếu hiện tại.",
+    "hint": "Chuột máy tính giúp điều khiển con trỏ và thao tác chọn, mở đối tượng nhanh chóng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b13_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "hard",
+    "question": "Thao tác nháy đúp chuột được sử dụng chủ yếu trong tình huống nào sau đây?",
+    "options": [
+      "Khởi động phần mềm trên màn hình nền hoặc mở một thư mục",
+      "Di chuyển tệp tin",
+      "Đóng cửa sổ ứng dụng",
+      "Lưu tệp văn bản"
+    ],
+    "correctIndex": 0,
+    "explanation": "*SGK Tin học 3 (trang 22, 42, 62): Thao tác nháy đúp chuột thường dùng để khởi động một phần mềm ứng dụng trên màn hình nền hoặc mở một thư mục để xem nội dung bên trong.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Luyện tập sử dụng chuột'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "easy",
+    "question": "Việc chia một công việc lớn thành các bước nhỏ có tác dụng gì?",
+    "options": [
+      "Giúp công việc trở nên phức tạp hơn",
+      "Giúp công việc dễ hiểu, dễ thực hiện và dễ hoàn thành hơn",
+      "Làm tốn nhiều thời gian hơn",
+      "Làm cho người khác không thực hiện được"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 65): 'Chia một việc thành những việc nhỏ giúp chúng ta dễ hiểu và dễ thực hiện. Hoàn thành các việc nhỏ thì việc ban đầu cũng hoàn thành.'",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Em thực hiện công việc như thế nào?'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "easy",
+    "question": "Trong các bước thực hiện một công việc, mối quan hệ về thứ tự giữa các bước là gì?",
+    "options": [
+      "Các bước muốn làm bước nào trước cũng được",
+      "Các bước phải được sắp xếp và thực hiện theo một thứ tự nhất định",
+      "Chỉ cần thực hiện bước cuối cùng",
+      "Không cần tuân theo thứ tự nào"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 64): 'Có nhiều công việc được thực hiện theo từng bước, mỗi bước là một việc nhỏ và các bước phải được sắp xếp theo một thứ tự nhất định.'",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Em thực hiện công việc như thế nào?'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "easy",
+    "question": "Tình huống nào sau đây mô tả một công việc được thực hiện theo từng bước trước khi đi học buổi sáng?",
+    "options": [
+      "Đi học -> Ăn sáng -> Vệ sinh cá nhân -> Thức dậy",
+      "Thức dậy -> Vệ sinh cá nhân -> Thay quần áo -> Ăn sáng -> Đi giày dép -> Đi học",
+      "Đi giày dép -> Thức dậy -> Vệ sinh cá nhân",
+      "Ăn sáng -> Thức dậy -> Đi học"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 63 - Hình 80): Trình tự đúng các công việc buổi sáng của An là **Thức dậy -> Vệ sinh cá nhân -> Thay quần áo -> Ăn sáng -> Đi giày dép -> Đi học**.",
+    "hint": "Gợi ý: Trình tự đúng các công việc buổi sáng của An là Thức dậy -> Vệ sinh cá nhân -> Thay quần áo -> Ăn sáng -> Đi giày dép -> Đi học.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "easy",
+    "question": "Việc đánh răng hằng ngày có thể được chia thành mấy bước chính như mô tả trong SGK Tin học 3?",
+    "options": [
+      "2 bước",
+      "3 bước",
+      "5 bước (Chuẩn bị, Lấy kem, Chải răng, Súc miệng, Rửa sạch bàn chải)",
+      "10 bước"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK Tin học 3 (Trang 65 - Hình 81): Việc đánh răng được chia thành 5 bước: 1. Chuẩn bị; 2. Lấy kem đánh răng; 3. Chải răng; 4. Súc miệng; 5. Rửa sạch bàn chải.",
+    "hint": "Gợi ý: Việc đánh răng được chia thành 5 bước: 1. Chuẩn bị; 2. Lấy kem đánh răng; 3. Chải răng; 4. Súc miệng; 5. Rửa sạch bàn chải.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "easy",
+    "question": "Bước 'Chải răng' trong công việc đánh răng có thể được chia tiếp thành các việc nhỏ hơn nào?",
+    "options": [
+      "Chải răng cửa, chải răng hàm trái, chải răng hàm phải",
+      "Súc miệng, rửa mặt",
+      "Lấy kem, dọn nhà",
+      "Rửa bàn chải, thay quần áo"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 65 - Hình 82): Việc Chải răng lại có thể chia thành 3 việc nhỏ hơn: Chải răng cửa, Chải răng hàm trái, Chải răng hàm phải.",
+    "hint": "Chia một công việc lớn thành nhiều việc nhỏ theo thứ tự hợp lý giúp hoàn thành công việc dễ dàng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "easy",
+    "question": "Khi thực hiện vẽ một ngôi nhà, các bước thực hiện đúng trình tự từ cơ bản đến chi tiết là gì?",
+    "options": [
+      "Vẽ cửa sổ -> Vẽ mái nhà -> Vẽ khung nhà -> Tô màu",
+      "Vẽ khung và mái nhà -> Vẽ khung cửa ra vào -> Vẽ cánh cửa -> Vẽ cửa sổ",
+      "Vẽ cánh cửa -> Vẽ mái nhà -> Vẽ khung",
+      "Tô màu -> Vẽ cửa sổ -> Vẽ khung nhà"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 64 - Mục 1): Vẽ ngôi nhà được chia theo trình tự: Bước 1 (Vẽ khung và mái nhà) -> Bước 2 (Vẽ khung cửa ra vào) -> Bước 3 (Vẽ cánh cửa) -> Bước 4 (Vẽ cửa sổ).",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Em thực hiện công việc như thế nào?'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "medium",
+    "question": "Việc trực nhật lớp học mỗi ngày nên được thực hiện như thế nào để hoàn thành nhanh và hiệu quả?",
+    "options": [
+      "Dồn tất cả công việc cho một bạn làm từ đầu đến cuối",
+      "Chia việc trực nhật thành các việc nhỏ hơn (quét nhà, lau bảng, kê bàn ghế) để phân công cho từng bạn",
+      "Không chia việc mà làm tự do",
+      "Bỏ qua không cần làm"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK Tin học 3 (Trang 65): 'Chia việc trực nhật lớp thành những việc nhỏ hơn để phân công cho mỗi bạn trong nhóm thực hiện' giúp công việc hoàn thành nhanh chóng.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Em thực hiện công việc như thế nào?'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "medium",
+    "question": "Khi hướng dẫn Rô-bốt di chuyển về đích trên lưới ô vuông, Rô-bốt thực hiện các lệnh nào?",
+    "options": [
+      "Tiến 1 ô, quay trái, quay phải",
+      "Bay lên cao, lặn xuống",
+      "Chạy nhanh, nhảy qua ô",
+      "Tự động biến mất"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 66 - Luyện tập): Rô-bốt có khả năng thực hiện các lệnh đơn giản: tiến 1 ô, quay trái và quay phải.",
+    "hint": "Rô-bốt thực hiện chính xác từng bước theo lệnh đã được lập trình sẵn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "medium",
+    "question": "Vì sao trước khi đi học em cần Đi giày dép sau khi đã Thay quần áo và Vệ sinh cá nhân?",
+    "options": [
+      "Vì các bước thực hiện công việc phải tuân theo một thứ tự hợp lý và thực tế",
+      "Vì không thể thay quần áo sau khi đi học",
+      "Vì quy định bắt buộc phải làm ngược lại",
+      "Vì tùy hứng không có lý do"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 63): Các bước công việc phải được thực hiện theo một thứ tự nhất định thì công việc mới dễ dàng hoàn thành và đúng thực tế.",
+    "hint": "Gợi ý: Các bước công việc phải được thực hiện theo một thứ tự nhất định thì công việc mới dễ dàng hoàn thành và đúng thực tế.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "medium",
+    "question": "Trong công việc chuẩn bị bài và đồ dùng học tập cho ngày hôm sau, việc nhỏ nào sau đây là phù hợp?",
+    "options": [
+      "Xem trước bài học mới, chuẩn bị đồ dùng học tập, soạn sách vở theo thời khóa biểu",
+      "Mở ti vi xem phim hoạt hình",
+      "Chơi trò chơi điện tử đến khuya",
+      "Gấp sách vở lại không kiểm tra"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 66 - Vận dụng): Các việc nhỏ chuẩn bị bài gồm: xem trước bài học, chuẩn bị đồ dùng học tập, soạn sách vở theo thời khóa biểu.",
+    "hint": "Chia một công việc lớn thành nhiều việc nhỏ theo thứ tự hợp lý giúp hoàn thành công việc dễ dàng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "hard",
+    "question": "Hoàn thành tất cả các việc nhỏ trong một công việc đồng nghĩa với điều gì?",
+    "options": [
+      "Công việc ban đầu cũng được hoàn thành",
+      "Công việc chưa bắt đầu",
+      "Phải làm lại từ đầu",
+      "Công việc bị hỏng"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 65): 'Hoàn thành các việc nhỏ thì việc ban đầu cũng hoàn thành.'",
+    "hint": "Chia một công việc lớn thành nhiều việc nhỏ theo thứ tự hợp lý giúp hoàn thành công việc dễ dàng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b14_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "hard",
+    "question": "Ý nào sau đây mô tả đúng nhất nguyên tắc thực hiện công việc hằng ngày của em?",
+    "options": [
+      "Thực hiện theo từng bước, mỗi bước là một việc nhỏ, sắp xếp theo thứ tự nhất định",
+      "Làm ngẫu nhiên không cần thứ tự",
+      "Chỉ làm việc khó, bỏ qua việc nhỏ",
+      "Làm cùng một lúc tất cả các việc"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 (Trang 64): Hộp kiến thức kết luận có nhiều công việc được thực hiện theo từng bước, mỗi bước là một việc nhỏ và được sắp xếp theo thứ tự nhất định.",
+    "hint": "Gợi ý: Dựa vào kiến thức trọng tâm của bài 'Em thực hiện công việc như thế nào?'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Trong cuộc sống hằng ngày, việc một công việc có được thực hiện hay không phụ thuộc vào yếu tố nào?",
+    "options": [
+      "Phụ thuộc vào sở thích ngẫu nhiên",
+      "Tùy thuộc vào một điều kiện nào đó có xảy ra hay không",
+      "Luôn luôn bắt buộc thực hiện trong mọi hoàn cảnh",
+      "Tùy thuộc vào thời gian trong ngày"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo SGK Tin học 3 Bài 15 (Trang 67), trong cuộc sống có những việc chúng ta chỉ thực hiện nếu một điều kiện nào đó xảy ra.",
+    "hint": "Gợi ý: Theo SGK Tin học 3 Bài 15 (Trang 67), trong cuộc sống có những việc chúng ta chỉ thực hiện nếu một điều kiện nào đó xảy ra.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Tình huống nào sau đây thể hiện một công việc tùy thuộc vào điều kiện?",
+    "options": [
+      "Chuẩn bị đi học, thấy trời mưa nên em chọn mặc áo mưa",
+      "Mặt Trời mọc ở hướng Đông",
+      "Một tuần có 7 ngày",
+      "Mở máy tính ra học bài"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 67 đưa ra ví dụ: Chuẩn bị đi học, thấy trời mưa nên em mặc áo mưa để không bị ướt. Việc mặc áo mưa tùy thuộc vào điều kiện trời có mưa hay không.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Cấu trúc câu nói nào được dùng để diễn đạt một việc có được thực hiện hay không tùy thuộc vào điều kiện?",
+    "options": [
+      "Nếu ... thì",
+      "Vì ... nên",
+      "Tuy ... nhưng",
+      "Nhờ ... mà"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 69 khẳng định: Chúng ta sử dụng cách nói '**Nếu ... thì** ...' để diễn đạt một việc có được thực hiện hay không tùy thuộc vào một điều kiện có xảy ra hay không.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Trong cấu trúc 'Nếu <điều kiện> thì <công việc>', vế đứng sau từ 'Nếu' biểu diễn nội dung gì?",
+    "options": [
+      "Kết quả thực hiện",
+      "Điều kiện xảy ra",
+      "Tên người thực hiện",
+      "Thời gian hoàn thành"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cấu trúc dạng chuẩn SGK: 'Nếu <điều kiện xảy ra> thì <thực hiện việc>'. Vế sau từ 'Nếu' chính là điều kiện xảy ra.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Trong cấu trúc 'Nếu <điều kiện> thì <công việc>', vế đứng sau từ 'thì' biểu diễn nội dung gì?",
+    "options": [
+      "Điều kiện xảy ra",
+      "Công việc được thực hiện",
+      "Lý do hủy bỏ",
+      "Địa điểm thực hiện"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vế đứng sau từ 'thì' là công việc/hành động sẽ được thực hiện khi điều kiện thỏa mãn.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Khi gặp câu: 'Nếu trời không mưa thì Khoa sẽ đi đá bóng', điều kiện để Khoa đi đá bóng là gì?",
+    "options": [
+      "Khoa hoàn thành xong bài tập",
+      "Trời không mưa",
+      "Mẹ cho phép Khoa đi",
+      "Các bạn đến gọi Khoa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ví dụ trong SGK trang 69: 'Nếu trời không mưa thì Khoa sẽ đi đá bóng'. Điều kiện chính là 'trời không mưa'.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "medium",
+    "question": "Ghép nối đúng theo SGK Bài 15: Khi em 'Bị sốt', em sẽ thực hiện công việc nào sau đây?",
+    "options": [
+      "Bơm mực cho bút",
+      "Phơi quần áo",
+      "Dùng nhiệt kế cặp nhiệt độ",
+      "Nói em chào cô ạ"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bảng ghép nối trang 68 SGK: 'Bị sốt' ghép với 'cặp nhiệt độ'.",
+    "hint": "Gợi ý: 'Bị sốt' ghép với 'cặp nhiệt độ'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "medium",
+    "question": "Khi đi đường gặp đèn giao thông dành cho người đi bộ chuyển sang màu đỏ, em cần thực hiện hành động nào?",
+    "options": [
+      "Tiếp tục chạy thật nhanh qua đường",
+      "Dừng lại trên vỉa hè",
+      "Quay đầu đi về nhà",
+      "Nhắm mắt bước tiếp"
+    ],
+    "correctIndex": 1,
+    "explanation": "SGK trang 68, 69: 'Nếu đèn giao thông chuyển sang màu đỏ thì em phải dừng lại'.",
+    "hint": "Gợi ý: 'Nếu đèn giao thông chuyển sang màu đỏ thì em phải dừng lại'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "medium",
+    "question": "Số điện thoại khẩn cấp 111 được sử dụng trong trường hợp nào?",
+    "options": [
+      "Báo cháy khẩn cấp",
+      "Cấp cứu y tế",
+      "Bảo vệ trẻ em",
+      "Cảnh sát trật tự"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK trang 68 liệt kê các số tổng đài khẩn cấp: 111 là số điện thoại bảo vệ trẻ em.",
+    "hint": "Gợi ý: 111 là số điện thoại bảo vệ trẻ em.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "medium",
+    "question": "Chuyển câu 'Khi đi học muộn, lớp em sẽ bị trừ điểm thi đua' sang cấu trúc 'Nếu... thì...' đúng nhất là gì?",
+    "options": [
+      "Nếu lớp bị trừ điểm thi đua thì em đi học muộn",
+      "Nếu em đi học muộn thì lớp em sẽ bị trừ điểm thi đua",
+      "Nếu em đi học đúng giờ thì lớp bị trừ điểm",
+      "Vì em đi học muộn nên lớp bị trừ điểm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bài tập Luyện tập trang 69 SGK: Chuyển sang dạng '**Nếu em đi học muộn thì lớp em sẽ bị trừ điểm thi đua**'.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "hard",
+    "question": "Hướng dẫn phân loại rác hằng ngày theo cách nói 'Nếu... thì...': 'Nếu rác là vỏ chuối, hạt táo...' thì em bỏ vào thùng chứa loại rác nào?",
+    "options": [
+      "Thùng rác hữu cơ",
+      "Thùng giấy loại",
+      "Thùng rác nhựa độc hại",
+      "Thùng rác kim loại"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK trang 70 ví dụ: 'Nếu rác là hạt táo thì bỏ vào thùng chứa rác hữu cơ'.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b15_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "hard",
+    "question": "Trong sơ đồ di chuyển của Rô-bốt, chỉ dẫn 'Nếu đi đến ô chứa quyển sách thì Rô-bốt rẽ trái rồi tiến 2 ô về đích' cho biết điều gì?",
+    "options": [
+      "Rô-bốt luôn rẽ trái ở mọi ô",
+      "Việc rẽ trái và tiến về đích chỉ thực hiện khi Rô-bốt đã đến ô chứa quyển sách",
+      "Rô-bốt không cần đến ô chứa quyển sách",
+      "Rô-bốt tự động biến mất"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thể hiện rõ bản chất công việc thực hiện theo điều kiện: chỉ khi thỏa mãn điều kiện đến ô chứa quyển sách thì Rô-bốt mới rẽ trái và di chuyển tiếp.",
+    "hint": "Cấu trúc điều kiện có dạng 'Nếu (điều kiện) thì (việc cần làm)'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q01",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "easy",
+    "question": "Để thực hiện tốt một công việc, trước tiên chúng ta cần xác định hai yếu tố quan trọng nào?",
+    "options": [
+      "Những gì đã có (đã cho) và kết quả cần đạt được (cần làm gì/sản phẩm nào)",
+      "Tên của các bạn cùng nhóm và thời gian ra chơi",
+      "Màu sắc bàn ghế và kích thước phòng học",
+      "Nhãn hiệu máy tính đang sử dụng"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 trang 71 ghi rõ: 'Để thực hiện tốt một việc, trước tiên chúng ta cần xác định những gì đã có và kết quả cần đạt được của việc đó là gì'.",
+    "hint": "Gợi ý: 'Để thực hiện tốt một việc, trước tiên chúng ta cần xác định những gì đã có và kết quả cần đạt được của việc đó là gì'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q02",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "easy",
+    "question": "Trong dự án 'Trồng hoa trước cửa lớp' của nhóm An, Minh, Khoa, yếu tố nào đóng vai trò là những điều đã cho trước?",
+    "options": [
+      "Thông báo của nhà trường và kế hoạch của lớp",
+      "Phần mềm trình chiếu PowerPoint",
+      "Chiếc máy in trong phòng thư viện",
+      "Các trang trình chiếu đã hoàn thành"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 trang 71 - 72 nêu rõ: **Thông báo của nhà trường và kế hoạch của lớp** là những điều đã cho trước để xây dựng bài trình chiếu.",
+    "hint": "Gợi ý: Thông báo của nhà trường và kế hoạch của lớp là những điều đã cho trước để xây dựng bài trình chiếu.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q03",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "easy",
+    "question": "Sản phẩm số cần tạo ra của ba bạn An, Minh, Khoa trong Hoạt động 1 SGK Bài 16 là gì?",
+    "options": [
+      "Bài trình chiếu về kế hoạch trồng hoa",
+      "Tệp văn bản Microsoft Word 10 trang",
+      "Bức tranh vẽ hoa bằng màu nước",
+      "Một video clip ngắn quay cảnh trường"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 trang 71: Nhóm An, Minh, Khoa cần xây dựng bài trình chiếu để thuyết minh về kế hoạch trồng hoa trước cả lớp.",
+    "hint": "Gợi ý: Nhóm An, Minh, Khoa cần xây dựng bài trình chiếu để thuyết minh về kế hoạch trồng hoa trước cả lớp.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q04",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "easy",
+    "question": "Để xây dựng bài trình chiếu, nhóm An, Minh, Khoa đã chia công việc thành mấy việc nhỏ?",
+    "options": [
+      "2 việc nhỏ",
+      "3 việc nhỏ",
+      "4 việc nhỏ (Lên ý tưởng, Chuẩn bị nội dung, Tạo bài trình chiếu, Hoàn thiện sản phẩm)",
+      "6 việc nhỏ"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK Tin học 3 trang 72 Hình 87 trình bày 4 việc nhỏ: 1. Lên ý tưởng, 2. Chuẩn bị nội dung, 3. Tạo bài trình chiếu, 4. Hoàn thiện sản phẩm.",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q05",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "easy",
+    "question": "Trong 4 việc nhỏ để xây dựng bài trình chiếu, việc nhỏ nào bắt buộc phải thực hiện trên máy tính?",
+    "options": [
+      "Lên ý tưởng cho bài trình chiếu",
+      "Thảo luận nhóm về phân công trồng hoa",
+      "Tạo bài trình chiếu và Hoàn thiện sản phẩm",
+      "Nhặt cỏ và tưới nước hằng ngày"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sử dụng phần mềm trình chiếu PowerPoint trên máy tính là bắt buộc ở việc 3 (Tạo bài trình chiếu) và việc 4 (Hoàn thiện sản phẩm số).",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q06",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "easy",
+    "question": "Nội dung tên bài trình chiếu và tên các thành viên trong nhóm được trình bày ở trang chiếu nào?",
+    "options": [
+      "Trang 1 (Trang giới thiệu)",
+      "Trang 2 (Các việc cần làm)",
+      "Trang 5 (Chăm sóc)",
+      "Trang 6 (Cảm ơn)"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 trang 72: Trang 1 là trang giới thiệu, chứa tên bài trình chiếu và tên các thành viên trong nhóm.",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q07",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "medium",
+    "question": "Theo dự kiến trong SGK, bài trình chiếu 'Dự án trồng hoa trước cửa lớp' có tất cả bao nhiêu trang chiếu?",
+    "options": [
+      "3 trang",
+      "4 trang",
+      "6 trang",
+      "10 trang"
+    ],
+    "correctIndex": 2,
+    "explanation": "SGK Tin học 3 trang 72 - 73 dự kiến bài trình chiếu gồm **6 trang**: Trang 1 (Giới thiệu), Trang 2 (Các việc cần làm), Trang 3 (Chuẩn bị), Trang 4 (Trồng hoa), Trang 5 (Chăm sóc), Trang 6 (Cảm ơn).",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q08",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "medium",
+    "question": "Việc nào sau đây trong dự án trồng hoa KHÔNG THỂ thực hiện bằng máy tính mà phải do con người trực tiếp làm?",
+    "options": [
+      "Soạn thảo văn bản các trang chiếu",
+      "Chèn hình ảnh minh họa cây hoa",
+      "Trực tiếp xới đất, trồng cây hoa vào chậu và tưới nước",
+      "Lưu tệp bài trình chiếu vào máy tính"
+    ],
+    "correctIndex": 2,
+    "explanation": "Việc trực tiếp xới đất, trồng cây hoa và tưới nước là công việc chân tay ngoài thực tế, máy tính không thể làm thay con người.",
+    "hint": "Gợi ý: Việc trực tiếp xới đất, trồng cây hoa và tưới nước là công việc chân tay ngoài thực tế, máy tính không thể làm thay con người.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q09",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "medium",
+    "question": "Trang 6 (Trang cuối cùng) của bài trình chiếu 'Dự án trồng hoa' chứa nội dung chính là gì?",
+    "options": [
+      "Lời cảm ơn thầy cô giáo và các bạn đã lắng nghe",
+      "Danh sách phân công tưới nước",
+      "Hướng dẫn sử dụng phân bón",
+      "Bảng số liệu chi phí mua chậu hoa"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 trang 72: Trang 6 là trang kết thúc, dùng để cảm ơn thầy cô giáo và các bạn đã theo dõi.",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q10",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "medium",
+    "question": "Khi tạo bài trình chiếu trên máy tính ở lứa tuổi học sinh lớp 3, em có thể gõ chữ theo quy tắc nào nếu chưa thạo gõ tiếng Việt?",
+    "options": [
+      "Có thể gõ chữ không dấu",
+      "Bắt buộc gõ tiếng Anh",
+      "Chỉ được vẽ hình không gõ chữ",
+      "Bắt buộc dùng micro thu âm"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 trang 73 lưu ý: 'Em có thể gõ chữ không dấu' khi thực hành trên phần mềm trình chiếu.",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q11",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "hard",
+    "question": "Thao tác chèn hình ảnh minh họa vào trang chiếu giúp bài trình chiếu như thế nào?",
+    "options": [
+      "Trở nên sinh động, hấp dẫn và dễ hiểu hơn",
+      "Làm bài trình chiếu bị lỗi không mở được",
+      "Làm giảm chất lượng bài trình bày",
+      "Tự động tắt máy tính"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chèn hình ảnh giúp bài trình chiếu trực quan, sinh động, thẩm mĩ và thu hút người xem hơn.",
+    "hint": "Phần mềm PowerPoint dùng để tạo và trình chiếu các bài thuyết trình điện tử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_b16_q12",
+    "questionType": "multiple_choice",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "hard",
+    "question": "Trong trò chơi 'Em làm rô-bốt' ở phần Vận dụng SGK Bài 16, bạn đóng vai Rô-bốt đứng ở ô chính giữa chỉ thực hiện theo các lệnh nào?",
+    "options": [
+      "Tiến 1 ô, quay trái và quay phải",
+      "Nhảy cao, chạy nhanh, lùi 2 ô",
+      "Tự động nhặt tất cả đồ vật",
+      "Bay lên trên không"
+    ],
+    "correctIndex": 0,
+    "explanation": "SGK Tin học 3 trang 74: Trò chơi 'Em làm rô-bốt', bạn đóng vai rô-bốt chỉ thực hiện theo các lệnh: tiến 1 ô, quay trái và quay phải.",
+    "hint": "Rô-bốt thực hiện chính xác từng bước theo lệnh đã được lập trình sẵn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_ord_01",
+    "questionType": "ordering",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Xử lý thông tin",
+    "difficulty": "medium",
+    "question": "Sắp xếp 3 bước trong quá trình xử lý thông tin của con người theo đúng thứ tự diễn ra:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Thu nhận thông tin",
+      "Xử lý thông tin (suy nghĩ)",
+      "Quyết định / Hành động"
+    ],
+    "explanation": "Quy trình xử lý thông tin của con người diễn ra theo đúng 3 bước: **Thu nhận thông tin → Xử lý thông tin (bộ não) → Quyết định/Hành động** (SGK Tin học 3 trang 9).",
+    "hint": "Con người thu nhận thông tin qua các giác quan trước, sau đó bộ não xử lý rồi mới đưa ra hành động."
+  },
+  {
+    "id": "th3_ord_02",
+    "questionType": "ordering",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm việc với máy tính",
+    "difficulty": "medium",
+    "question": "Sắp xếp các bước thực hiện thao tác tắt máy tính đúng quy định trên hệ điều hành Windows:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Đóng tất cả các phần mềm đang mở",
+      "Nháy chuột vào nút Start ở góc màn hình",
+      "Nháy chuột vào nút Power",
+      "Nháy chuột chọn lệnh Shut down",
+      "Tắt công tắc màn hình (với máy để bàn)"
+    ],
+    "explanation": "Trình tự tắt máy tính chuẩn: **Đóng phần mềm → Nháy nút Start → Nháy chọn Power → Nháy chọn Shut down → Tắt công tắc màn hình** (SGK Tin học 3 trang 23).",
+    "hint": "Cần đóng các phần mềm trước để lưu dữ liệu, sau đó tắt máy từ nút Start."
+  },
+  {
+    "id": "th3_ord_03",
+    "questionType": "ordering",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Tìm hiểu về thế giới tự nhiên",
+    "difficulty": "medium",
+    "question": "Sắp xếp 4 giai đoạn phát triển trong vòng đời của loài sâu bướm theo đúng trình tự tự nhiên:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Những quả trứng (Eggs)",
+      "Sâu bướm (Caterpillar)",
+      "Con nhộng (Pupa)",
+      "Con bướm (Butterfly)"
+    ],
+    "explanation": "Vòng đời của loài sâu bướm gồm 4 giai đoạn: **Eggs (Trứng) → Caterpillar (Sâu bướm) → Pupa (Con nhộng) → Butterfly (Con bướm)** (SGK Tin học 3 trang 57).",
+    "hint": "Bắt đầu từ những quả trứng nở ra sâu bướm, sâu bướm làm kén thành con nhộng rồi lột xác thành con bướm."
+  },
+  {
+    "id": "th3_ord_04",
+    "questionType": "ordering",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Em thực hiện công việc như thế nào?",
+    "difficulty": "easy",
+    "question": "Sắp xếp 5 bước vệ sinh răng miệng (đánh răng) hằng ngày theo hướng dẫn của SGK Tin học 3:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Chuẩn bị cốc và bàn chải",
+      "Lấy kem đánh răng lên bàn chải",
+      "Chải răng sạch sẽ",
+      "Súc miệng bằng nước sạch",
+      "Rửa sạch bàn chải và cất gọn gàng"
+    ],
+    "explanation": "Quy trình đánh răng gồm 5 bước nhỏ theo thứ tự: **Chuẩn bị → Lấy kem đánh răng → Chải răng → Súc miệng → Rửa sạch bàn chải** (SGK Tin học 3 trang 65).",
+    "hint": "Công việc được bắt đầu từ khâu chuẩn bị dụng cụ đến khi hoàn tất và rửa sạch bàn chải."
+  },
+  {
+    "id": "th3_ord_05",
+    "questionType": "ordering",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc của em và sự trợ giúp của máy tính",
+    "difficulty": "medium",
+    "question": "Sắp xếp 4 việc nhỏ theo đúng trình tự để hoàn thành bài trình chiếu kế hoạch của nhóm:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Lên ý tưởng cho bài trình chiếu",
+      "Chuẩn bị nội dung",
+      "Tạo bài trình chiếu trên máy tính",
+      "Hoàn thiện sản phẩm"
+    ],
+    "explanation": "4 việc nhỏ xây dựng bài trình chiếu: **1. Lên ý tưởng → 2. Chuẩn bị nội dung → 3. Tạo bài trình chiếu → 4. Hoàn thiện sản phẩm** (SGK Tin học 3 trang 72).",
+    "hint": "Trước tiên nhóm cần thảo luận lên ý tưởng và chuẩn bị tài liệu, sau đó mới dùng máy tính để tạo và hoàn thiện trang chiếu."
+  },
+  {
+    "id": "th3_mat_01",
+    "questionType": "matching",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thông tin và quyết định",
+    "difficulty": "easy",
+    "question": "Nối các dạng thông tin thường gặp với ví dụ thực tế tương ứng trong SGK Tin học 3:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Thông tin dạng chữ",
+        "right": "Dòng chữ tên trường trên biển cổng trường"
+      },
+      {
+        "left": "Thông tin dạng âm thanh",
+        "right": "Tiếng chuông đồng hồ báo thức reo buổi sáng"
+      },
+      {
+        "left": "Thông tin dạng hình ảnh",
+        "right": "Bức tranh vẽ phong cảnh thiên nhiên cạnh cổng trường"
+      }
+    ],
+    "explanation": "Ba dạng thông tin cơ bản: **Dạng chữ (dòng chữ tên trường), Dạng âm thanh (tiếng chuông báo thức), Dạng hình ảnh (bức tranh vẽ)** (SGK Tin học 3 trang 7).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_mat_02",
+    "questionType": "matching",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Máy tính và em",
+    "difficulty": "easy",
+    "question": "Nối từng thành phần cơ bản của máy tính để bàn với chức năng chính của nó:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Thân máy",
+        "right": "Chứa bộ não máy tính, thực hiện các lệnh và xử lý thông tin"
+      },
+      {
+        "left": "Màn hình",
+        "right": "Hiển thị kết quả làm việc trực quan của máy tính"
+      },
+      {
+        "left": "Bàn phím",
+        "right": "Nhập thông tin dạng chữ, số, kí hiệu vào máy tính"
+      },
+      {
+        "left": "Chuột máy tính",
+        "right": "Điều khiển máy tính nhanh chóng và thuận tiện"
+      }
+    ],
+    "explanation": "Chức năng 4 bộ phận máy tính để bàn: **Thân máy (xử lý), Màn hình (hiển thị), Bàn phím (nhập dữ liệu), Chuột (điều khiển)** (SGK Tin học 3 trang 13).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_mat_03",
+    "questionType": "matching",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Luyện tập sử dụng chuột",
+    "difficulty": "medium",
+    "question": "Nối 5 mức luyện tập trong phần mềm Basic Mouse Skills với thao tác chuột tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Mức 1 (Stage 1)",
+        "right": "Di chuyển chuột (Move)"
+      },
+      {
+        "left": "Mức 2 (Stage 2)",
+        "right": "Nháy chuột (Single Click)"
+      },
+      {
+        "left": "Mức 3 (Stage 3)",
+        "right": "Nháy đúp chuột (Double Click)"
+      },
+      {
+        "left": "Mức 4 (Stage 4)",
+        "right": "Nháy nút phải chuột (Right Click)"
+      },
+      {
+        "left": "Mức 5 (Stage 5)",
+        "right": "Kéo thả chuột (Drag and Drop)"
+      }
+    ],
+    "explanation": "5 mức phần mềm Basic Mouse Skills: **Mức 1 (Di chuyển), Mức 2 (Nháy chuột), Mức 3 (Nháy đúp), Mức 4 (Nháy nút phải), Mức 5 (Kéo thả)** (SGK Tin học 3 trang 60).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_mat_04",
+    "questionType": "matching",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Nối số điện thoại gọi khẩn cấp với dịch vụ hỗ trợ tương ứng trong cuộc sống:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "111",
+        "right": "Tổng đài Quốc gia Bảo vệ Trẻ em"
+      },
+      {
+        "left": "113",
+        "right": "Cảnh sát trật tự, can thiệp an ninh"
+      },
+      {
+        "left": "114",
+        "right": "Cứu hỏa và báo cháy khẩn cấp"
+      },
+      {
+        "left": "115",
+        "right": "Cấp cứu y tế"
+      }
+    ],
+    "explanation": "Các số điện thoại khẩn cấp: **111 (Bảo vệ trẻ em), 113 (Cảnh sát), 114 (Cứu hỏa), 115 (Cấp cứu y tế)** (SGK Tin học 3 trang 68).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "th3_fil_01",
+    "questionType": "fill_in_blank",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Hai phím có gờ định vị ngón trỏ trên hàng phím cơ sở là phím ___ và phím J.",
+    "options": [
+      "F",
+      "G",
+      "H",
+      "D"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "F"
+    ],
+    "wordBank": [
+      "D",
+      "F",
+      "G",
+      "H"
+    ],
+    "explanation": "Hai ngón trỏ đặt lên hai phím có gờ là **phím F** (tay trái) và **phím J** (tay phải) trên hàng phím cơ sở (SGK Tin học 3 trang 26).",
+    "hint": "Hai phím mốc có gờ nổi để ngón trỏ định vị mà không cần nhìn bàn phím."
+  },
+  {
+    "id": "th3_fil_02",
+    "questionType": "fill_in_blank",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sử dụng bàn phím",
+    "difficulty": "easy",
+    "question": "Phím dài nhất trên bàn phím là phím ___ (Spacebar), nằm ở hàng phím dưới cùng.",
+    "options": [
+      "Cách",
+      "Enter",
+      "Shift",
+      "Caps Lock"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Cách"
+    ],
+    "wordBank": [
+      "Caps Lock",
+      "Cách",
+      "Enter",
+      "Shift"
+    ],
+    "explanation": "Phím dài nhất là **phím Cách (Spacebar)** do hai ngón tay cái phụ trách gõ để tạo khoảng cách giữa các từ (SGK Tin học 3 trang 26).",
+    "hint": "Phím dùng để tạo khoảng cách giữa các từ khi gõ văn bản."
+  },
+  {
+    "id": "th3_fil_03",
+    "questionType": "fill_in_blank",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Công việc được thực hiện theo điều kiện",
+    "difficulty": "easy",
+    "question": "Chúng ta dùng cấu trúc cách nói: 'Nếu ... ___ ...' để diễn đạt một việc có được thực hiện hay không tùy thuộc vào một điều kiện.",
+    "options": [
+      "thì",
+      "nên",
+      "nhưng",
+      "và"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "thì"
+    ],
+    "wordBank": [
+      "nhưng",
+      "nên",
+      "thì",
+      "và"
+    ],
+    "explanation": "Cấu trúc chuẩn SGK Tin học 3 trang 69: **'Nếu <điều kiện> thì <công việc>'**.",
+    "hint": "Từ thường đi đôi với từ 'Nếu' trong câu điều kiện."
+  },
+  {
+    "id": "th3_fil_04",
+    "questionType": "fill_in_blank",
+    "subjectId": "tin_hoc",
+    "grade": 3,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thực hành với tệp và thư mục trong máy tính",
+    "difficulty": "easy",
+    "question": "Sau khi gõ tên mới cho thư mục, em nhấn phím ___ trên bàn phím để máy tính hoàn tất thao tác đổi tên.",
+    "options": [
+      "Enter",
+      "Delete",
+      "Spacebar",
+      "Esc"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Enter"
+    ],
+    "wordBank": [
+      "Delete",
+      "Enter",
+      "Esc",
+      "Spacebar"
+    ],
+    "explanation": "Sau khi gõ tên mới cho thư mục, em nhấn **phím Enter** trên bàn phím để máy tính ghi nhận tên mới (SGK Tin học 3 trang 43).",
+    "hint": "Phím xác nhận thực hiện lệnh hoặc xuống dòng mới."
+  }
+]

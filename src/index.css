@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    color: #213650;
+    background-color: #F5F8FF;
+  }
+  
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Baloo 2', 'Nunito', system-ui, cursive, sans-serif;
+  }
+}
+
+/* Custom 3D button press feel */
+.btn-3d {
+  transition: all 0.15s ease-out;
+  transform: translateY(0);
+}
+.btn-3d:hover {
+  transform: translateY(-2px);
+}
+.btn-3d:active {
+  transform: translateY(2px);
+}
+
+/* Glass effect for UI overlays */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(221, 231, 242, 0.9);
+}
+
+/* Subtle float animation for mascot/stars */
+@keyframes softFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-soft-float {
+  animation: softFloat 4s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(255, 201, 71, 0.4));
+  }
+  50% {
+    filter: drop-shadow(0 0 16px rgba(255, 201, 71, 0.8));
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s ease-in-out infinite;
+}

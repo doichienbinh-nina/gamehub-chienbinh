@@ -1,0 +1,7 @@
+{
+  "name": "GameHub Chiến Binh - Kho Trò Chơi Học Tập Tiểu Học",
+  "description": "Thư viện trò chơi học tập tương tác chuẩn giáo dục tiểu học dành cho giáo viên và học sinh, với ngân hàng câu hỏi đa môn học và khu vực quản trị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

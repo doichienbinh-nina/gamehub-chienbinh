@@ -1,0 +1,2110 @@
+[
+  {
+    "id": "toan2_b02_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 2: Tia số. Số liền trước, số liền sau",
+    "difficulty": "easy",
+    "question": "Số liền sau của số 15 là số nào?",
+    "options": [
+      "16",
+      "14",
+      "17",
+      "15"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số liền sau của 15 được tính bằng cách lấy 15 + 1 = **16**.",
+    "hint": "Muốn tìm số liền sau của một số, ta lấy số đó cộng thêm 1 đơn vị.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b02_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 2: Tia số. Số liền trước, số liền sau",
+    "difficulty": "easy",
+    "question": "Số liền trước của số 20 là số nào?",
+    "options": [
+      "19",
+      "21",
+      "18",
+      "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số liền trước của 20 được tính bằng cách lấy 20 - 1 = **19**.",
+    "hint": "Muốn tìm số liền trước của một số, ta lấy số đó bớt đi 1 đơn vị.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b02_mc03",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 2: Tia số. Số liền trước, số liền sau",
+    "difficulty": "easy",
+    "question": "Trên tia số, vạch gốc đầu tiên luôn chỉ số mấy?",
+    "options": [
+      "Số 0",
+      "Số 1",
+      "Số 10",
+      "Không có số"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trên tia số gốc 0, vạch đầu tiên của tia số luôn ứng với **số 0**.",
+    "hint": "Điểm bắt đầu ở phía ngoài cùng bên trái của tia số là vạch gốc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b03_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 3: Các thành phần của phép cộng, phép trừ",
+    "difficulty": "easy",
+    "question": "Trong phép tính 7 + 5 = 12, số 7 và số 5 được gọi là gì?",
+    "options": [
+      "Số hạng",
+      "Tổng",
+      "Số bị trừ",
+      "Số trừ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong phép cộng 7 + 5 = 12, 7 và 5 được gọi là các **số hạng**, còn 12 là tổng.",
+    "hint": "Các số tham gia vào phép tính cộng được gọi là số hạng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b03_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 3: Các thành phần của phép cộng, phép trừ",
+    "difficulty": "easy",
+    "question": "Trong phép tính 15 - 6 = 9, số 15 được gọi là gì?",
+    "options": [
+      "Số bị trừ",
+      "Số trừ",
+      "Hiệu",
+      "Số hạng"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong phép trừ 15 - 6 = 9, 15 là **số bị trừ**, 6 là số trừ, 9 là hiệu.",
+    "hint": "Số đứng đầu tiên bị đem bớt đi được gọi là số bị trừ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b03_mc03",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 3: Các thành phần của phép cộng, phép trừ",
+    "difficulty": "easy",
+    "question": "Trong phép tính 12 - 4 = 8, số 4 được gọi là gì?",
+    "options": [
+      "Số trừ",
+      "Số bị trừ",
+      "Hiệu",
+      "Tổng"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong phép trừ 12 - 4 = 8, số 4 là **số trừ** (số lượng bị lấy đi).",
+    "hint": "Số đứng sau dấu trừ thể hiện phần bớt đi gọi là số trừ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b04_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 4: Hơn, kém nhau bao nhiêu đơn vị",
+    "difficulty": "easy",
+    "question": "Muốn biết số thứ nhất hơn số thứ hai bao nhiêu đơn vị, ta làm phép tính gì?",
+    "options": [
+      "Phép trừ",
+      "Phép cộng",
+      "Phép nhân",
+      "Phép chia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Để tìm phần chênh lệch hơn kém giữa hai số, ta lấy số lớn **trừ** đi số bé.",
+    "hint": "Muốn so sánh hơn kém, ta lấy số lớn trừ số bé.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b04_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 4: Hơn, kém nhau bao nhiêu đơn vị",
+    "difficulty": "medium",
+    "question": "Bạn An có 12 cái kẹo, bạn Bình có 8 cái kẹo. Hỏi An có nhiều hơn Bình bao nhiêu cái kẹo?",
+    "options": [
+      "4 cái kẹo",
+      "5 cái kẹo",
+      "20 cái kẹo",
+      "3 cái kẹo"
+    ],
+    "correctIndex": 0,
+    "explanation": "An nhiều hơn Bình số kẹo là: 12 - 8 = **4 cái kẹo**.",
+    "hint": "Lấy số kẹo của An trừ đi số kẹo của Bình.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b05_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 5: Ôn tập phép cộng, phép trừ trong phạm vi 100",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính nhẩm 60 + 40 là bao nhiêu?",
+    "options": [
+      "100",
+      "90",
+      "80",
+      "70"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tính nhẩm theo chục: 6 chục + 4 chục = 10 chục = **100**.",
+    "hint": "6 chục cộng 4 chục bằng bao nhiêu chục?",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b06_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 6: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Số gồm 7 chục và 5 đơn vị được viết là số nào?",
+    "options": [
+      "75",
+      "57",
+      "705",
+      "70"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số có chữ số hàng chục là 7 và hàng đơn vị là 5 được viết là **75**.",
+    "hint": "Viết chữ số hàng chục trước, chữ số hàng đơn vị sau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b07_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 7: Phép cộng (qua 10) trong phạm vi 20",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính 9 + 4 là bao nhiêu?",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "15"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thực hiện cộng qua 10: 9 + 1 + 3 = 10 + 3 = **13**.",
+    "hint": "Tách 4 thành 1 và 3, lấy 9 + 1 = 10 rồi cộng tiếp với 3.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b08_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 8: Bảng cộng (qua 10) trong phạm vi 20",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính 8 + 7 trong bảng cộng là bao nhiêu?",
+    "options": [
+      "15",
+      "14",
+      "16",
+      "17"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thực hiện: 8 + 2 + 5 = 10 + 5 = **15**.",
+    "hint": "8 cần thêm 2 để thành 10, tách 7 = 2 + 5.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b09_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 9: Bài toán về thêm, bớt một số đơn vị",
+    "difficulty": "medium",
+    "question": "Lọ hoa có 8 bông hoa, Mai cắm thêm 5 bông hoa. Hỏi lọ hoa có tất cả bao nhiêu bông hoa?",
+    "options": [
+      "13 bông hoa",
+      "12 bông hoa",
+      "14 bông hoa",
+      "11 bông hoa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bài toán thêm một số đơn vị thực hiện phép cộng: 8 + 5 = **13 bông hoa**.",
+    "hint": "Cắm thêm tức là thực hiện phép tính cộng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b10_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 10: Luyện tập chung",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính 9 + 6 là bao nhiêu?",
+    "options": [
+      "15",
+      "14",
+      "16",
+      "13"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tính nhẩm qua 10: 9 + 1 + 5 = 10 + 5 = **15**.",
+    "hint": "Tách 6 thành 1 và 5 để kết hợp với 9 thành 10.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b11_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 11: Phép trừ (qua 10) trong phạm vi 20",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính 11 - 4 là bao nhiêu?",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trừ qua 10: 11 trừ 1 bằng 10, rồi 10 trừ 3 bằng **7**.",
+    "hint": "Tách 4 = 1 + 3, lấy 11 - 1 = 10, sau đó 10 - 3.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b12_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 12: Bảng trừ (qua 10) trong phạm vi 20",
+    "difficulty": "easy",
+    "question": "Kết quả tính nhẩm của phép tính 15 - 7 trong bảng trừ là bao nhiêu?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tính: 15 - 5 = 10; 10 - 2 = **8**.",
+    "hint": "Tách 7 = 5 + 2, lấy 15 - 5 = 10 rồi lấy 10 - 2.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b13_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 13: Bài toán về ít hơn một số đơn vị",
+    "difficulty": "medium",
+    "question": "Lọ thứ nhất có 12 bông hoa, lọ thứ hai có ít hơn lọ thứ nhất 4 bông hoa. Hỏi lọ thứ hai có bao nhiêu bông hoa?",
+    "options": [
+      "8 bông hoa",
+      "16 bông hoa",
+      "7 bông hoa",
+      "9 bông hoa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bài toán về ít hơn thực hiện phép trừ: 12 - 4 = **8 bông hoa**.",
+    "hint": "Lấy số hoa của lọ thứ nhất trừ đi phần ít hơn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b14_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 14: Luyện tập chung",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính 8 + 6 là bao nhiêu?",
+    "options": [
+      "14",
+      "13",
+      "15",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "8 + 6 = 8 + 2 + 4 = 10 + 4 = **14**.",
+    "hint": "Tách 6 thành 2 và 4 để làm tròn 10.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b15_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 15: Ki-lô-gam",
+    "difficulty": "easy",
+    "question": "Ki-lô-gam là đơn vị dùng để đo đại lượng nào dưới đây?",
+    "options": [
+      "Khối lượng (cân nặng)",
+      "Độ dài",
+      "Dung tích",
+      "Thời gian"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đơn vị ki-lô-gam (viết tắt là kg) dùng để đo **khối lượng** của các vật.",
+    "hint": "Đơn vị này dùng khi cân bao gạo, túi hoa quả.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b15_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 15: Ki-lô-gam",
+    "difficulty": "easy",
+    "question": "Ki-lô-gam được viết tắt là gì?",
+    "options": [
+      "kg",
+      "km",
+      "cm",
+      "l"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ki-lô-gam được viết tắt chuẩn quốc tế là **kg**.",
+    "hint": "Chữ cái 'k' đứng trước chữ cái 'g'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b16_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 16: Lít",
+    "difficulty": "easy",
+    "question": "Lít là đơn vị dùng để đo đại lượng nào dưới đây?",
+    "options": [
+      "Dung tích (sức chứa)",
+      "Khối lượng",
+      "Độ dài",
+      "Thời gian"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lít (viết tắt là l) là đơn vị dùng để đo **dung tích** (sức chứa của chai, can, bể nước).",
+    "hint": "Dùng khi đong nước mắm, dầu ăn, xăng sữa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b16_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 16: Lít",
+    "difficulty": "easy",
+    "question": "Lít được viết tắt bằng chữ cái nào?",
+    "options": [
+      "l",
+      "kg",
+      "dm",
+      "cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đơn vị lít được quy ước viết tắt là chữ **l** thường.",
+    "hint": "Chữ cái đầu tiên của từ 'lít'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b18_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 18: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 40 kg + 20 kg là bao nhiêu?",
+    "options": [
+      "60 kg",
+      "50 kg",
+      "60 l",
+      "70 kg"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cộng hai số đo cùng đơn vị: 40 + 20 = 60, kèm đơn vị kg -> **60 kg**.",
+    "hint": "Cộng hai số đo cùng đơn vị đo khối lượng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b19_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 19: Phép cộng (có nhớ) số có hai chữ số với số có một chữ số",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 35 + 7 là bao nhiêu?",
+    "options": [
+      "42",
+      "41",
+      "32",
+      "52"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đặt tính: 5 + 7 = 12, viết 2 nhớ 1; 3 thêm 1 bằng 4 -> **42**.",
+    "hint": "Cộng hàng đơn vị có nhớ sang hàng chục.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b20_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 20: Phép cộng (có nhớ) số có hai chữ số với số có hai chữ số",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 38 + 25 là bao nhiêu?",
+    "options": [
+      "63",
+      "53",
+      "62",
+      "58"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đặt tính: 8 + 5 = 13, viết 3 nhớ 1; 3 + 2 = 5, thêm 1 bằng 6 -> **63**.",
+    "hint": "Cộng hàng đơn vị trước rồi cộng hàng chục nhớ 1.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b21_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 21: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Mẹ mua 28 kg gạo nếp và 35 kg gạo tẻ. Hỏi mẹ mua tất cả bao nhiêu ki-lô-gam gạo?",
+    "options": [
+      "63 kg",
+      "53 kg",
+      "62 kg",
+      "64 kg"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tổng số gạo mẹ mua là: 28 + 35 = **63 kg**.",
+    "hint": "Thực hiện phép tính cộng có nhớ 28 + 35 kèm đơn vị kg.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b22_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 22: Phép trừ (có nhớ) số có hai chữ số cho số có một chữ số",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 32 - 7 là bao nhiêu?",
+    "options": [
+      "25",
+      "24",
+      "15",
+      "26"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đặt tính: 12 - 7 = 5, viết 5 nhớ 1; 3 - 1 = 2 -> **25**.",
+    "hint": "Mượn 1 chục ở hàng chục thành 12 rồi trừ 7.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b23_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 23: Phép trừ (có nhớ) số có hai chữ số cho số có hai chữ số",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 54 - 27 là bao nhiêu?",
+    "options": [
+      "27",
+      "37",
+      "28",
+      "38"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đặt tính: 14 - 7 = 7, viết 7 nhớ 1; 2 thêm 1 bằng 3; 5 - 3 = 2 -> **27**.",
+    "hint": "14 trừ 7 bằng 7 nhớ 1, 5 trừ (2 + 1) bằng 2.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b24_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 24: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 63 - 28 là bao nhiêu?",
+    "options": [
+      "35",
+      "45",
+      "34",
+      "25"
+    ],
+    "correctIndex": 0,
+    "explanation": "13 - 8 = 5, nhớ 1; 2 thêm 1 là 3; 6 - 3 = 3 -> **35**.",
+    "hint": "Thực hiện trừ có nhớ hàng đơn vị sang hàng chục.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b25_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 25: Điểm, đoạn thẳng, đường thẳng, đường cong, ba điểm thẳng hàng",
+    "difficulty": "easy",
+    "question": "Tên gọi của một điểm thường được biểu diễn bằng chữ cái nào?",
+    "options": [
+      "Chữ cái in hoa (A, B, C...)",
+      "Chữ cái in thường (a, b, c...)",
+      "Chữ số (1, 2, 3...)",
+      "Ký hiệu hình vẽ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong toán học, người ta dùng các **chữ cái in hoa** như A, B, C, M, N để đặt tên cho các điểm.",
+    "hint": "Quan sát các điểm trên sách: Điểm A, Điểm B.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b25_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 25: Điểm, đoạn thẳng, đường thẳng, đường cong, ba điểm thẳng hàng",
+    "difficulty": "easy",
+    "question": "Khi ba điểm cùng nằm trên một đường thẳng, ta nói ba điểm đó:",
+    "options": [
+      "Thẳng hàng",
+      "Không thẳng hàng",
+      "Tạo thành hình tam giác",
+      "Cắt nhau"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ba điểm cùng nằm trên một đường thẳng được gọi là **ba điểm thẳng hàng**.",
+    "hint": "Cùng nằm trên một đường thẳng thì gọi là thẳng hàng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b26_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 26: Đường gấp khúc. Độ dài đường gấp khúc",
+    "difficulty": "easy",
+    "question": "Muốn tính độ dài đường gấp khúc, ta tính thế nào?",
+    "options": [
+      "Tổng độ dài các đoạn thẳng của đường gấp khúc đó",
+      "Hiệu độ dài các đoạn thẳng",
+      "Độ dài đoạn dài nhất",
+      "Tích độ dài các đoạn thẳng"
+    ],
+    "correctIndex": 0,
+    "explanation": "Độ dài đường gấp khúc bằng **tổng độ dài các đoạn thẳng** tạo nên đường gấp khúc đó.",
+    "hint": "Cộng tất cả độ dài các đoạn thẳng lại với nhau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b26_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 26: Đường gấp khúc. Độ dài đường gấp khúc",
+    "difficulty": "medium",
+    "question": "Đường gấp khúc ABC có đoạn AB = 4 cm và đoạn BC = 6 cm. Độ dài đường gấp khúc ABC là:",
+    "options": [
+      "10 cm",
+      "2 cm",
+      "24 cm",
+      "12 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Độ dài đường gấp khúc ABC là: 4 + 6 = **10 cm**.",
+    "hint": "Lấy độ dài đoạn AB cộng với độ dài đoạn BC.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b27_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 27: Thực hành gấp, cắt, ghép, xếp hình. Vẽ đoạn thẳng",
+    "difficulty": "easy",
+    "question": "Để vẽ đoạn thẳng AB dài 7 cm bằng thước thẳng, điểm A phải đặt ở vạch số mấy?",
+    "options": [
+      "Vạch số 0",
+      "Vạch số 1",
+      "Vạch số 7",
+      "Vạch số 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khi đo hoặc vẽ đoạn thẳng, điểm mốc bắt đầu luôn đặt trùng với **vạch số 0** của thước.",
+    "hint": "Đặt điểm đầu trùng với vạch số 0 trên thước thẳng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b28_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 28: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Đường gấp khúc MNPQ có MN = 5 cm, NP = 7 cm, PQ = 8 cm. Độ dài đường gấp khúc MNPQ là:",
+    "options": [
+      "20 cm",
+      "19 cm",
+      "21 cm",
+      "18 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Độ dài đường gấp khúc là: 5 + 7 + 8 = **20 cm**.",
+    "hint": "Cộng độ dài cả 3 đoạn thẳng lại với nhau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b29_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 29: Ngày - giờ, giờ - phút",
+    "difficulty": "easy",
+    "question": "Một ngày có bao nhiêu giờ?",
+    "options": [
+      "24 giờ",
+      "12 giờ",
+      "60 giờ",
+      "7 giờ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Một ngày đêm có tất cả **24 giờ** (tính từ 12 giờ đêm hôm trước đến 12 giờ đêm hôm sau).",
+    "hint": "Một ngày bắt đầu từ 0 giờ đến 24 giờ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b29_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 29: Ngày - giờ, giờ - phút",
+    "difficulty": "easy",
+    "question": "Một giờ có bao nhiêu phút?",
+    "options": [
+      "60 phút",
+      "24 phút",
+      "30 phút",
+      "100 phút"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quy ước thời gian: 1 giờ = **60 phút**.",
+    "hint": "Khi kim phút quay trọn một vòng đồng hồ là 60 phút.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b31_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 31: Thực hành và trải nghiệm xem đồng hồ, xem lịch",
+    "difficulty": "easy",
+    "question": "Đồng hồ chỉ 2 giờ đúng. Kim dài và kim ngắn lần lượt chỉ vào số mấy?",
+    "options": [
+      "Kim dài chỉ số 12, kim ngắn chỉ số 2",
+      "Kim dài chỉ số 2, kim ngắn chỉ số 12",
+      "Cả hai kim chỉ số 2",
+      "Kim dài chỉ số 6, kim ngắn chỉ số 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khi đồng hồ chỉ giờ đúng, kim phút (kim dài) chỉ vào **số 12**, kim giờ (kim ngắn) chỉ vào số giờ tương ứng (số 2).",
+    "hint": "Kim dài chỉ số 12 là giờ đúng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b32_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 32: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Đồng hồ chỉ 8 giờ 30 phút. Kim dài của đồng hồ chỉ vào số mấy?",
+    "options": [
+      "Số 6",
+      "Số 12",
+      "Số 3",
+      "Số 8"
+    ],
+    "correctIndex": 0,
+    "explanation": "Khi đồng hồ chỉ 30 phút (giờ rưỡi), kim dài chỉ thẳng vào **số 6**.",
+    "hint": "30 phút là nửa vòng tròn đồng hồ, tương ứng số 6.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b33_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 33: Ôn tập phép cộng, phép trừ trong phạm vi 20, 100",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 72 - 35 là bao nhiêu?",
+    "options": [
+      "37",
+      "47",
+      "38",
+      "27"
+    ],
+    "correctIndex": 0,
+    "explanation": "12 - 5 = 7, nhớ 1; 3 thêm 1 là 4; 7 - 4 = 3 -> **37**.",
+    "hint": "Thực hiện phép trừ có nhớ trong phạm vi 100.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b34_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 34: Ôn tập hình phẳng",
+    "difficulty": "easy",
+    "question": "Hình nào dưới đây có đúng 3 cạnh và 3 đỉnh?",
+    "options": [
+      "Hình tam giác",
+      "Hình tứ giác",
+      "Hình chữ nhật",
+      "Hình vuông"
+    ],
+    "correctIndex": 0,
+    "explanation": "**Hình tam giác** là hình có đúng 3 cạnh và 3 đỉnh.",
+    "hint": "'Tam' có nghĩa là 3.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b35_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 35: Ôn tập đo lường",
+    "difficulty": "easy",
+    "question": "1 mét (m) bằng bao nhiêu xentimét (cm)?",
+    "options": [
+      "100 cm",
+      "10 cm",
+      "1 000 cm",
+      "50 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bảng đơn vị đo độ dài: 1 m = 10 dm = **100 cm**.",
+    "hint": "1 mét bằng 100 xentimét.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b36_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 36: Ôn tập chung",
+    "difficulty": "medium",
+    "question": "Đồng hồ chỉ 16 giờ 30 phút tương ứng với mấy giờ chiều?",
+    "options": [
+      "4 giờ 30 phút chiều",
+      "3 giờ 30 phút chiều",
+      "5 giờ 30 phút chiều",
+      "6 giờ 30 phút chiều"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quy đổi giờ buổi chiều: 16 giờ - 12 giờ = **4 giờ 30 phút chiều**.",
+    "hint": "Lấy 16 trừ 12 để tìm giờ buổi chiều.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b37_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 37: Phép nhân",
+    "difficulty": "easy",
+    "question": "Tổng 2 + 2 + 2 + 2 được chuyển thành phép nhân thích hợp nào?",
+    "options": [
+      "2 x 4",
+      "2 x 3",
+      "4 x 4",
+      "2 x 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số hạng 2 được lấy 4 lần nên chuyển thành phép nhân là **2 x 4**.",
+    "hint": "Số hạng được lặp lại nhân với số lần xuất hiện.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b38_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 38: Thừa số, tích",
+    "difficulty": "easy",
+    "question": "Trong phép nhân 2 x 5 = 10, các số 2 và 5 được gọi là gì?",
+    "options": [
+      "Thừa số",
+      "Tích",
+      "Số hạng",
+      "Tổng"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong phép tính nhân, các số đem nhân với nhau được gọi là **thừa số**, kết quả gọi là **tích**.",
+    "hint": "Hai thành phần đem nhân nhau gọi là thừa số.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b38_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 38: Thừa số, tích",
+    "difficulty": "easy",
+    "question": "Trong phép nhân 3 x 4 = 12, số 12 được gọi là gì?",
+    "options": [
+      "Tích",
+      "Thừa số",
+      "Hiệu",
+      "Tổng"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kết quả của phép nhân được gọi là **tích**.",
+    "hint": "Kết quả phép nhân gọi là gì?",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b39_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 39: Bảng nhân 2",
+    "difficulty": "easy",
+    "question": "Kết quả của phép nhân 2 x 7 trong bảng nhân 2 là bao nhiêu?",
+    "options": [
+      "14",
+      "12",
+      "16",
+      "18"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong bảng nhân 2: 2 x 7 = **14**.",
+    "hint": "Đếm thêm 2 bảy lần: 2, 4, 6, 8, 10, 12, 14.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b40_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 40: Bảng nhân 5",
+    "difficulty": "easy",
+    "question": "Kết quả của phép nhân 5 x 6 trong bảng nhân 5 là bao nhiêu?",
+    "options": [
+      "30",
+      "25",
+      "35",
+      "40"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong bảng nhân 5: 5 x 6 = **30**.",
+    "hint": "5 lấy 6 lần bằng 30.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b41_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 41: Phép chia",
+    "difficulty": "easy",
+    "question": "Ký hiệu nào dưới đây là dấu phép chia?",
+    "options": [
+      "Dấu :",
+      "Dấu x",
+      "Dấu +",
+      "Dấu -"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dấu hai chấm **:** là ký hiệu toán học của phép chia.",
+    "hint": "Dấu hai chấm đặt ở giữa hai số.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b41_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 41: Phép chia",
+    "difficulty": "medium",
+    "question": "Có 10 quả cam chia đều vào 2 đĩa. Hỏi mỗi đĩa có bao nhiêu quả cam?",
+    "options": [
+      "5 quả cam",
+      "4 quả cam",
+      "6 quả cam",
+      "2 quả cam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thực hiện phép chia đều: 10 : 2 = **5 quả cam**.",
+    "hint": "Lấy tổng số quả cam chia cho số đĩa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b42_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 42: Số bị chia, số chia, thương",
+    "difficulty": "easy",
+    "question": "Trong phép tính 10 : 2 = 5, số 10 được gọi là gì?",
+    "options": [
+      "Số bị chia",
+      "Số chia",
+      "Thương",
+      "Thừa số"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong phép chia, số đứng trước dấu chia là **số bị chia**, số đứng sau là số chia, kết quả là thương.",
+    "hint": "Số đem chia cho số khác gọi là số bị chia.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b42_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 42: Số bị chia, số chia, thương",
+    "difficulty": "easy",
+    "question": "Trong phép tính 15 : 5 = 3, số 3 được gọi là gì?",
+    "options": [
+      "Thương",
+      "Số chia",
+      "Số bị chia",
+      "Hiệu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kết quả của phép chia được gọi là **thương**.",
+    "hint": "Kết quả phép chia gọi là thương.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b43_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 43: Bảng chia 2",
+    "difficulty": "easy",
+    "question": "Kết quả của phép chia 16 : 2 trong bảng chia 2 là bao nhiêu?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong bảng chia 2: 16 : 2 = **8** (vì 2 x 8 = 16).",
+    "hint": "Dựa vào phép nhân 2 x 8 = 16 để tìm thương.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b44_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 44: Bảng chia 5",
+    "difficulty": "easy",
+    "question": "Kết quả của phép chia 35 : 5 trong bảng chia 5 là bao nhiêu?",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong bảng chia 5: 35 : 5 = **7** (vì 5 x 7 = 35).",
+    "hint": "Dựa vào phép nhân 5 x 7 = 35.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b45_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 45: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Mỗi bình hoa cắm 5 bông hoa. Hỏi 8 bình hoa như thế cắm tất cả bao nhiêu bông hoa?",
+    "options": [
+      "40 bông hoa",
+      "35 bông hoa",
+      "45 bông hoa",
+      "30 bông hoa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số bông hoa là: 5 x 8 = **40 bông hoa**.",
+    "hint": "Lấy số hoa mỗi bình nhân với số bình hoa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b46_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 46: Khối trụ, khối cầu",
+    "difficulty": "easy",
+    "question": "Vật nào dưới đây có dạng khối cầu?",
+    "options": [
+      "Quả bóng đá",
+      "Hộp sữa ông Thọ",
+      "Hộp phấn",
+      "Cuốn sách"
+    ],
+    "correctIndex": 0,
+    "explanation": "**Quả bóng đá** có dạng hình cầu tròn đều về mọi phía nên là khối cầu.",
+    "hint": "Hình tròn đều lăn được về mọi phía.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b46_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 46: Khối trụ, khối cầu",
+    "difficulty": "easy",
+    "question": "Vật nào dưới đây có dạng khối trụ?",
+    "options": [
+      "Lon nước ngọt",
+      "Viên bi ve",
+      "Hộp quà vuông",
+      "Quả bóng bàn"
+    ],
+    "correctIndex": 0,
+    "explanation": "**Lon nước ngọt** có hai mặt đáy hình tròn bằng nhau và thân tròn nên có dạng khối trụ.",
+    "hint": "Có hai đáy tròn phẳng và thân cuộn tròn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b48_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 48: Đơn vị, chục, trăm, nghìn",
+    "difficulty": "easy",
+    "question": "10 chục bằng bao nhiêu đơn vị?",
+    "options": [
+      "1 trăm (100)",
+      "1 nghìn (1 000)",
+      "10 đơn vị",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quy đổi hàng số: 10 chục = **1 trăm (100)**.",
+    "hint": "10 chục chính là một trăm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b48_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 48: Đơn vị, chục, trăm, nghìn",
+    "difficulty": "easy",
+    "question": "10 trăm bằng bao nhiêu?",
+    "options": [
+      "1 nghìn (1 000)",
+      "1 trăm",
+      "100",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "10 trăm = **1 nghìn** (viết là 1 000).",
+    "hint": "10 trăm là một nghìn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b49_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 49: Các số tròn trăm, tròn chục",
+    "difficulty": "easy",
+    "question": "Số nào dưới đây là số tròn trăm?",
+    "options": [
+      "300",
+      "305",
+      "350",
+      "355"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số tròn trăm là số có tận cùng hai chữ số 0, ở đây là **300**.",
+    "hint": "Tận cùng có hai chữ số 0.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b50_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 50: So sánh các số tròn trăm, tròn chục",
+    "difficulty": "easy",
+    "question": "Tìm số tròn chục x biết: 120 < x < 140",
+    "options": [
+      "130",
+      "125",
+      "135",
+      "150"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số tròn chục nằm giữa 120 và 140 là **130**.",
+    "hint": "Số có chữ số tận cùng là 0 nằm giữa 120 và 140.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b51_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 51: Các số có ba chữ số",
+    "difficulty": "easy",
+    "question": "Số 352 gồm mấy trăm, mấy chục và mấy đơn vị?",
+    "options": [
+      "3 trăm, 5 chục, 2 đơn vị",
+      "3 trăm, 2 chục, 5 đơn vị",
+      "5 trăm, 3 chục, 2 đơn vị",
+      "2 trăm, 5 chục, 3 đơn vị"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số 352 gồm chữ số hàng trăm là 3, hàng chục là 5, hàng đơn vị là 2 -> **3 trăm, 5 chục, 2 đơn vị**.",
+    "hint": "Đọc thứ tự từ hàng trăm đến hàng chục và hàng đơn vị.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b51_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 51: Các số có ba chữ số",
+    "difficulty": "medium",
+    "question": "Số nhỏ nhất có ba chữ số khác nhau là số nào?",
+    "options": [
+      "102",
+      "100",
+      "120",
+      "101"
+    ],
+    "correctIndex": 0,
+    "explanation": "Số nhỏ nhất có ba chữ số khác nhau có hàng trăm là 1, hàng chục là 0, hàng đơn vị là 2 -> **102**.",
+    "hint": "Hàng trăm nhỏ nhất khác 0 là 1, hàng chục nhỏ nhất là 0, hàng đơn vị khác là 2.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b52_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 52: Viết số thành tổng các trăm, chục, đơn vị",
+    "difficulty": "easy",
+    "question": "Số 458 được viết thành tổng các trăm, chục, đơn vị là:",
+    "options": [
+      "400 + 50 + 8",
+      "400 + 80 + 5",
+      "40 + 50 + 8",
+      "400 + 58"
+    ],
+    "correctIndex": 0,
+    "explanation": "458 gồm 4 trăm, 5 chục và 8 đơn vị nên viết thành **400 + 50 + 8**.",
+    "hint": "Tách riêng giá trị của từng hàng trăm, chục, đơn vị.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b54_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 54: Luyện tập chung",
+    "difficulty": "easy",
+    "question": "Số liền sau của số 499 là số nào?",
+    "options": [
+      "500",
+      "498",
+      "501",
+      "490"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lấy 499 cộng thêm 1 đơn vị: 499 + 1 = **500**.",
+    "hint": "Sau 499 là số tròn trăm nào?",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b55_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 55: Phép cộng (không nhớ) trong phạm vi 1 000",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính nhẩm 300 + 400 là bao nhiêu?",
+    "options": [
+      "700",
+      "600",
+      "800",
+      "500"
+    ],
+    "correctIndex": 0,
+    "explanation": "3 trăm + 4 trăm = 7 trăm = **700**.",
+    "hint": "Cộng hai số tròn trăm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b55_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 55: Phép cộng (không nhớ) trong phạm vi 1 000",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính đặt dọc 243 + 125 là bao nhiêu?",
+    "options": [
+      "368",
+      "367",
+      "378",
+      "268"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cộng từ phải sang trái: 3+5=8; 4+2=6; 2+1=3 -> **368**.",
+    "hint": "Cộng từng hàng đơn vị, chục, trăm thẳng cột.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b56_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 56: Phép trừ (không nhớ) trong phạm vi 1 000",
+    "difficulty": "easy",
+    "question": "Kết quả của phép tính 700 - 300 là bao nhiêu?",
+    "options": [
+      "400",
+      "500",
+      "300",
+      "600"
+    ],
+    "correctIndex": 0,
+    "explanation": "7 trăm - 3 trăm = 4 trăm = **400**.",
+    "hint": "Trừ hai số tròn trăm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b58_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 58: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính đặt dọc 875 - 342 là bao nhiêu?",
+    "options": [
+      "533",
+      "532",
+      "543",
+      "433"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trừ từng cột: 5-2=3; 7-4=3; 8-3=5 -> **533**.",
+    "hint": "Trừ không nhớ từ hàng đơn vị sang hàng trăm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b59_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 59: Phép cộng (có nhớ) trong phạm vi 1 000",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 247 + 315 là bao nhiêu?",
+    "options": [
+      "562",
+      "552",
+      "561",
+      "572"
+    ],
+    "correctIndex": 0,
+    "explanation": "7 + 5 = 12, viết 2 nhớ 1; 4 + 1 = 5, thêm 1 bằng 6; 2 + 3 = 5 -> **562**.",
+    "hint": "Cộng có nhớ ở hàng đơn vị sang hàng chục.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b60_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 60: Phép trừ (có nhớ) trong phạm vi 1 000",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính 432 - 115 là bao nhiêu?",
+    "options": [
+      "317",
+      "327",
+      "307",
+      "217"
+    ],
+    "correctIndex": 0,
+    "explanation": "12 - 5 = 7, nhớ 1; 1 thêm 1 là 2; 3 - 2 = 1; 4 - 1 = 3 -> **317**.",
+    "hint": "Mượn 1 chục ở hàng chục để lấy 12 trừ 5.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b61_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 61: Luyện tập chung",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính nhẩm 350 + 240 là bao nhiêu?",
+    "options": [
+      "590",
+      "580",
+      "600",
+      "570"
+    ],
+    "correctIndex": 0,
+    "explanation": "35 chục + 24 chục = 59 chục = **590**.",
+    "hint": "Cộng hai số tròn chục.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b70_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 70: Một phần hai, một phần tư, một phần năm",
+    "difficulty": "easy",
+    "question": "Một phần hai được viết kí hiệu toán học là gì?",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/5",
+      "2/1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Một phần hai viết là **1/2** (còn gọi là một nửa).",
+    "hint": "Số 1 ở trên, dấu gạch ngang, số 2 ở dưới.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b70_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 70: Một phần hai, một phần tư, một phần năm",
+    "difficulty": "medium",
+    "question": "Để tìm một phần năm của 20 kg gạo, ta thực hiện phép tính nào?",
+    "options": [
+      "20 : 5 = 4 kg",
+      "20 : 2 = 10 kg",
+      "20 - 5 = 15 kg",
+      "20 x 5 = 100 kg"
+    ],
+    "correctIndex": 0,
+    "explanation": "Muốn tìm một phần năm của một số, ta lấy số đó chia cho 5: 20 : 5 = **4 kg**.",
+    "hint": "Chia số gạo thành 5 phần bằng nhau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b70_mc03",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 70: Một phần hai, một phần tư, một phần năm",
+    "difficulty": "medium",
+    "question": "Tìm một phần tư của 16 chiếc kẹo:",
+    "options": [
+      "4 chiếc kẹo",
+      "8 chiếc kẹo",
+      "2 chiếc kẹo",
+      "5 chiếc kẹo"
+    ],
+    "correctIndex": 0,
+    "explanation": "16 : 4 = **4 chiếc kẹo**.",
+    "hint": "Lấy 16 chia cho 4.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b71_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 71: Ôn tập phép nhân, phép chia",
+    "difficulty": "medium",
+    "question": "Trong phép chia 18 : 2 = 9, số bị chia, số chia và thương lần lượt là:",
+    "options": [
+      "18, 2 và 9",
+      "2, 18 và 9",
+      "9, 2 và 18",
+      "18, 9 và 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong 18 : 2 = 9: **18 là số bị chia, 2 là số chia, 9 là thương**.",
+    "hint": "Xác định đúng thứ tự các thành phần phép chia.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b72_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 72: Ôn tập hình học và đo lường",
+    "difficulty": "easy",
+    "question": "Khối hình học nào dưới đây có đúng 6 mặt đều là hình vuông?",
+    "options": [
+      "Khối lập phương",
+      "Khối hộp chữ nhật",
+      "Khối trụ",
+      "Khối cầu"
+    ],
+    "correctIndex": 0,
+    "explanation": "**Khối lập phương** có 6 mặt đều là các hình vuông bằng nhau.",
+    "hint": "Giống như quân súc sắc (xí ngầu).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b73_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 73: Ôn tập một số yếu tố thống kê và xác suất",
+    "difficulty": "easy",
+    "question": "Bảng thống kê số con vật: Gà (15 con), Vịt (12 con), Lợn (8 con). Loài vật nào có số lượng nhiều nhất?",
+    "options": [
+      "Gà",
+      "Vịt",
+      "Lợn",
+      "Không loài nào"
+    ],
+    "correctIndex": 0,
+    "explanation": "So sánh số lượng: 15 > 12 > 8, nên con **Gà** có số lượng nhiều nhất.",
+    "hint": "So sánh số lượng 15, 12 và 8.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b73_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 73: Ôn tập một số yếu tố thống kê và xác suất",
+    "difficulty": "medium",
+    "question": "Trong hộp chỉ có các viên bi màu xanh. Không nhìn vào hộp, lấy ra 1 viên bi. Sự kiện 'Lấy được viên bi màu xanh' là sự kiện gì?",
+    "options": [
+      "Chắc chắn xảy ra",
+      "Có thể xảy ra",
+      "Không thể xảy ra",
+      "Không xác định"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vì trong hộp chỉ có toàn bi xanh nên sự kiện lấy được bi xanh là **chắc chắn xảy ra**.",
+    "hint": "Trong hộp chỉ toàn bi xanh thì nhắm mắt lấy ra chắc chắn là màu gì?",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b74_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 74: Ôn tập chung",
+    "difficulty": "medium",
+    "question": "Một hình tam giác có độ dài các cạnh lần lượt là 5 cm, 7 cm và 8 cm. Chu vi của hình tam giác đó là:",
+    "options": [
+      "20 cm",
+      "18 cm",
+      "22 cm",
+      "19 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chu vi hình tam giác bằng tổng độ dài 3 cạnh: 5 + 7 + 8 = **20 cm**.",
+    "hint": "Cộng độ dài cả 3 cạnh của hình tam giác.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b75_mc01",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 75: Ôn tập chung",
+    "difficulty": "medium",
+    "question": "Số gồm 8 trăm, 3 chục và 5 đơn vị được viết là số nào?",
+    "options": [
+      "835",
+      "853",
+      "385",
+      "583"
+    ],
+    "correctIndex": 0,
+    "explanation": "8 trăm, 3 chục, 5 đơn vị ghép lại thành số **835**.",
+    "hint": "Viết các chữ số theo thứ tự hàng trăm, chục, đơn vị.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_b75_mc02",
+    "questionType": "multiple_choice",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 75: Ôn tập chung",
+    "difficulty": "hard",
+    "question": "Trong rổ chỉ có 6 quả cam và 4 quả quýt. Lấy ngẫu nhiên 1 quả. Sự kiện nào chắc chắn KHÔNG THỂ xảy ra?",
+    "options": [
+      "Lấy được quả táo",
+      "Lấy được quả cam",
+      "Lấy được quả quýt",
+      "Lấy được 1 quả trái cây"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong rổ không hề có quả táo nào, nên sự kiện lấy được quả táo là **không thể xảy ra**.",
+    "hint": "Trong rổ chỉ có cam và quýt, không có loại quả nào khác.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_01",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 2: Tia số. Số liền trước, số liền sau",
+    "difficulty": "easy",
+    "question": "Số liền trước của số 50 là số ___.",
+    "options": [
+      "48",
+      "49",
+      "50",
+      "51"
+    ],
+    "correctIndex": 1,
+    "blankAnswers": [
+      "49"
+    ],
+    "wordBank": [
+      "48",
+      "49",
+      "50",
+      "51"
+    ],
+    "explanation": "Số liền trước của 50 là **49** (50 - 1 = 49).",
+    "hint": "Lấy 50 trừ bớt đi 1 đơn vị.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_02",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 15: Ki-lô-gam",
+    "difficulty": "easy",
+    "question": "Tên viết tắt của đơn vị ki-lô-gam là ___.",
+    "options": [
+      "kg",
+      "g",
+      "l",
+      "km"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "kg"
+    ],
+    "wordBank": [
+      "kg",
+      "g",
+      "l",
+      "km"
+    ],
+    "explanation": "Ki-lô-gam được viết tắt là **kg**.",
+    "hint": "Gồm hai chữ cái k và g.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_03",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 16: Lít",
+    "difficulty": "easy",
+    "question": "Tên viết tắt của đơn vị đo dung tích lít là ___.",
+    "options": [
+      "l",
+      "kg",
+      "m",
+      "cm"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "l"
+    ],
+    "wordBank": [
+      "l",
+      "kg",
+      "m",
+      "cm"
+    ],
+    "explanation": "Đơn vị lít được viết tắt là chữ **l**.",
+    "hint": "Chữ cái đầu tiên của từ lít.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_04",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 29: Ngày - giờ, giờ - phút",
+    "difficulty": "easy",
+    "question": "Một ngày có tất cả ___ giờ.",
+    "options": [
+      "12",
+      "24",
+      "30",
+      "60"
+    ],
+    "correctIndex": 1,
+    "blankAnswers": [
+      "24"
+    ],
+    "wordBank": [
+      "12",
+      "24",
+      "30",
+      "60"
+    ],
+    "explanation": "Một ngày đêm có đúng **24** giờ.",
+    "hint": "Thời gian từ 12 giờ đêm hôm trước đến 12 giờ đêm hôm sau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_05",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 39: Bảng nhân 2",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính nhân 2 x 8 là ___.",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "correctIndex": 1,
+    "blankAnswers": [
+      "16"
+    ],
+    "wordBank": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "explanation": "Trong bảng nhân 2: 2 x 8 = **16**.",
+    "hint": "Hai nhân tám bằng mười sáu.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_06",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 40: Bảng nhân 5",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính nhân 5 x 9 là ___.",
+    "options": [
+      "35",
+      "40",
+      "45",
+      "50"
+    ],
+    "correctIndex": 2,
+    "blankAnswers": [
+      "45"
+    ],
+    "wordBank": [
+      "35",
+      "40",
+      "45",
+      "50"
+    ],
+    "explanation": "Trong bảng nhân 5: 5 x 9 = **45**.",
+    "hint": "Năm nhân chín bằng bốn mươi lăm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_07",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 44: Bảng chia 5",
+    "difficulty": "medium",
+    "question": "Kết quả của phép tính chia 40 : 5 là ___.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2,
+    "blankAnswers": [
+      "8"
+    ],
+    "wordBank": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "explanation": "Trong bảng chia 5: 40 : 5 = **8**.",
+    "hint": "Dựa vào phép nhân 5 x 8 = 40.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_fil_08",
+    "questionType": "fill_in_blank",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 70: Một phần hai, một phần tư, một phần năm",
+    "difficulty": "medium",
+    "question": "Một phần tư của 20 kg gạo là ___ kg.",
+    "options": [
+      "4",
+      "5",
+      "10",
+      "15"
+    ],
+    "correctIndex": 1,
+    "blankAnswers": [
+      "5"
+    ],
+    "wordBank": [
+      "4",
+      "5",
+      "10",
+      "15"
+    ],
+    "explanation": "Một phần tư của 20 kg là 20 : 4 = **5** kg.",
+    "hint": "Lấy 20 chia cho 4.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_mat_01",
+    "questionType": "matching",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 3: Các thành phần của phép cộng, phép trừ",
+    "difficulty": "easy",
+    "question": "Nối các phép tính với tên gọi thành phần tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Số hạng và Tổng",
+        "right": "Phép tính cộng (+)"
+      },
+      {
+        "left": "Số bị trừ, Số trừ và Hiệu",
+        "right": "Phép tính trừ (-)"
+      },
+      {
+        "left": "Thừa số và Tích",
+        "right": "Phép tính nhân (x)"
+      },
+      {
+        "left": "Số bị chia, Số chia và Thương",
+        "right": "Phép tính chia (:)"
+      }
+    ],
+    "explanation": "Mỗi phép tính có tên gọi thành phần đặc trưng: Phép cộng có **số hạng, tổng**; Phép trừ có **số bị trừ, số trừ, hiệu**; Phép nhân có **thừa số, tích**; Phép chia có **số bị chia, số chia, thương**.",
+    "hint": "Quan sát dấu của phép tính để nhớ tên gọi các thành phần.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_mat_02",
+    "questionType": "matching",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 15, 16, 29, 35: Đại lượng và đo lường",
+    "difficulty": "easy",
+    "question": "Nối đại lượng với đơn vị đo tương ứng trong Toán lớp 2:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Khối lượng (cân nặng)",
+        "right": "Ki-lô-gam (kg)"
+      },
+      {
+        "left": "Dung tích (sức chứa chất lỏng)",
+        "right": "Lít (l)"
+      },
+      {
+        "left": "Thời gian trong ngày",
+        "right": "Giờ, phút"
+      },
+      {
+        "left": "Độ dài đoạn thẳng",
+        "right": "Xentimét (cm), Mét (m)"
+      }
+    ],
+    "explanation": "Các đơn vị đo lường cơ bản: Khối lượng đo bằng **kg**, Dung tích đo bằng **l**, Thời gian đo bằng **giờ, phút**, Độ dài đo bằng **cm, m**.",
+    "hint": "Liên hệ thực tế: Cân nặng dùng kg, đong nước dùng lít.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_mat_03",
+    "questionType": "matching",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 46: Khối trụ, khối cầu",
+    "difficulty": "easy",
+    "question": "Nối đồ vật thực tế với dạng hình khối tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Quả bóng đá",
+        "right": "Khối cầu"
+      },
+      {
+        "left": "Hộp sữa đặc / Lon nước ngọt",
+        "right": "Khối trụ"
+      },
+      {
+        "left": "Quân súc sắc (xí ngầu)",
+        "right": "Khối lập phương"
+      },
+      {
+        "left": "Hộp bánh quy chữ nhật",
+        "right": "Khối hộp chữ nhật"
+      }
+    ],
+    "explanation": "Hình khối trong thực tế: Quả bóng là **khối cầu**; Lon nước ngọt là **khối trụ**; Quân súc sắc là **khối lập phương**; Hộp bánh quy là **khối hộp chữ nhật**.",
+    "hint": "Quan sát các mặt và hình dạng lăn của từng đồ vật.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_mat_04",
+    "questionType": "matching",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 39, 40, 43, 44: Bảng nhân và chia",
+    "difficulty": "medium",
+    "question": "Nối phép tính với kết quả đúng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "2 x 8",
+        "right": "16"
+      },
+      {
+        "left": "5 x 7",
+        "right": "35"
+      },
+      {
+        "left": "18 : 2",
+        "right": "9"
+      },
+      {
+        "left": "30 : 5",
+        "right": "6"
+      }
+    ],
+    "explanation": "Kết quả tính nhẩm: 2 x 8 = **16**; 5 x 7 = **35**; 18 : 2 = **9**; 30 : 5 = **6**.",
+    "hint": "Dựa vào các bảng nhân 2, 5 và bảng chia 2, 5.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_ord_01",
+    "questionType": "ordering",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 2: Tia số. Số liền trước, số liền sau",
+    "difficulty": "easy",
+    "question": "Sắp xếp các số sau theo thứ tự từ bé đến lớn trên tia số:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "15",
+      "18",
+      "23",
+      "30"
+    ],
+    "explanation": "Thứ tự sắp xếp đúng từ bé đến lớn là: **15 → 18 → 23 → 30**.",
+    "hint": "So sánh chữ số hàng chục rồi đến hàng đơn vị.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_ord_02",
+    "questionType": "ordering",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 27: Thực hành vẽ đoạn thẳng",
+    "difficulty": "easy",
+    "question": "Sắp xếp các bước vẽ đoạn thẳng AB dài 7 cm bằng thước thẳng:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Đặt thước thẳng trên trang giấy trắng",
+      "Chấm điểm A trùng với vạch số 0 của thước",
+      "Chấm điểm B trùng với vạch số 7 của thước",
+      "Dùng bút chì nối từ điểm A đến điểm B theo mép thước"
+    ],
+    "explanation": "Quy trình vẽ đoạn thẳng chuẩn bằng thước: **Đặt thước → Chấm điểm A ở vạch 0 → Chấm điểm B ở vạch 7 → Nối mép thước từ A đến B**.",
+    "hint": "Bắt đầu từ vạch số 0 trên thước thẳng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_ord_03",
+    "questionType": "ordering",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 26: Đường gấp khúc",
+    "difficulty": "medium",
+    "question": "Sắp xếp các bước tính độ dài đường gấp khúc ABCD gồm các đoạn AB, BC, CD:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Đo hoặc xác định độ dài từng đoạn thẳng AB, BC và CD",
+      "Đổi các độ dài về cùng một đơn vị đo nếu cần",
+      "Viết phép tính cộng độ dài ba đoạn thẳng: AB + BC + CD",
+      "Tính kết quả và ghi kèm đơn vị đo độ dài"
+    ],
+    "explanation": "Trình tự giải bài toán độ dài đường gấp khúc: **Xác định độ dài các đoạn → Cùng đơn vị đo → Lập phép cộng tổng → Ghi kết quả và đơn vị**.",
+    "hint": "Độ dài đường gấp khúc bằng tổng độ dài các đoạn thẳng cấu thành.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_ord_04",
+    "questionType": "ordering",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 48, 49, 50: Các số trong phạm vi 1 000",
+    "difficulty": "medium",
+    "question": "Sắp xếp các số tròn trăm sau theo thứ tự tăng dần:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "200",
+      "400",
+      "700",
+      "900"
+    ],
+    "explanation": "Thứ tự tăng dần của các số tròn trăm: **200 → 400 → 700 → 900**.",
+    "hint": "So sánh chữ số hàng trăm: 2 < 4 < 7 < 9.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "toan2_ord_05",
+    "questionType": "ordering",
+    "subjectId": "math",
+    "grade": 2,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Bài 70: Một phần hai, một phần tư, một phần năm",
+    "difficulty": "medium",
+    "question": "Sắp xếp các giá trị sau của số 20 theo thứ tự từ bé đến lớn:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Một phần năm của 20 (bằng 4)",
+      "Một phần tư của 20 (bằng 5)",
+      "Một phần hai của 20 (bằng 10)"
+    ],
+    "explanation": "Tính toán các giá trị: 1/5 của 20 = 4; 1/4 của 20 = 5; 1/2 của 20 = 10. Thứ tự từ bé đến lớn: **4 → 5 → 10**.",
+    "hint": "Tính giá trị của từng phần trước khi so sánh.",
+    "lang": "vi-VN"
+  }
+]

@@ -1,0 +1,3637 @@
+[
+  {
+    "id": "lsdl4_mc_001",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm quen với phương tiện học tập môn Lịch sử và Địa lí",
+    "difficulty": "easy",
+    "question": "Khi đọc bản đồ, bước đầu tiên để biết được ý nghĩa của các kí hiệu và màu sắc là gì?",
+    "options": [
+      "Đo tỉ lệ xích bản đồ",
+      "Xem bảng chú giải",
+      "Xác định toạ độ kinh vĩ độ",
+      "Đọc tên nhà xuất bản"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khi đọc bản đồ, chúng ta phải **Xem bảng chú giải** để biết quy ước kí hiệu của các đối tượng lịch sử và địa lí.",
+    "hint": "Bảng chú giải nằm ở góc dưới của bản đồ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_002",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm quen với phương tiện học tập môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Phương tiện nào thể hiện trực quan các sự kiện lịch sử theo trình tự thời gian trước sau?",
+    "options": [
+      "Bản đồ hành chính",
+      "Trục thời gian",
+      "Biểu đồ hình quạt",
+      "Quả địa cầu"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Trục thời gian** biểu thị chuỗi các sự kiện lịch sử nối tiếp nhau theo đúng trình tự thời gian.",
+    "hint": "Một đoạn thẳng có mũi tên chỉ chiều thời gian.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_01",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm quen với phương tiện học tập môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Bản đồ là hình vẽ ___ một khu vực hay toàn bộ bề mặt Trái Đất theo một tỉ lệ nhất định.",
+    "options": [
+      "thu nhỏ",
+      "phóng to",
+      "sao chép",
+      "tô màu"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "thu nhỏ"
+    ],
+    "wordBank": [
+      "thu nhỏ",
+      "phóng to",
+      "sao chép",
+      "tô màu"
+    ],
+    "explanation": "Bản đồ là hình vẽ **thu nhỏ** một khu vực hay toàn bộ bề mặt Trái Đất theo một tỉ lệ nhất định.",
+    "hint": "Xem định nghĩa về bản đồ trong Trạm 1 Bài 1.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_02",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm quen với phương tiện học tập môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Bảng chú giải trên bản đồ giúp chúng ta ___ và hiểu được ý nghĩa của các kí hiệu đối tượng lịch sử, địa lý.",
+    "options": [
+      "đọc",
+      "vẽ",
+      "xóa",
+      "in"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "đọc"
+    ],
+    "wordBank": [
+      "đọc",
+      "vẽ",
+      "xóa",
+      "in"
+    ],
+    "explanation": "Bảng chú giải giải thích ý nghĩa các kí hiệu, giúp chúng ta **đọc** và hiểu bản đồ chính xác.",
+    "hint": "Bảng chú giải giải thích ý nghĩa của các kí hiệu trên bản đồ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_01",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm quen với phương tiện học tập môn Lịch sử và Địa lí",
+    "difficulty": "easy",
+    "question": "Nối phương tiện học tập môn Lịch sử và Địa lí với đặc điểm, chức năng tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Bản đồ, lược đồ",
+        "right": "Hình vẽ thu nhỏ một khu vực theo tỉ lệ nhất định"
+      },
+      {
+        "left": "Trục thời gian",
+        "right": "Biểu thị chuỗi các sự kiện lịch sử theo trình tự"
+      },
+      {
+        "left": "Hiện vật lịch sử",
+        "right": "Những di tích, đồ vật từ quá khứ lưu lại"
+      },
+      {
+        "left": "Biểu đồ",
+        "right": "Thể hiện trực quan các số liệu để so sánh"
+      }
+    ],
+    "explanation": "Phương tiện học tập: **Bản đồ** (thu nhỏ khu vực), **Trục thời gian** (chuỗi sự kiện), **Hiện vật lịch sử** (di tích, đồ vật quá khứ), **Biểu đồ** (số liệu trực quan).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_ord_01",
+    "questionType": "ordering",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Làm quen với phương tiện học tập môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Sắp xếp các bước cơ bản khi sử dụng bản đồ môn Lịch sử và Địa lí:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Đọc tên bản đồ để biết nội dung thể hiện",
+      "Xem bảng chú giải để hiểu các kí hiệu",
+      "Tìm đối tượng lịch sử hoặc địa lí trên bản đồ",
+      "Quan sát và rút ra nhận xét về đối tượng"
+    ],
+    "explanation": "Các bước đọc bản đồ chuẩn: **Đọc tên bản đồ → Xem bảng chú giải → Tìm đối tượng → Quan sát, nhận xét**.",
+    "hint": "Sắp xếp theo đúng trình tự tự nhiên hoặc tiến trình thời gian từ trước đến sau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_003",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên và con người ở địa phương em",
+    "difficulty": "easy",
+    "question": "Nguồn tư liệu nào giúp em tìm hiểu chính xác nhất về địa phương nơi mình đang sinh sống?",
+    "options": [
+      "Sách, báo, internet và tài liệu giáo dục địa phương",
+      "Truyện ngụ ngôn",
+      "Phim viễn tưởng",
+      "Sách bài tập toán"
+    ],
+    "correctIndex": 0,
+    "explanation": "Để tìm hiểu về địa phương, em cần khai thác **sách, báo, internet và tài liệu giáo dục địa phương lớp 4**.",
+    "hint": "Tài liệu học tập chính thống của tỉnh/thành phố.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_004",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên và con người ở địa phương em",
+    "difficulty": "medium",
+    "question": "Hành động nào thể hiện trách nhiệm bảo vệ môi trường thiên nhiên địa phương?",
+    "options": [
+      "Vứt rác bừa bãi ra kênh rạch",
+      "Trồng và chăm sóc cây xanh, phân loại rác",
+      "Bẻ cành hái hoa nơi công cộng",
+      "Đốt rác tự do ở lề đường"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Trồng và chăm sóc cây xanh, phân loại rác thải** là những việc làm thiết thực giữ gìn môi trường.",
+    "hint": "Hành động chung tay làm sạch và xanh môi trường.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_03",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên và con người ở địa phương em",
+    "difficulty": "medium",
+    "question": "Mỗi học sinh cần nâng cao ý thức giữ gìn vệ sinh và ___ môi trường thiên nhiên xung quanh em.",
+    "options": [
+      "bảo vệ",
+      "khai thác",
+      "thay đổi",
+      "lấn chiếm"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "bảo vệ"
+    ],
+    "wordBank": [
+      "bảo vệ",
+      "khai thác",
+      "thay đổi",
+      "lấn chiếm"
+    ],
+    "explanation": "Chúng ta có trách nhiệm chung tay **bảo vệ** môi trường thiên nhiên ở địa phương.",
+    "hint": "Giữ gìn cảnh quan xanh, sạch, đẹp.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_02",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên và con người ở địa phương em",
+    "difficulty": "easy",
+    "question": "Nối yếu tố tự nhiên và xã hội ở địa phương với nội dung tìm hiểu tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Địa hình",
+        "right": "Độ cao, các dạng địa hình chính (đồng bằng, đồi núi...)"
+      },
+      {
+        "left": "Khí hậu",
+        "right": "Các mùa trong năm, nhiệt độ và lượng mưa"
+      },
+      {
+        "left": "Sông ngòi",
+        "right": "Tên dòng sông chảy qua, hồ nước lớn"
+      },
+      {
+        "left": "Hoạt động kinh tế",
+        "right": "Các công việc nông nghiệp, công nghiệp, dịch vụ"
+      }
+    ],
+    "explanation": "Đặc trưng địa phương: **Địa hình** (độ cao, bề mặt), **Khí hậu** (nhiệt độ, mưa), **Sông ngòi** (hệ thống nước), **Kinh tế** (nghề nghiệp sản xuất).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_005",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lịch sử và văn hoá truyền thống địa phương em",
+    "difficulty": "easy",
+    "question": "Nguồn tư liệu phong phú và gần gũi nào giúp em tìm hiểu về nét đẹp lịch sử, văn hóa truyền thống quê hương?",
+    "options": [
+      "Sách hướng dẫn trò chơi điện tử",
+      "Tài liệu giáo dục địa phương và lời kể của ông bà, cha mẹ",
+      "Báo mua sắm quảng cáo",
+      "Từ điển tiếng Anh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Em có thể tìm hiểu qua **Tài liệu giáo dục địa phương lớp 4 và lời kể của ông bà, cha mẹ**.",
+    "hint": "Kênh thông tin gia đình và trường học.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_006",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lịch sử và văn hoá truyền thống địa phương em",
+    "difficulty": "medium",
+    "question": "Thái độ đúng đắn của học sinh đối với các nét văn hoá truyền thống quê hương là gì?",
+    "options": [
+      "Thờ ơ không cần tìm hiểu",
+      "Tự hào, gìn giữ và tích cực quảng bá giá trị văn hoá quê hương",
+      "Chỉ coi trọng văn hoá hiện đại",
+      "Chê bai các phong tục cổ truyền"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mỗi học sinh cần **thể hiện lòng tự hào, giữ gìn và quảng bá giá trị văn hoá quê hương**.",
+    "hint": "Ý thức tôn vinh và tiếp nối truyền thống.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_04",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lịch sử và văn hoá truyền thống địa phương em",
+    "difficulty": "medium",
+    "question": "Thờ cúng tổ tiên, mừng thọ người cao tuổi là những ___ tốt đẹp của dân tộc ta.",
+    "options": [
+      "phong tục",
+      "món ăn",
+      "bài hát",
+      "trò chơi"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "phong tục"
+    ],
+    "wordBank": [
+      "phong tục",
+      "món ăn",
+      "bài hát",
+      "trò chơi"
+    ],
+    "explanation": "Thờ cúng tổ tiên và mừng thọ là các **phong tục** truyền thống văn hoá thiêng liêng.",
+    "hint": "Thói quen, nếp sống văn hoá truyền thống lâu đời.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_05",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lịch sử và văn hoá truyền thống địa phương em",
+    "difficulty": "medium",
+    "question": "Các trường học, đường phố thường được vinh dự mang tên các ___ lịch sử có công với quê hương đất nước.",
+    "options": [
+      "danh nhân",
+      "khách du lịch",
+      "người lái xe",
+      "thợ làm vườn"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "danh nhân"
+    ],
+    "wordBank": [
+      "danh nhân",
+      "khách du lịch",
+      "người lái xe",
+      "thợ làm vườn"
+    ],
+    "explanation": "Tên đường phố, trường học thường đặt theo tên các **danh nhân** có công lớn với đất nước.",
+    "hint": "Những người nổi tiếng có đóng góp vĩ đại trong lịch sử.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_03",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lịch sử và văn hoá truyền thống địa phương em",
+    "difficulty": "easy",
+    "question": "Nối nét văn hoá truyền thống địa phương với ví dụ tiêu biểu tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Phong tục",
+        "right": "Thờ cúng tổ tiên, mừng thọ đầu xuân"
+      },
+      {
+        "left": "Ẩm thực",
+        "right": "Bánh chưng, bánh tét, phở truyền thống"
+      },
+      {
+        "left": "Di tích lịch sử",
+        "right": "Đền thờ danh nhân, chùa cổ, đình làng"
+      },
+      {
+        "left": "Lễ hội",
+        "right": "Lễ hội mùa xuân, múa lân, trò chơi dân gian"
+      }
+    ],
+    "explanation": "Văn hoá truyền thống: **Phong tục** (tập quán), **Ẩm thực** (món ăn đặc sản), **Di tích** (công trình cổ), **Lễ hội** (sinh hoạt cộng đồng).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_007",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Trung du và miền núi phía Bắc",
+    "difficulty": "easy",
+    "question": "Dãy núi cao và đồ sộ nhất Việt Nam là dãy núi nào?",
+    "options": [
+      "Dãy Trường Sơn",
+      "Dãy Hoàng Liên Sơn",
+      "Dãy Bạch Mã",
+      "Dãy Hoành Sơn"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Dãy Hoàng Liên Sơn** là dãy núi cao và đồ sộ bậc nhất nước ta.",
+    "hint": "Nơi toạ lạc đỉnh Phan-xi-păng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_008",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Hai thiên tai nguy hiểm thường xuyên xảy ra vào mùa mưa bão ở vùng núi phía Bắc là gì?",
+    "options": [
+      "Hạn hán và cát lấn",
+      "Lũ quét và sạt lở đất",
+      "Sóng thần và triều cường",
+      "Xâm nhập mặn"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vào mùa mưa bão, vùng núi dốc thường chịu thiệt hại nặng nề do **lũ quét và sạt lở đất**.",
+    "hint": "Đất đá từ trên sườn núi dốc ập xuống.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_06",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Đỉnh núi cao nhất nước ta và được mệnh danh là nóc nhà Đông Dương là đỉnh ___.",
+    "options": [
+      "Phan-xi-păng",
+      "Bà Đen",
+      "Bạch Mã",
+      "Ngọc Linh"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Phan-xi-păng"
+    ],
+    "wordBank": [
+      "Phan-xi-păng",
+      "Bà Đen",
+      "Bạch Mã",
+      "Ngọc Linh"
+    ],
+    "explanation": "Đỉnh **Phan-xi-păng** thuộc dãy Hoàng Liên Sơn cao 3 147 m là đỉnh núi cao nhất nước ta.",
+    "hint": "Nằm trên dãy Hoàng Liên Sơn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_07",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Sông ngòi vùng Trung du và miền núi phía Bắc chảy qua địa hình dốc nên có tiềm năng rất lớn về phát triển ___.",
+    "options": [
+      "thuỷ điện",
+      "giao thông đường biển",
+      "làm muối",
+      "nuôi tôm sú"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "thuỷ điện"
+    ],
+    "wordBank": [
+      "thuỷ điện",
+      "giao thông đường biển",
+      "làm muối",
+      "nuôi tôm sú"
+    ],
+    "explanation": "Sông ngòi miền núi nhiều thác ghềnh, độ dốc lớn nên thuận lợi xây dựng nhà máy **thuỷ điện**.",
+    "hint": "Nguồn năng lượng sạch từ sức nước.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_04",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Trung du và miền núi phía Bắc",
+    "difficulty": "easy",
+    "question": "Nối đặc điểm thiên nhiên vùng Trung du và miền núi phía Bắc với biểu hiện thực tế:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Địa hình",
+        "right": "Bị chia cắt mạnh, có nhiều dãy núi cao trùng điệp"
+      },
+      {
+        "left": "Khí hậu",
+        "right": "Nhiệt đới ẩm gió mùa, có mùa đông lạnh nhất cả nước"
+      },
+      {
+        "left": "Sông ngòi",
+        "right": "Nhiều thác ghềnh, chảy xiết, giàu tiềm năng thủy điện"
+      },
+      {
+        "left": "Khoáng sản",
+        "right": "Tập trung nhiều loại như quặng sắt, a-pa-tít, than đá"
+      }
+    ],
+    "explanation": "Thiên nhiên vùng núi phía Bắc: **Địa hình** (núi cao hiểm trở), **Khí hậu** (mùa đông lạnh), **Sông ngòi** (thủy điện dồi dào), **Khoáng sản** (than, sắt, a-pa-tít).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_009",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "easy",
+    "question": "Ruộng bậc thang thường được người dân vùng cao xây dựng ở vị trí địa hình nào?",
+    "options": [
+      "Dưới đáy thung lũng bằng phẳng",
+      "Trên các sườn núi dốc đứng ở vùng núi cao",
+      "Dọc các bờ biển",
+      "Vùng đất trũng ngập nước"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ruộng bậc thang được xẻ bậc **trên các sườn núi dốc đứng ở vùng núi cao** để giữ nước gieo cấy lúa.",
+    "hint": "Sườn đồi núi uốn lượn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_010",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Nhà máy thủy điện Sơn La và Hòa Bình được xây dựng trên dòng sông nào?",
+    "options": [
+      "Sông Hồng",
+      "Sông Đà",
+      "Sông Lô",
+      "Sông Chảy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hai nhà máy thuỷ điện lớn Sơn La và Hòa Bình được xây dựng trên dòng **sông Đà**.",
+    "hint": "Dòng sông chảy xiết có tiềm năng thuỷ điện lớn nhất miền Bắc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_08",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Để khắc phục địa hình dốc và giữ nước trồng lúa, đồng bào vùng cao đã sáng tạo ra hình thức canh tác ___.",
+    "options": [
+      "ruộng bậc thang",
+      "trang trại nhà kính",
+      "làm muối biển",
+      "đào đầm nuôi tôm"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "ruộng bậc thang"
+    ],
+    "wordBank": [
+      "ruộng bậc thang",
+      "trang trại nhà kính",
+      "làm muối biển",
+      "đào đầm nuôi tôm"
+    ],
+    "explanation": "Người dân vùng cao đắp đất tạo thành các **ruộng bậc thang** độc đáo để gieo cấy lúa nước.",
+    "hint": "Các thửa ruộng uốn lượn quanh sườn đồi.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_09",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Đồng bào dân tộc ___ nổi tiếng với nghề làm ruộng bậc thang và trang phục thổ cẩm rực rỡ ở vùng núi cao.",
+    "options": [
+      "Mông",
+      "Chăm",
+      "Khơ-me",
+      "Kinh"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Mông"
+    ],
+    "wordBank": [
+      "Mông",
+      "Chăm",
+      "Khơ-me",
+      "Kinh"
+    ],
+    "explanation": "Đồng bào người **Mông** cư trú trên vùng núi cao, có tài nghệ đắp ruộng bậc thang kỳ vĩ.",
+    "hint": "Dân tộc thiểu số cư trú chủ yếu ở vùng núi cao phía Bắc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_05",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "easy",
+    "question": "Nối hoạt động sản xuất với ý nghĩa/địa bàn tiêu biểu ở Trung du và miền núi phía Bắc:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Làm ruộng bậc thang",
+        "right": "Bảo đảm lương thực tại chỗ trên đất dốc"
+      },
+      {
+        "left": "Xây dựng thuỷ điện",
+        "right": "Cung cấp điện và điều hòa lũ lụt hạ lưu"
+      },
+      {
+        "left": "Khai thác khoáng sản",
+        "right": "Khai thác than Quảng Ninh, a-pa-tít Lào Cai"
+      },
+      {
+        "left": "Trồng cây công nghiệp",
+        "right": "Trồng chè (trà), hồi, thảo quả và cây ăn quả"
+      }
+    ],
+    "explanation": "Sản xuất vùng núi: **Ruộng bậc thang** (trồng lúa đất dốc), **Thuỷ điện** (cắt lũ, phát điện), **Khoáng sản** (than, quặng), **Cây công nghiệp** (chè).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_011",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "easy",
+    "question": "Trang phục truyền thống nổi bật của phụ nữ các dân tộc vùng núi phía Bắc trong ngày hội là gì?",
+    "options": [
+      "Bộ quần áo bà ba giản dị",
+      "Trang phục thổ cẩm rực rỡ sắc màu thêu dệt thủ công",
+      "Áo dài lụa màu trắng trơn",
+      "Váy dạ hội phong cách phương Tây"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phụ nữ vùng cao nổi bật trong **trang phục thổ cẩm rực rỡ sắc màu do chính tay mình thêu dệt**.",
+    "hint": "Vải dệt thủ công nhiều hoa văn sặc sỡ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_012",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Ẩm thực đặc trưng không thể bỏ qua tại các phiên chợ vùng cao phía Bắc là gì?",
+    "options": [
+      "Thắng cố và cơm lam thơm dẻo",
+      "Mì Quảng và cao lầu",
+      "Bún chả và phở cuốn",
+      "Cơm tấm sườn nướng"
+    ],
+    "correctIndex": 0,
+    "explanation": "**Thắng cố và cơm lam thơm dẻo** là hai món ăn đặc sản không thể thiếu ở chợ phiên vùng cao.",
+    "hint": "Món canh trong chảo lớn và cơm nấu trong ống nứa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_10",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Lễ hội ___ (lễ hội xuống đồng) là lễ hội mùa xuân cầu mưa thuận gió hòa của người Tày, Nùng.",
+    "options": [
+      "Lồng Tồng",
+      "Ka-tê",
+      "Rước cá Ông",
+      "Hội Lim"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Lồng Tồng"
+    ],
+    "wordBank": [
+      "Lồng Tồng",
+      "Ka-tê",
+      "Rước cá Ông",
+      "Hội Lim"
+    ],
+    "explanation": "Lễ hội **Lồng Tồng** (xuống đồng) là lễ hội lớn cầu mong mùa màng tốt tươi của người Tày, Nùng.",
+    "hint": "Có nghĩa là 'xuống đồng' trong tiếng Tày.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_11",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "medium",
+    "question": "Đàn ___ là nhạc cụ độc đáo không thể thiếu trong nghệ thuật hát Then của người Tày, Nùng.",
+    "options": [
+      "Tính",
+      "Bầu",
+      "Tranh",
+      "Nhị"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Tính"
+    ],
+    "wordBank": [
+      "Tính",
+      "Bầu",
+      "Tranh",
+      "Nhị"
+    ],
+    "explanation": "Cây đàn **Tính** (tính tẩu) làm từ quả bầu khô là nhạc cụ gắn liền với làn điệu hát Then.",
+    "hint": "Cần đàn dài, hộp đàn làm bằng nửa quả bầu khô.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_06",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Trung du và miền núi phía Bắc",
+    "difficulty": "easy",
+    "question": "Nối nét văn hoá truyền thống của đồng bào miền núi phía Bắc với đặc trưng tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Lễ hội Gầu Tào",
+        "right": "Lễ hội cầu phúc, cầu con của người Mông"
+      },
+      {
+        "left": "Lễ hội Lồng Tồng",
+        "right": "Lễ hội xuống đồng cầu mùa màng của người Tày, Nùng"
+      },
+      {
+        "left": "Múa Xoè",
+        "right": "Điệu múa cộng đồng kết vòng hoa nổi tiếng của người Thái"
+      },
+      {
+        "left": "Hát Then",
+        "right": "Nghệ thuật diễn xướng dân gian gắn liền cây đàn Tính"
+      }
+    ],
+    "explanation": "Văn hoá miền núi: **Gầu Tào** (người Mông), **Lồng Tồng** (người Tày), **Múa Xòe** (người Thái), **Hát Then** (đàn Tính).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_013",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+    "difficulty": "easy",
+    "question": "Nhà nước đầu tiên trong lịch sử dân tộc Việt Nam do các vua Hùng sáng lập có tên là gì?",
+    "options": [
+      "Âu Lạc",
+      "Văn Lang",
+      "Vạn Xuân",
+      "Đại Cồ Việt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nhà nước đầu tiên của dân tộc ta là nhà nước **Văn Lang** do 18 đời vua Hùng dựng nên.",
+    "hint": "Kinh đô đóng tại Phong Châu (Phú Thọ).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_014",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+    "difficulty": "medium",
+    "question": "Lễ dâng hương Giỗ Tổ Hùng Vương mồng 10 tháng 3 âm lịch được tổ chức trọng thể tại đâu?",
+    "options": [
+      "Kinh thành Thăng Long",
+      "Khu di tích lịch sử Đền Hùng (Phú Thọ)",
+      "Cố đô Hoa Lư (Ninh Bình)",
+      "Cổ Loa (Hà Nội)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lễ hội Giỗ Tổ được tổ chức trang trọng tại **Khu di tích lịch sử Đền Hùng** trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.",
+    "hint": "Núi Nghĩa Lĩnh, thành phố Việt Trì.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_12",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+    "difficulty": "medium",
+    "question": "Ngày giỗ Tổ Hùng Vương được tổ chức trang trọng vào ngày mồng 10 tháng ___ Âm lịch hằng năm.",
+    "options": [
+      "Ba",
+      "Giêng",
+      "Tư",
+      "Bảy"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Ba"
+    ],
+    "wordBank": [
+      "Ba",
+      "Giêng",
+      "Tư",
+      "Bảy"
+    ],
+    "explanation": "Ca dao có câu: 'Dù ai đi ngược về xuôi / Nhớ ngày Giỗ Tổ mồng mười tháng **Ba**'.",
+    "hint": "Tháng thứ ba âm lịch.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_13",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+    "difficulty": "medium",
+    "question": "Khu di tích lịch sử Đền Hùng nằm trên núi Nghĩa Lĩnh thuộc tỉnh ___.",
+    "options": [
+      "Phú Thọ",
+      "Vĩnh Phúc",
+      "Bắc Ninh",
+      "Thái Nguyên"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Phú Thọ"
+    ],
+    "wordBank": [
+      "Phú Thọ",
+      "Vĩnh Phúc",
+      "Bắc Ninh",
+      "Thái Nguyên"
+    ],
+    "explanation": "Khu di tích Đền Hùng toạ lạc tại ngọn núi Nghĩa Lĩnh, thành phố Việt Trì, tỉnh **Phú Thọ**.",
+    "hint": "Vùng đất Phong Châu cổ xưa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_07",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Đền Hùng và lễ giỗ Tổ Hùng Vương",
+    "difficulty": "easy",
+    "question": "Nối truyền thuyết/nhân vật thời đại Hùng Vương với ý nghĩa lịch sử tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Lạc Long Quân và Âu Cơ",
+        "right": "Truyền thuyết Con Rồng cháu Tiên, cội nguồn dân tộc"
+      },
+      {
+        "left": "Lang Liêu",
+        "right": "Truyền thuyết dâng Bánh chưng, bánh giầy tạ ơn đất trời"
+      },
+      {
+        "left": "Các vua Hùng",
+        "right": "Có công khai phá, dựng nên nhà nước Văn Lang sơ khai"
+      },
+      {
+        "left": "Vua Hùng thứ sáu",
+        "right": "Lập hội thi dâng lễ vật để chọn người nối ngôi tài đức"
+      }
+    ],
+    "explanation": "Lịch sử Đền Hùng: **Con Rồng cháu Tiên** (Lạc Long Quân - Âu Cơ), **Bánh chưng bánh giầy** (Lang Liêu), **Các vua Hùng** (dựng nước Văn Lang).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_015",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Đồng bằng Bắc Bộ",
+    "difficulty": "easy",
+    "question": "Về diện tích, Đồng bằng Bắc Bộ đứng thứ mấy trong số các đồng bằng của nước ta?",
+    "options": [
+      "Lớn nhất cả nước",
+      "Lớn thứ hai cả nước (sau Đồng bằng sông Cửu Long)",
+      "Lớn thứ ba cả nước",
+      "Nhỏ nhất cả nước"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đồng bằng Bắc Bộ có diện tích khoảng 15 000 km2, **lớn thứ hai cả nước** sau Đồng bằng sông Cửu Long.",
+    "hint": "Chỉ đứng sau đồng bằng châu thổ Nam Bộ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_016",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Loại đất chiếm diện tích lớn nhất và phì nhiêu nhất ở Đồng bằng Bắc Bộ là loại đất nào?",
+    "options": [
+      "Đất feralit đỏ vàng",
+      "Đất phù sa màu mỡ",
+      "Đất cát pha ven biển",
+      "Đất ba-dan màu mỡ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đồng bằng Bắc Bộ có **đất phù sa màu mỡ** do hệ thống sông Hồng và sông Thái Bình bồi đắp.",
+    "hint": "Loại đất hạt mịn giàu dinh dưỡng ven sông.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_14",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Đồng bằng Bắc Bộ được bồi đắp chủ yếu bởi phù sa của sông ___ và sông Thái Bình.",
+    "options": [
+      "Hồng",
+      "Đồng Nai",
+      "Mê Công",
+      "Tiền"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Hồng"
+    ],
+    "wordBank": [
+      "Hồng",
+      "Đồng Nai",
+      "Mê Công",
+      "Tiền"
+    ],
+    "explanation": "Đồng bằng Bắc Bộ do hệ thống sông **Hồng** và sông Thái Bình bồi đắp nên.",
+    "hint": "Dòng sông đỏ nặng phù sa lớn nhất miền Bắc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_15",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Loại đất chiếm diện tích lớn nhất và màu mỡ nhất ở Đồng bằng Bắc Bộ là đất ___.",
+    "options": [
+      "phù sa",
+      "ba-dan",
+      "cát pha",
+      "phèn mặn"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "phù sa"
+    ],
+    "wordBank": [
+      "phù sa",
+      "ba-dan",
+      "cát pha",
+      "phèn mặn"
+    ],
+    "explanation": "Đất **phù sa** màu mỡ chiếm phần lớn diện tích, rất thích hợp thâm canh lúa nước.",
+    "hint": "Đất do sông ngòi bồi tụ phù sa màu mỡ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_08",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Đồng bằng Bắc Bộ",
+    "difficulty": "easy",
+    "question": "Nối thành phần tự nhiên vùng Đồng bằng Bắc Bộ với đặc điểm tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Địa hình",
+        "right": "Tương đối bằng phẳng, có nhiều ô trũng trũng nước"
+      },
+      {
+        "left": "Khí hậu",
+        "right": "Nhiệt đới ẩm gió mùa, có một mùa đông lạnh kéo dài"
+      },
+      {
+        "left": "Sông ngòi",
+        "right": "Mạng lưới dày đặc, bồi đắp phù sa màu mỡ dồi dào"
+      },
+      {
+        "left": "Đê điều",
+        "right": "Công trình nhân tạo ngăn lũ dọc hai bên bờ sông"
+      }
+    ],
+    "explanation": "Tự nhiên Đồng bằng Bắc Bộ: **Địa hình** (bằng phẳng), **Khí hậu** (mùa đông lạnh), **Sông ngòi** (nhiều phù sa), **Đê điều** (ngăn nước lũ).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_017",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "easy",
+    "question": "Điều kiện tự nhiên thuận lợi hàng đầu giúp Đồng bằng Bắc Bộ trở thành vùng trồng lúa lớn thứ hai cả nước là gì?",
+    "options": [
+      "Khí hậu quanh năm khô hạn",
+      "Có đất phù sa màu mỡ và nguồn nước sông ngòi dồi dào",
+      "Nhiều đồi núi dốc đứng",
+      "Địa hình cao trên 1 000 mét"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vùng có **đất phù sa màu mỡ và nguồn nước sông ngòi dồi dào** rất thuận lợi cho cây lúa nước sinh trưởng.",
+    "hint": "Đất phù sa và nước tưới dồi dào.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_018",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Làng nghề đúc đồng Đại Bái nổi tiếng thuộc địa phận tỉnh nào?",
+    "options": [
+      "Hà Nội",
+      "Hải Dương",
+      "Tỉnh Bắc Ninh",
+      "Nam Định"
+    ],
+    "correctIndex": 2,
+    "explanation": "Làng nghề đúc đồng Đại Bái thuộc huyện Gia Bình, **tỉnh Bắc Ninh**.",
+    "hint": "Vùng đất Kinh Bắc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_16",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Đồng bằng Bắc Bộ là nơi có mật độ dân cư tập trung ___ nước ta.",
+    "options": [
+      "đông đúc nhất",
+      "thưa thớt nhất",
+      "trung bình",
+      "rải rác"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "đông đúc nhất"
+    ],
+    "wordBank": [
+      "đông đúc nhất",
+      "thưa thớt nhất",
+      "trung bình",
+      "rải rác"
+    ],
+    "explanation": "Đồng bằng Bắc Bộ là vùng có mật độ dân số cao và tập trung **đông đúc nhất** cả nước.",
+    "hint": "Đất chật người đông, lịch sử khai phá lâu đời.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_17",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Đồng bằng Bắc Bộ là vựa lúa lớn thứ ___ của Việt Nam, sau Đồng bằng sông Cửu Long.",
+    "options": [
+      "hai",
+      "nhất",
+      "ba",
+      "tư"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "hai"
+    ],
+    "wordBank": [
+      "hai",
+      "nhất",
+      "ba",
+      "tư"
+    ],
+    "explanation": "Đồng bằng Bắc Bộ là vựa lúa lớn thứ **hai** của nước ta.",
+    "hint": "Chỉ đứng sau vùng Nam Bộ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_09",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "easy",
+    "question": "Nối làng nghề truyền thống nổi tiếng ở Đồng bằng Bắc Bộ với sản phẩm thủ công đặc trưng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Làng gốm Bát Tràng",
+        "right": "Sản xuất đồ gốm sứ tinh xảo, tráng men đa dạng"
+      },
+      {
+        "left": "Làng đúc đồng Đại Bái",
+        "right": "Đúc các sản phẩm đồng như lư hương, tượng đồng"
+      },
+      {
+        "left": "Làng thêu Quất Động",
+        "right": "Tranh thêu tay truyền thống nghệ thuật khéo léo"
+      },
+      {
+        "left": "Làng lụa Vạn Phúc",
+        "right": "Dệt vải lụa tơ tằm bền đẹp, mềm mại thoáng mát"
+      }
+    ],
+    "explanation": "Làng nghề: **Bát Tràng** (gốm sứ), **Đại Bái** (đúc đồng), **Quất Động** (thêu ren), **Vạn Phúc** (lụa tơ tằm).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_ord_02",
+    "questionType": "ordering",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Sắp xếp đúng quy trình các công việc trong nghề trồng lúa nước truyền thống:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Làm đất (cày bừa ruộng bùn)",
+      "Gieo mạ và cấy lúa",
+      "Chăm sóc lúa (bón phân, làm cỏ, dẫn nước)",
+      "Thu hoạch lúa (gặt lúa và tuốt thóc)"
+    ],
+    "explanation": "Quy trình trồng lúa: **Làm đất → Cấy lúa → Chăm sóc → Thu hoạch lúa**.",
+    "hint": "Sắp xếp theo đúng trình tự tự nhiên hoặc tiến trình thời gian từ trước đến sau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_019",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "easy",
+    "question": "Lễ hội Cổ Loa được tổ chức hằng năm nhằm tưởng nhớ công đức của vị anh hùng dân tộc nào?",
+    "options": [
+      "Vua Hùng",
+      "Vua An Dương Vương",
+      "Vua Lý Thái Tổ",
+      "Vua Lê Lợi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lễ hội Cổ Loa tưởng nhớ công lao của **vua An Dương Vương** có công lập nước Âu Lạc và xây thành Cổ Loa.",
+    "hint": "Gắn với truyền thuyết nỏ thần.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_020",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Loại hình dân ca truyền thống nổi tiếng gắn liền với hội xuân miền Kinh Bắc là gì?",
+    "options": [
+      "Hát Chèo cổ",
+      "Hát Then đàn Tính",
+      "Dân ca Quan họ",
+      "Đờn ca tài tử"
+    ],
+    "correctIndex": 2,
+    "explanation": "**Dân ca Quan họ** với canh hát đối đáp ngọt ngào là linh hồn của các lễ hội mùa xuân Kinh Bắc.",
+    "hint": "Các liền anh, liền chị hát trên thuyền rồng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_18",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Hình ảnh cây ___, bến nước, sân đình là những biểu tượng thân thương của làng quê Bắc Bộ xưa.",
+    "options": [
+      "đa",
+      "tre",
+      "chuối",
+      "dừa"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "đa"
+    ],
+    "wordBank": [
+      "đa",
+      "tre",
+      "chuối",
+      "dừa"
+    ],
+    "explanation": "Cây **đa**, bến nước, sân đình là hình ảnh thân thuộc gắn liền với ký ức làng quê.",
+    "hint": "Cây cổ thụ râm mát mọc đầu làng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_19",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "medium",
+    "question": "Dân ca ___ Bắc Ninh là di sản văn hóa phi vật thể đại diện của nhân loại được UNESCO vinh danh.",
+    "options": [
+      "Quan họ",
+      "Đờn ca tài tử",
+      "Ví giặm",
+      "Ca trù"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Quan họ"
+    ],
+    "wordBank": [
+      "Quan họ",
+      "Đờn ca tài tử",
+      "Ví giặm",
+      "Ca trù"
+    ],
+    "explanation": "Dân ca **Quan họ** với làn điệu mượt mà, sâu lắng là niềm tự hào của vùng đất Kinh Bắc.",
+    "hint": "Liền anh liền chị hát đối đáp giao duyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_10",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Đồng bằng Bắc Bộ",
+    "difficulty": "easy",
+    "question": "Nối biểu tượng/lễ hội vùng Đồng bằng Bắc Bộ với ý nghĩa văn hoá tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Đình làng",
+        "right": "Nơi thờ Thành hoàng làng và hội họp cộng đồng dân cư"
+      },
+      {
+        "left": "Lễ hội Lim",
+        "right": "Hội xuân Kinh Bắc nổi tiếng với canh hát Quan họ trên thuyền"
+      },
+      {
+        "left": "Lễ hội Cổ Loa",
+        "right": "Tưởng nhớ vua An Dương Vương xây thành và chế nỏ thần"
+      },
+      {
+        "left": "Giếng làng xưa",
+        "right": "Nơi cung cấp nguồn nước ngọt và tụ họp chuyện trò ấm áp"
+      }
+    ],
+    "explanation": "Văn hoá Bắc Bộ: **Đình làng** (thờ Thành hoàng), **Hội Lim** (Quan họ), **Lễ hội Cổ Loa** (An Dương Vương), **Giếng làng** (nguồn nước ngọt).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_021",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sông Hồng và văn minh sông Hồng",
+    "difficulty": "easy",
+    "question": "Hiện vật tiêu biểu nhất cho đỉnh cao văn minh sông Hồng thời các vua Hùng là gì?",
+    "options": [
+      "Trống đồng Đông Sơn",
+      "Bia đá tiến sĩ",
+      "Tranh thêu tay",
+      "Bình gốm men lam"
+    ],
+    "correctIndex": 0,
+    "explanation": "**Trống đồng Đông Sơn** là hiện vật tiêu biểu nhất chứng minh đỉnh cao nghệ thuật đúc đồng thời cổ đại.",
+    "hint": "Nhạc cụ cổ bằng đồng hoa văn hình chim lạc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_022",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sông Hồng và văn minh sông Hồng",
+    "difficulty": "medium",
+    "question": "Công trình quân sự cổ độc đáo có ba vòng khép kín kiên cố của người Việt cổ là công trình nào?",
+    "options": [
+      "Thành nhà Hồ",
+      "Thành Cổ Loa",
+      "Kinh thành Huế",
+      "Hoàng thành Thăng Long"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Thành Cổ Loa** có 3 vòng khép kín kiên cố bảo vệ kinh đô nước Âu Lạc.",
+    "hint": "Thành có hình xoắn trôn ốc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_20",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sông Hồng và văn minh sông Hồng",
+    "difficulty": "medium",
+    "question": "Cách ngày nay khoảng ___ năm, nền văn minh sông Hồng đầu tiên của người Việt cổ đã hình thành.",
+    "options": [
+      "2 700",
+      "1 000",
+      "5 000",
+      "500"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "2 700"
+    ],
+    "wordBank": [
+      "2 700",
+      "1 000",
+      "5 000",
+      "500"
+    ],
+    "explanation": "Cách ngày nay khoảng **2 700** năm, nền văn minh sông Hồng đã rực rỡ xuất hiện.",
+    "hint": "Vào khoảng thế kỉ thứ VII trước Công nguyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_21",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sông Hồng và văn minh sông Hồng",
+    "difficulty": "medium",
+    "question": "Trống đồng ___ là hiện vật tiêu biểu nhất minh chứng cho đỉnh cao nghệ thuật đúc đồng của người Việt cổ.",
+    "options": [
+      "Đông Sơn",
+      "Ngọc Lũ",
+      "Cổ Loa",
+      "Thăng Long"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Đông Sơn"
+    ],
+    "wordBank": [
+      "Đông Sơn",
+      "Ngọc Lũ",
+      "Cổ Loa",
+      "Thăng Long"
+    ],
+    "explanation": "Trống đồng **Đông Sơn** là thành tựu rực rỡ nhất của nền văn minh sông Hồng thời các vua Hùng.",
+    "hint": "Tên một địa danh khảo cổ học ở Thanh Hóa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_11",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sông Hồng và văn minh sông Hồng",
+    "difficulty": "medium",
+    "question": "Nối di sản văn minh sông Hồng với đặc điểm lịch sử nổi bật:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Trống đồng Đông Sơn",
+        "right": "Nhạc cụ cổ truyền điêu khắc hoa văn cảnh sinh hoạt độc đáo"
+      },
+      {
+        "left": "Thành Cổ Loa",
+        "right": "Toà thành quân sự cổ có 3 vòng khép kín hình xoáy trôn ốc"
+      },
+      {
+        "left": "Sông Hồng",
+        "right": "Dòng sông mẹ bồi đắp nên cái nôi văn minh lúa nước xưa"
+      },
+      {
+        "left": "Mũi tên đồng Cổ Loa",
+        "right": "Vũ khí quân sự bằng đồng lợi hại thời kì dựng nước"
+      }
+    ],
+    "explanation": "Văn minh sông Hồng: **Trống đồng** (hoa văn rực rỡ), **Thành Cổ Loa** (thành ốc 3 vòng), **Sông Hồng** (cái nôi văn minh).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_ord_03",
+    "questionType": "ordering",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Sông Hồng và văn minh sông Hồng",
+    "difficulty": "medium",
+    "question": "Sắp xếp cấu trúc 3 vòng thành Cổ Loa từ ngoài vào trong:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Thành ngoại (vòng ngoài)",
+      "Thành trung (vòng giữa)",
+      "Thành nội (vòng trong cùng - nơi vua ở)"
+    ],
+    "explanation": "Cấu trúc thành Cổ Loa từ ngoài vào: **Thành ngoại → Thành trung → Thành nội**.",
+    "hint": "Sắp xếp theo đúng trình tự tự nhiên hoặc tiến trình thời gian từ trước đến sau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_023",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thăng Long - Hà Nội",
+    "difficulty": "easy",
+    "question": "Vị vua nào đã ban Chiếu dời đô từ Hoa Lư về thành Đại La và đổi tên thành Thăng Long vào năm 1010?",
+    "options": [
+      "Đinh Tiên Hoàng",
+      "Lý Thái Tổ",
+      "Lê Thái Tổ",
+      "Trần Thái Tông"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mùa thu năm 1010, vua **Lý Thái Tổ** quyết định dời đô về Thăng Long.",
+    "hint": "Vị vua khai sáng triều đại nhà Lý.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_024",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thăng Long - Hà Nội",
+    "difficulty": "medium",
+    "question": "Thăng Long tứ trấn gồm 4 ngôi đền thiêng nào trấn giữ 4 phương của kinh thành?",
+    "options": [
+      "Đền Ngọc Sơn, đền Quán Thánh, chùa Một Cột, đền Hùng",
+      "Đền Bạch Mã, đền Quán Thánh, đền Voi Phục, đền Kim Liên",
+      "Đền Hùng, đền Kiếp Bạc, đền Trần, đền Đô",
+      "Đền Hai Bà Trưng, đền Lý Bát Đế, chùa Trấn Quốc, chùa Hương"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thăng Long tứ trấn gồm: **Đền Bạch Mã, đền Quán Thánh, đền Voi Phục, đền Kim Liên**.",
+    "hint": "Bạch Mã (Đông), Quán Thánh (Bắc), Voi Phục (Tây), Kim Liên (Nam).",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_22",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thăng Long - Hà Nội",
+    "difficulty": "medium",
+    "question": "Mùa thu năm 1010, vua ___ đã ban Chiếu dời đô từ Hoa Lư về thành Đại La và đổi tên là Thăng Long.",
+    "options": [
+      "Lý Thái Tổ",
+      "Lý Thánh Tông",
+      "Lê Thái Tổ",
+      "Trần Hưng Đạo"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Lý Thái Tổ"
+    ],
+    "wordBank": [
+      "Lý Thái Tổ",
+      "Lý Thánh Tông",
+      "Lê Thái Tổ",
+      "Trần Hưng Đạo"
+    ],
+    "explanation": "Vua **Lý Thái Tổ** (Lý Công Uẩn) là người có quyết định lịch sử dời đô về Thăng Long năm 1010.",
+    "hint": "Vị vua sáng lập triều đại nhà Lý.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_23",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thăng Long - Hà Nội",
+    "difficulty": "medium",
+    "question": "Truyền thuyết Hồ Gươm gắn liền với sự tích vua Lê Thái Tổ trả lại gươm thần cho thần ___.",
+    "options": [
+      "Rùa Vàng",
+      "Kim Quy",
+      "Rồng Biển",
+      "Bạch Mã"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Rùa Vàng"
+    ],
+    "wordBank": [
+      "Rùa Vàng",
+      "Kim Quy",
+      "Rồng Biển",
+      "Bạch Mã"
+    ],
+    "explanation": "Vua Lê Thái Tổ trả gươm báu cho **Rùa Vàng** (thần Kim Quy) sau khi đánh đuổi giặc Minh.",
+    "hint": "Thần linh dưới đáy hồ Tả Vọng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_12",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thăng Long - Hà Nội",
+    "difficulty": "medium",
+    "question": "Nối các mốc lịch sử/địa danh Hà Nội với sự kiện tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Năm 1010",
+        "right": "Vua Lý Thái Tổ ban Chiếu dời đô về kinh thành Thăng Long"
+      },
+      {
+        "left": "Năm 1831",
+        "right": "Vua Minh Mạng nhà Nguyễn đổi tên Thăng Long thành tỉnh Hà Nội"
+      },
+      {
+        "left": "Thăng Long tứ trấn",
+        "right": "Bốn ngôi đền thiêng trấn giữ bốn hướng đông tây nam bắc"
+      },
+      {
+        "left": "Hồ Gươm (Hồ Hoàn Kiếm)",
+        "right": "Thắng cảnh gắn liền với truyền thuyết trả gươm báu giữ nước"
+      }
+    ],
+    "explanation": "Lịch sử Hà Nội: **1010** (dời đô Thăng Long), **1831** (đổi tên Hà Nội), **Tứ trấn** (4 ngôi đền thiêng), **Hồ Gươm** (trả gươm thần).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_ord_04",
+    "questionType": "ordering",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thăng Long - Hà Nội",
+    "difficulty": "medium",
+    "question": "Sắp xếp theo thứ tự thời gian các tên gọi lịch sử của Thủ đô Hà Nội:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Đại La",
+      "Thăng Long",
+      "Đông Đô",
+      "Đông Kinh",
+      "Hà Nội"
+    ],
+    "explanation": "Tiến trình tên gọi: **Đại La (trước 1010) → Thăng Long (1010) → Đông Đô (1397) → Đông Kinh (1430) → Hà Nội (1831)**.",
+    "hint": "Sắp xếp theo đúng trình tự tự nhiên hoặc tiến trình thời gian từ trước đến sau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_025",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Văn Miếu - Quốc Tử Giám",
+    "difficulty": "easy",
+    "question": "Quốc Tử Giám được thành lập vào năm 1076 có vai trò lịch sử quan trọng gì trong nền giáo dục nước ta?",
+    "options": [
+      "Là nơi tổ chức lễ hội mùa xuân",
+      "Là trường đại học đầu tiên của nước ta",
+      "Là nơi vua ngự xem duyệt binh",
+      "Là xưởng in sách triều đình"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quốc Tử Giám lập năm 1076 được xem là **trường đại học đầu tiên của nước ta**.",
+    "hint": "Nơi đào tạo nhân tài cho đất nước.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_026",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Văn Miếu - Quốc Tử Giám",
+    "difficulty": "medium",
+    "question": "Hiện nay tại Văn Miếu - Quốc Tử Giám còn lưu giữ bao nhiêu tấm bia Tiến sĩ vinh danh người hiền tài?",
+    "options": [
+      "50 tấm bia",
+      "82 tấm bia tiến sĩ",
+      "100 tấm bia",
+      "120 tấm bia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hiện nay còn lưu giữ nguyên vẹn **82 tấm bia tiến sĩ** đặt trên lưng rùa đá.",
+    "hint": "Di sản tư liệu thế giới của UNESCO.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_24",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Văn Miếu - Quốc Tử Giám",
+    "difficulty": "medium",
+    "question": "Văn Miếu được khởi công xây dựng đầu tiên vào năm 1070 dưới thời vua ___.",
+    "options": [
+      "Lý Thánh Tông",
+      "Lý Thái Tổ",
+      "Lê Thánh Tông",
+      "Trần Nhân Tông"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Lý Thánh Tông"
+    ],
+    "wordBank": [
+      "Lý Thánh Tông",
+      "Lý Thái Tổ",
+      "Lê Thánh Tông",
+      "Trần Nhân Tông"
+    ],
+    "explanation": "Năm 1070, vua **Lý Thánh Tông** cho xây dựng Văn Miếu để thờ Khổng Tử và dạy học.",
+    "hint": "Vị vua thứ ba của nhà Lý.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_25",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Văn Miếu - Quốc Tử Giám",
+    "difficulty": "medium",
+    "question": "Nhà giáo mẫu mực muôn đời được tôn thờ tại Văn Miếu - Quốc Tử Giám là thầy giáo ___.",
+    "options": [
+      "Chu Văn An",
+      "Nguyễn Trãi",
+      "Lê Quý Đôn",
+      "Nguyễn Bỉnh Khiêm"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Chu Văn An"
+    ],
+    "wordBank": [
+      "Chu Văn An",
+      "Nguyễn Trãi",
+      "Lê Quý Đôn",
+      "Nguyễn Bỉnh Khiêm"
+    ],
+    "explanation": "Thầy giáo **Chu Văn An** là người thầy mẫu mực, từng giữ chức Tư nghiệp Quốc Tử Giám.",
+    "hint": "Người dâng 'Thất trảm sớ' nổi tiếng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_13",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Văn Miếu - Quốc Tử Giám",
+    "difficulty": "medium",
+    "question": "Nối công trình trong Văn Miếu - Quốc Tử Giám với ý nghĩa biểu tượng tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Khuê Văn Các",
+        "right": "Biểu tượng văn hoá đỉnh cao của Thủ đô Hà Nội ngàn năm"
+      },
+      {
+        "left": "82 Bia Tiến sĩ",
+        "right": "Khắc tên người đỗ đạt, được công nhận Di sản tư liệu thế giới"
+      },
+      {
+        "left": "Quốc Tử Giám",
+        "right": "Trường đại học đầu tiên trong lịch sử nền giáo dục nước ta"
+      },
+      {
+        "left": "Văn Miếu",
+        "right": "Nơi thờ Khổng Tử và tôn vinh Nho học từ thời nhà Lý"
+      }
+    ],
+    "explanation": "Văn Miếu: **Khuê Văn Các** (biểu tượng Hà Nội), **Bia Tiến sĩ** (Di sản tư liệu), **Quốc Tử Giám** (đại học đầu tiên), **Văn Miếu** (thờ Khổng Tử).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_027",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập (Trung du & miền núi phía Bắc và Đồng bằng Bắc Bộ)",
+    "difficulty": "easy",
+    "question": "Vùng nào sau đây có địa hình bằng phẳng, đất phù sa màu mỡ và mật độ dân cư cao nhất nước ta?",
+    "options": [
+      "Vùng Trung du và miền núi phía Bắc",
+      "Vùng Đồng bằng Bắc Bộ",
+      "Vùng Tây Nguyên",
+      "Vùng Duyên hải miền Trung"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Vùng Đồng bằng Bắc Bộ** có địa hình bằng phẳng, đất phù sa và dân cư đông đúc nhất cả nước.",
+    "hint": "Châu thổ sông Hồng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_028",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập (Trung du & miền núi phía Bắc và Đồng bằng Bắc Bộ)",
+    "difficulty": "medium",
+    "question": "Địa hình đồi núi dốc đứng, bị chia cắt mạnh với nhiều dãy núi cao trùng điệp là đặc trưng của vùng nào?",
+    "options": [
+      "Vùng Đồng bằng Bắc Bộ",
+      "Vùng Trung du và miền núi phía Bắc",
+      "Vùng Nam Bộ",
+      "Vùng đồng bằng ven biển miền Trung"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đặc trưng địa hình núi cao hiểm trở thuộc về **vùng Trung du và miền núi phía Bắc**.",
+    "hint": "Vùng địa đầu phía bắc có dãy Hoàng Liên Sơn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_26",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập (Trung du & miền núi phía Bắc và Đồng bằng Bắc Bộ)",
+    "difficulty": "medium",
+    "question": "Dãy Hoàng Liên Sơn có đỉnh Phan-xi-păng nằm ở vùng Trung du và ___.",
+    "options": [
+      "miền núi phía Bắc",
+      "Duyên hải miền Trung",
+      "Nam Bộ",
+      "Tây Nguyên"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "miền núi phía Bắc"
+    ],
+    "wordBank": [
+      "miền núi phía Bắc",
+      "Duyên hải miền Trung",
+      "Nam Bộ",
+      "Tây Nguyên"
+    ],
+    "explanation": "Dãy Hoàng Liên Sơn là bức tường thành tự nhiên của vùng **miền núi phía Bắc**.",
+    "hint": "Vùng địa đầu phía bắc tổ quốc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_27",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập (Trung du & miền núi phía Bắc và Đồng bằng Bắc Bộ)",
+    "difficulty": "medium",
+    "question": "Hệ thống đê ngăn lũ sông Hồng bảo vệ việc canh tác lúa nước của vùng ___.",
+    "options": [
+      "Đồng bằng Bắc Bộ",
+      "Đồng bằng Nam Bộ",
+      "Duyên hải miền Trung",
+      "Tây Nguyên"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Đồng bằng Bắc Bộ"
+    ],
+    "wordBank": [
+      "Đồng bằng Bắc Bộ",
+      "Đồng bằng Nam Bộ",
+      "Duyên hải miền Trung",
+      "Tây Nguyên"
+    ],
+    "explanation": "Đê sông Hồng là công trình vĩ đại che chở cho nhân dân vùng **Đồng bằng Bắc Bộ**.",
+    "hint": "Vựa lúa lớn thứ hai của nước ta.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_14",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập (Trung du & miền núi phía Bắc và Đồng bằng Bắc Bộ)",
+    "difficulty": "medium",
+    "question": "Nối đặc trưng văn hoá - sản xuất tiêu biểu với vùng miền tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Ruộng bậc thang, hát Then",
+        "right": "Đặc trưng vùng Trung du và miền núi phía Bắc"
+      },
+      {
+        "left": "Đê sông Hồng, hát Quan họ",
+        "right": "Đặc trưng vùng Đồng bằng Bắc Bộ"
+      },
+      {
+        "left": "Nghề gốm Bát Tràng",
+        "right": "Làng nghề thủ công nổi tiếng châu thổ sông Hồng"
+      },
+      {
+        "left": "Khai thác than đá Quảng Ninh",
+        "right": "Thế mạnh công nghiệp khoáng sản vùng núi phía Bắc"
+      }
+    ],
+    "explanation": "Ôn tập: **Ruộng bậc thang, hát Then** (miền núi phía Bắc); **Đê sông Hồng, Quan họ** (Đồng bằng Bắc Bộ).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_029",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Duyên hải miền Trung",
+    "difficulty": "easy",
+    "question": "Những thiên tai dữ dội nào thường xuyên đe doạ sản xuất và đời sống người dân vùng Duyên hải miền Trung?",
+    "options": [
+      "Động đất và sóng thần",
+      "Cát bay, hạn hán, lũ lụt và bão",
+      "Núi lửa phun trào",
+      "Bão tuyết kéo dài"
+    ],
+    "correctIndex": 1,
+    "explanation": "Miền Trung chịu nhiều thử thách khắc nghiệt: **Cát bay, hạn hán, lũ lụt và bão**.",
+    "hint": "Các thiên tai mùa khô và mùa mưa bão miền Trung.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_030",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Dãy núi nào đâm ngang ra biển chia cắt khí hậu miền Trung thành hai miền khí hậu bắc và nam?",
+    "options": [
+      "Dãy Hoành Sơn",
+      "Dãy núi Bạch Mã",
+      "Dãy Trường Sơn Bắc",
+      "Dãy Tam Điệp"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Dãy núi Bạch Mã** đâm ngang ra biển ngăn gió mùa đông bắc tạo sự khác biệt khí hậu rõ rệt.",
+    "hint": "Nằm giữa Huế và Đà Nẵng, nơi có đèo Hải Vân.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_28",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Dãy núi chạy dọc làm bộ khung địa hình dọc suốt miền Trung là dãy ___.",
+    "options": [
+      "Trường Sơn",
+      "Hoàng Liên Sơn",
+      "Đông Triều",
+      "Ngân Sơn"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Trường Sơn"
+    ],
+    "wordBank": [
+      "Trường Sơn",
+      "Hoàng Liên Sơn",
+      "Đông Triều",
+      "Ngân Sơn"
+    ],
+    "explanation": "Dãy núi **Trường Sơn** như xương sống chạy dọc sát dải đất hẹp miền Trung.",
+    "hint": "Dãy núi dài nhất Việt Nam.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_29",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Vùng Duyên hải miền Trung thường xuyên hứng chịu nhiều thiên tai như bão, lũ lụt, lũ quét và nạn ___ cát.",
+    "options": [
+      "bay",
+      "chìm",
+      "ngập",
+      "đông"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "bay"
+    ],
+    "wordBank": [
+      "bay",
+      "chìm",
+      "ngập",
+      "đông"
+    ],
+    "explanation": "Hiện tượng cát **bay**, cát lấn là khó khăn đặc thù gây hoang mạc hoá ven biển miền Trung.",
+    "hint": "Hiện tượng gió thổi các đụn cát lấn vào làng mạc, ruộng đồng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_15",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Nối danh thắng thiên nhiên miền Trung với đặc điểm địa lí nổi bật:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Dãy Trường Sơn",
+        "right": "Dãy núi xương sống chạy dài dọc phía tây miền Trung"
+      },
+      {
+        "left": "Quần đảo Hoàng Sa và Trường Sa",
+        "right": "Hai quần đảo thiêng liêng thuộc chủ quyền Việt Nam trên Biển Đông"
+      },
+      {
+        "left": "Đèo Hải Vân",
+        "right": "Đèo hiểm trở, ranh giới tự nhiên giữa Thừa Thiên Huế và Đà Nẵng"
+      },
+      {
+        "left": "Phong Nha - Kẻ Bàng",
+        "right": "Di sản thiên nhiên thế giới với hệ thống hang động đá vôi kỳ vĩ"
+      }
+    ],
+    "explanation": "Thiên nhiên miền Trung: **Trường Sơn** (núi dọc miền Trung), **Hoàng Sa - Trường Sa** (chủ quyền biển đảo), **Hải Vân** (ranh giới Huế - Đà Nẵng).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_031",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Duyên hải miền Trung",
+    "difficulty": "easy",
+    "question": "Những dân tộc nào cùng sinh sống lâu đời trên dải đất Duyên hải miền Trung?",
+    "options": [
+      "Chỉ có người Kinh",
+      "Kinh, Chăm, Thái, Mường, Gia Rai, Ê Đê, Ba Na...",
+      "Chỉ có người Hoa",
+      "Chỉ có người Mông"
+    ],
+    "correctIndex": 1,
+    "explanation": "Miền Trung là nơi hội tụ sinh sống của nhiều dân tộc: **Kinh, Chăm, Thái, Mường, Gia Rai, Ê Đê, Ba Na...**.",
+    "hint": "Cộng đồng các dân tộc anh em.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_032",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Hai đồng muối ven biển nổi tiếng nhất ở vùng Duyên hải miền Trung là gì?",
+    "options": [
+      "Quất Động và Vạn Phúc",
+      "Sa Huỳnh và Cà Ná",
+      "Bát Tràng và Đại Bái",
+      "Hạ Long và Đồ Sơn"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Sa Huỳnh (Quảng Ngãi) và Cà Ná (Ninh Thuận)** là hai vùng sản xuất muối nổi tiếng nhất.",
+    "hint": "Thuộc Quảng Ngãi và Ninh Thuận.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_30",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Nhờ nước biển có độ mặn cao, nhiều nắng và gió, ven biển miền Trung phát triển mạnh nghề ___.",
+    "options": [
+      "làm muối",
+      "trồng lúa nếp",
+      "nuôi cá tầm",
+      "trồng cao su"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "làm muối"
+    ],
+    "wordBank": [
+      "làm muối",
+      "trồng lúa nếp",
+      "nuôi cá tầm",
+      "trồng cao su"
+    ],
+    "explanation": "Ven biển miền Trung nắng gió chan hoà rất thuận lợi cho nghề **làm muối** (như Sa Huỳnh, Cà Ná).",
+    "hint": "Thu hoạch những hạt muối trắng từ nước biển.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_31",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Ở vùng đồi núi phía tây miền Trung, người dân phát triển trồng các cây công nghiệp lâu năm như ___ và hồ tiêu.",
+    "options": [
+      "cà phê",
+      "lúa nước",
+      "hoa hồng",
+      "rau bắp cải"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "cà phê"
+    ],
+    "wordBank": [
+      "cà phê",
+      "lúa nước",
+      "hoa hồng",
+      "rau bắp cải"
+    ],
+    "explanation": "Đất feralit vùng đồi núi dốc thích hợp trồng cây công nghiệp lâu năm giá trị như **cà phê**, hồ tiêu.",
+    "hint": "Loại cây cho hạt dùng làm thức uống thơm ngon nổi tiếng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_16",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Nối hoạt động kinh tế miền Trung với địa bàn/thế mạnh tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Nghề làm muối",
+        "right": "Phát triển mạnh ở các đồng muối lớn như Sa Huỳnh, Cà Ná"
+      },
+      {
+        "left": "Đánh bắt hải sản",
+        "right": "Có các ngư trường lớn, bờ biển dài nhiều tôm cá"
+      },
+      {
+        "left": "Trồng cây lâu năm",
+        "right": "Trồng cao su, cà phê, hồ tiêu vùng gò đồi phía tây"
+      },
+      {
+        "left": "Du lịch biển đảo",
+        "right": "Nổi tiếng với bãi biển Mỹ Khê, Nha Trang, Sầm Sơn"
+      }
+    ],
+    "explanation": "Kinh tế miền Trung: **Muối** (Cà Ná, Sa Huỳnh), **Hải sản** (ngư trường lớn), **Du lịch** (bãi biển đẹp).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_033",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Duyên hải miền Trung",
+    "difficulty": "easy",
+    "question": "Lễ hội Ka-tê là lễ hội truyền thống mùa thu đặc sắc nhất của đồng bào dân tộc nào?",
+    "options": [
+      "Đồng bào Mông",
+      "Đồng bào Chăm",
+      "Đồng bào Thái",
+      "Đồng bào Tày"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lễ hội Ka-tê là ngày hội lớn nhất của đồng bào dân tộc **Chăm** tổ chức tại tháp Chàm.",
+    "hint": "Đồng bào gìn giữ di sản đền tháp Po Klong Garai.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_034",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Ý nghĩa thiêng liêng của Lễ hội Rước cá Ông đối với đời sống ngư dân miền Trung là gì?",
+    "options": [
+      "Để săn bắt cá voi lớn",
+      "Tôn vinh loài cá voi luôn cứu trợ ngư dân vượt thiên tai giông bão, cầu bình an",
+      "Để bán đấu giá hải sản",
+      "Để ăn mừng kết thúc năm làm việc"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lễ hội nhằm **tôn vinh loài cá voi luôn cứu trợ ngư dân vượt qua thiên tai giông bão** khi đi biển.",
+    "hint": "Tục thờ thần Nam Hải.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_32",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Không gian văn hoá Cồng chiêng Tây Nguyên đã được UNESCO vinh danh là Kiệt tác di sản ___ của nhân loại.",
+    "options": [
+      "phi vật thể",
+      "thiên nhiên",
+      "vật thể",
+      "tư liệu"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "phi vật thể"
+    ],
+    "wordBank": [
+      "phi vật thể",
+      "thiên nhiên",
+      "vật thể",
+      "tư liệu"
+    ],
+    "explanation": "Cồng chiêng Tây Nguyên là Di sản văn hóa **phi vật thể** đại diện của nhân loại.",
+    "hint": "Di sản văn hoá về âm nhạc, diễn xướng truyền khẩu.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_33",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Lễ hội Rước cá ___ (cá voi) là lễ hội linh thiêng của ngư dân ven biển miền Trung cầu bình an khi ra khơi.",
+    "options": [
+      "Ông",
+      "Vàng",
+      "Chép",
+      "Heo"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Ông"
+    ],
+    "wordBank": [
+      "Ông",
+      "Vàng",
+      "Chép",
+      "Heo"
+    ],
+    "explanation": "Ngư dân miền Trung tôn kính gọi cá voi là cá **Ông** và tổ chức lễ hội Rước cá Ông trang trọng.",
+    "hint": "Loài cá voi hay giúp đỡ tàu thuyền vượt bão gió.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_17",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá ở vùng Duyên hải miền Trung",
+    "difficulty": "medium",
+    "question": "Nối lễ hội/công trình văn hoá miền Trung với cộng đồng dân cư tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Lễ hội Ka-tê",
+        "right": "Lễ hội mùa thu tưng bừng mừng năm mới của đồng bào Chăm"
+      },
+      {
+        "left": "Lễ hội Rước cá Ông",
+        "right": "Tục thờ cá voi cầu mưa thuận gió hòa của ngư dân duyên hải"
+      },
+      {
+        "left": "Nhà rông",
+        "right": "Ngôi nhà cộng đồng mái cao vút của các buôn làng Tây Nguyên"
+      },
+      {
+        "left": "Thành nhà Hồ",
+        "right": "Di sản kiến trúc đá độc đáo kiên cố ngàn năm tại Thanh Hóa"
+      }
+    ],
+    "explanation": "Văn hoá miền Trung: **Ka-tê** (người Chăm), **Rước cá Ông** (ngư dân ven biển), **Nhà rông** (buôn làng vùng cao).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_035",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Truyền thống yêu nước, cách mạng của đồng bào Bắc Trung Bộ và Nam Trung Bộ",
+    "difficulty": "easy",
+    "question": "Cao trào cách mạng hào hùng của công nông Nghệ An và Hà Tĩnh trong những năm 1930 - 1931 có tên là gì?",
+    "options": [
+      "Phong trào Cần Vương",
+      "Phong trào Xô viết Nghệ - Tĩnh",
+      "Phong trào Đông Kinh Nghĩa Thục",
+      "Khởi nghĩa Yên Thế"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cao trào **Xô viết Nghệ - Tĩnh** (1930 - 1931) đã thành lập chính quyền cách mạng công nông đầu tiên.",
+    "hint": "Gắn liền với quê hương Bác Hồ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_036",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Truyền thống yêu nước, cách mạng của đồng bào Bắc Trung Bộ và Nam Trung Bộ",
+    "difficulty": "medium",
+    "question": "Vị anh hùng người dân tộc Ba Na đã lãnh đạo buôn làng dùng cung tên đánh đuổi giặc Pháp là ai?",
+    "options": [
+      "Anh hùng N'Trang Lơng",
+      "Anh hùng Đinh Núp",
+      "Anh hùng Vừ A Dính",
+      "Anh hùng Kpa Klơng"
+    ],
+    "correctIndex": 1,
+    "explanation": "Anh hùng **Đinh Núp** (Anh hùng Núp làng Kông Hoa) là tấm gương bất khuất của buôn làng Tây Nguyên.",
+    "hint": "Nhân vật trong 'Đất nước đứng lên'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_34",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Truyền thống yêu nước, cách mạng của đồng bào Bắc Trung Bộ và Nam Trung Bộ",
+    "difficulty": "medium",
+    "question": "Cuộc khởi nghĩa ___ do cụ Phan Đình Phùng lãnh đạo là cuộc khởi nghĩa tiêu biểu nhất phong trào Cần Vương.",
+    "options": [
+      "Hương Khê",
+      "Ba Đình",
+      "Bãi Sậy",
+      "Yên Thế"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Hương Khê"
+    ],
+    "wordBank": [
+      "Hương Khê",
+      "Ba Đình",
+      "Bãi Sậy",
+      "Yên Thế"
+    ],
+    "explanation": "Khởi nghĩa **Hương Khê** (Hà Tĩnh) kéo dài hơn 10 năm dưới sự lãnh đạo tài ba của Phan Đình Phùng.",
+    "hint": "Căn cứ ở vùng núi ngàn Hà Tĩnh.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_35",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Truyền thống yêu nước, cách mạng của đồng bào Bắc Trung Bộ và Nam Trung Bộ",
+    "difficulty": "medium",
+    "question": "Anh hùng Đinh ___ đã lãnh đạo đồng bào Ba Na anh dũng dùng cung tên, bẫy đá đánh tan quân Pháp xâm lược.",
+    "options": [
+      "Núp",
+      "Bộ Lĩnh",
+      "Liêu",
+      "Thái Tổ"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Núp"
+    ],
+    "wordBank": [
+      "Núp",
+      "Bộ Lĩnh",
+      "Liêu",
+      "Thái Tổ"
+    ],
+    "explanation": "Anh hùng Đinh **Núp** (Anh hùng Núp làng Kông Hoa) là tấm gương sáng ngời của núi rừng Tây Nguyên.",
+    "hint": "Nhân vật trong tác phẩm 'Đất nước đứng lên'.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_18",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Truyền thống yêu nước, cách mạng của đồng bào Bắc Trung Bộ và Nam Trung Bộ",
+    "difficulty": "medium",
+    "question": "Nối anh hùng/phong trào cách mạng miền Trung với mốc son lịch sử tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Phan Bội Châu",
+        "right": "Nhà chí sĩ yêu nước khởi xướng phong trào Đông Du đầu thế kỉ XX"
+      },
+      {
+        "left": "Nguyễn Tất Thành",
+        "right": "Người thanh niên quê Nghệ An ra đi tìm đường cứu nước năm 1911"
+      },
+      {
+        "left": "Xô viết Nghệ - Tĩnh",
+        "right": "Phong trào cách mạng bùng cháy rực lửa năm 1930 - 1931"
+      },
+      {
+        "left": "Khởi nghĩa Hương Khê",
+        "right": "Cuộc khởi nghĩa oanh liệt nhất của phong trào Cần Vương"
+      }
+    ],
+    "explanation": "Truyền thống miền Trung: **Phan Bội Châu** (Đông Du), **Nguyễn Tất Thành** (cứu nước 1911), **Xô viết Nghệ Tĩnh** (1930-1931).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_037",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Cố đô Huế",
+    "difficulty": "easy",
+    "question": "Cố đô Huế từng là kinh đô của nước ta dưới triều đại phong kiến nào?",
+    "options": [
+      "Nhà Lý",
+      "Nhà Nguyễn",
+      "Nhà Trần",
+      "Nhà Hậu Lê"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cố đô Huế là kinh đô của nước ta dưới triều đại **nhà Nguyễn** từ năm 1802 đến năm 1945.",
+    "hint": "Triều đại phong kiến cuối cùng trong lịch sử Việt Nam.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_038",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Cố đô Huế",
+    "difficulty": "medium",
+    "question": "Loại hình nghệ thuật âm nhạc đỉnh cao của Cố đô Huế được UNESCO vinh danh là Di sản thế giới là gì?",
+    "options": [
+      "Đờn ca tài tử",
+      "Nhã nhạc cung đình Huế",
+      "Hát Quan họ",
+      "Hát Chèo"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Nhã nhạc cung đình Huế** là di sản văn hoá phi vật thể đầu tiên của Việt Nam được thế giới tôn vinh.",
+    "hint": "Âm nhạc bác học quý phái triều đình.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_36",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Cố đô Huế",
+    "difficulty": "medium",
+    "question": "Dòng sông ___ thơ mộng êm đềm chảy qua ôm trọn lấy nét trầm mặc cổ kính của Cố đô Huế.",
+    "options": [
+      "Hương",
+      "Hồng",
+      "Thu Bồn",
+      "Hậu"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Hương"
+    ],
+    "wordBank": [
+      "Hương",
+      "Hồng",
+      "Thu Bồn",
+      "Hậu"
+    ],
+    "explanation": "Sông **Hương** núi Ngự là hình ảnh biểu tượng gắn liền với vẻ đẹp thi vị của xứ Huế.",
+    "hint": "Dòng sông nước trong xanh tỏa hương thơm cỏ cây.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_37",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Cố đô Huế",
+    "difficulty": "medium",
+    "question": "Cố đô Huế từng là trung tâm chính trị, văn hóa của nước ta dưới triều đại nhà ___.",
+    "options": [
+      "Nguyễn",
+      "Lý",
+      "Trần",
+      "Lê"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Nguyễn"
+    ],
+    "wordBank": [
+      "Nguyễn",
+      "Lý",
+      "Trần",
+      "Lê"
+    ],
+    "explanation": "Triều nhà **Nguyễn** (1802 - 1945) là triều đại phong kiến cuối cùng đặt kinh đô tại Huế.",
+    "hint": "Triều đại phong kiến cuối cùng của Việt Nam.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_19",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Cố đô Huế",
+    "difficulty": "medium",
+    "question": "Nối di tích/di sản của Cố đô Huế với nét đặc sắc tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Chùa Thiên Mụ",
+        "right": "Ngôi cổ tự cổ kính soi bóng bên bờ sông Hương thơ mộng"
+      },
+      {
+        "left": "Kinh thành Huế",
+        "right": "Quần thể kiến trúc cung điện, lăng tẩm hoàng gia uy nghi"
+      },
+      {
+        "left": "Nhã nhạc cung đình",
+        "right": "Âm nhạc bác học đỉnh cao được UNESCO vinh danh di sản phi vật thể"
+      },
+      {
+        "left": "Núi Ngự Bình",
+        "right": "Ngọn núi xinh đẹp được chọn làm tấm bình phong che chở kinh thành"
+      }
+    ],
+    "explanation": "Cố đô Huế: **Chùa Thiên Mụ** (cổ tự), **Kinh thành Huế** (hoàng thành), **Nhã nhạc** (âm nhạc cung đình), **Núi Ngự** (bình phong).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_039",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Phố cổ Hội An",
+    "difficulty": "easy",
+    "question": "Đô thị cổ Hội An toạ lạc bên bờ hạ lưu con sông nào thuộc tỉnh Quảng Nam?",
+    "options": [
+      "Sông Hương",
+      "Sông Thu Bồn, tỉnh Quảng Nam",
+      "Sông Hồng",
+      "Sông Trà Khúc"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phố cổ Hội An toạ lạc bên dòng **sông Thu Bồn, tỉnh Quảng Nam**.",
+    "hint": "Thương cảng sầm uất thế kỉ XVI - XVII.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_040",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Phố cổ Hội An",
+    "difficulty": "medium",
+    "question": "Công trình kiến trúc giao thoa văn hoá độc đáo, biểu tượng thiêng liêng của thành phố Hội An là công trình nào?",
+    "options": [
+      "Cầu Rồng",
+      "Chùa Cầu (Cầu Nhật Bản)",
+      "Cầu Tràng Tiền",
+      "Chùa Thiên Mụ"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Chùa Cầu** là chiếc cầu ngói cổ do các thương nhân Nhật Bản xây dựng nối hai bờ kênh.",
+    "hint": "Cây cầu có mái ngói vắt qua con lạch nhỏ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_38",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Phố cổ Hội An",
+    "difficulty": "medium",
+    "question": "Đô thị cổ Hội An nằm ở vùng hạ lưu dòng sông ___ thuộc tỉnh Quảng Nam.",
+    "options": [
+      "Thu Bồn",
+      "Hương",
+      "Hồng",
+      "Trà Khúc"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Thu Bồn"
+    ],
+    "wordBank": [
+      "Thu Bồn",
+      "Hương",
+      "Hồng",
+      "Trà Khúc"
+    ],
+    "explanation": "Phố cổ Hội An nằm êm ả bên hạ lưu dòng sông **Thu Bồn** tỉnh Quảng Nam.",
+    "hint": "Dòng sông lớn của xứ Quảng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_39",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Phố cổ Hội An",
+    "difficulty": "medium",
+    "question": "Chùa ___ là công trình kiến trúc mái ngói độc đáo do các thương nhân Nhật Bản xây dựng nối hai bờ kênh.",
+    "options": [
+      "Cầu",
+      "Một Cột",
+      "Thiên Mụ",
+      "Bái Đính"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Cầu"
+    ],
+    "wordBank": [
+      "Cầu",
+      "Một Cột",
+      "Thiên Mụ",
+      "Bái Đính"
+    ],
+    "explanation": "Chùa **Cầu** (Cầu Nhật Bản) là biểu tượng lịch sử văn hoá thiêng liêng của Hội An.",
+    "hint": "Một cây cầu cổ có mái ngói che chở ngôi chùa nhỏ ở giữa.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_20",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Phố cổ Hội An",
+    "difficulty": "medium",
+    "question": "Nối công trình kiến trúc cổ ở Hội An với đặc điểm lịch sử:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Chùa Cầu",
+        "right": "Cây cầu gỗ lợp ngói âm dương do thương nhân Nhật Bản dựng thế kỉ XVII"
+      },
+      {
+        "left": "Hội quán Phúc Kiến",
+        "right": "Nơi thờ tự và hội họp hoa lệ của cộng đồng người Hoa buôn bán xưa"
+      },
+      {
+        "left": "Nhà cổ Tấn Ký",
+        "right": "Ngôi nhà gỗ hình ống sâu dài kết hợp kiến trúc Việt - Trung - Nhật"
+      },
+      {
+        "left": "Sông Thu Bồn",
+        "right": "Tuyến đường thủy đưa thuyền buôn quốc tế cập bến thương cảng Hội An"
+      }
+    ],
+    "explanation": "Hội An: **Chùa Cầu** (thương nhân Nhật), **Hội quán Phúc Kiến** (thương nhân Hoa), **Nhà cổ Tấn Ký** (kiến trúc hình ống).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_041",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lễ hội Cồng chiêng Tây Nguyên",
+    "difficulty": "easy",
+    "question": "Trong đời sống tâm linh của người Tây Nguyên, tiếng cồng chiêng có ý nghĩa sâu sắc gì?",
+    "options": [
+      "Chỉ là món đồ giải trí cho trẻ nhỏ",
+      "Là tiếng nói tâm hồn con người, gắn bó mật thiết từ lúc sinh ra đến khi qua đời",
+      "Chỉ dùng khi có giặc ngoại xâm",
+      "Dùng để thông báo giờ giấc"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cồng chiêng **là tiếng nói tâm hồn con người, gắn bó mật thiết từ lúc sinh ra đến khi qua đời**.",
+    "hint": "Gắn liền với chu kỳ mùa màng và vòng đời con người.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_042",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lễ hội Cồng chiêng Tây Nguyên",
+    "difficulty": "medium",
+    "question": "Kiệt tác văn hoá phi vật thể nào của Việt Nam được UNESCO vinh danh vào năm 2005?",
+    "options": [
+      "Không gian văn hoá Cồng chiêng Tây Nguyên",
+      "Hát Then",
+      "Dân ca Ví Giặm",
+      "Đờn ca tài tử"
+    ],
+    "correctIndex": 0,
+    "explanation": "Năm 2005, UNESCO đã công nhận **Không gian văn hoá Cồng chiêng Tây Nguyên** là Kiệt tác di sản nhân loại.",
+    "hint": "Âm thanh hùng tráng của đại ngàn Tây Nguyên.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_40",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lễ hội Cồng chiêng Tây Nguyên",
+    "difficulty": "medium",
+    "question": "Cồng chiêng là nhạc cụ thiêng liêng gắn bó mật thiết với đồng bào các dân tộc như Gia Rai, Ba Na, ___...",
+    "options": [
+      "Ê Đê",
+      "Kinh",
+      "Mông",
+      "Tày"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Ê Đê"
+    ],
+    "wordBank": [
+      "Ê Đê",
+      "Kinh",
+      "Mông",
+      "Tày"
+    ],
+    "explanation": "Cồng chiêng gắn liền với đời sống các dân tộc **Ê Đê**, Gia Rai, Ba Na, Mạ, Xơ Đăng...",
+    "hint": "Dân tộc thiểu số cư trú đông đảo ở Đắk Lắk.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_41",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lễ hội Cồng chiêng Tây Nguyên",
+    "difficulty": "medium",
+    "question": "Năm ___, Không gian văn hóa Cồng chiêng Tây Nguyên được UNESCO công nhận là Kiệt tác di sản nhân loại.",
+    "options": [
+      "2005",
+      "1999",
+      "2010",
+      "2015"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "2005"
+    ],
+    "wordBank": [
+      "2005",
+      "1999",
+      "2010",
+      "2015"
+    ],
+    "explanation": "Năm **2005**, Không gian văn hóa Cồng chiêng Tây Nguyên chính thức được UNESCO công nhận.",
+    "hint": "Những năm đầu của thế kỉ XXI.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_21",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Lễ hội Cồng chiêng Tây Nguyên",
+    "difficulty": "medium",
+    "question": "Nối nghi lễ truyền thống Tây Nguyên với tiếng cồng chiêng rộn rã:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Nghi lễ Ăn cơm mới",
+        "right": "Nghi lễ tạ ơn thần linh ban mùa màng bội thu của người Ê Đê"
+      },
+      {
+        "left": "Nghi lễ Sạ lúa",
+        "right": "Nghi lễ cầu cho hạt thóc nảy mầm tươi tốt của người Ba Na"
+      },
+      {
+        "left": "Lễ hội Đua voi",
+        "right": "Hội xuân thi tài dũng cảm, thuần dưỡng voi rừng ở Buôn Đôn"
+      },
+      {
+        "left": "Lễ Thổi tai",
+        "right": "Nghi lễ đón thành viên mới chào đời chúc phúc khỏe mạnh"
+      }
+    ],
+    "explanation": "Cồng chiêng Tây Nguyên: **Ăn cơm mới** (Ê Đê), **Sạ lúa** (Ba Na), **Đua voi** (Buôn Đôn), **Thổi tai** (cho trẻ sơ sinh).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_043",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Nam Bộ",
+    "difficulty": "easy",
+    "question": "Vùng Nam Bộ có đặc điểm khí hậu nổi bật nào?",
+    "options": [
+      "Có mùa đông giá rét buốt",
+      "Nhiệt độ cao quanh năm, chia hai mùa mưa và mùa khô sâu sắc",
+      "Quanh năm lạnh có tuyết rơi",
+      "Khí hậu khô hạn hoang mạc"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khí hậu Nam Bộ mang tính chất cận xích đạo: **nhiệt độ cao quanh năm, chia hai mùa mưa và mùa khô sâu sắc**.",
+    "hint": "Hai mùa mưa và nắng rõ rệt.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_044",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Loại đất chiếm diện tích lớn ở vùng đồng bằng Nam Bộ, rất thích hợp trồng lúa và cây ăn quả là đất gì?",
+    "options": [
+      "Đất feralit đỏ",
+      "Đất cát pha ven biển",
+      "Đất phù sa màu mỡ phì nhiêu",
+      "Đất xói mòn"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đồng bằng Nam Bộ màu mỡ nhờ **đất phù sa phì nhiêu** do sông Tiền và sông Hậu bồi đắp.",
+    "hint": "Đất do phù sa sông Cửu Long bồi tụ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_42",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Đỉnh núi cao nhất vùng Nam Bộ với độ cao 986 mét là đỉnh núi Bà ___.",
+    "options": [
+      "Đen",
+      "Nà",
+      "Rá",
+      "Chứa Chan"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Đen"
+    ],
+    "wordBank": [
+      "Đen",
+      "Nà",
+      "Rá",
+      "Chứa Chan"
+    ],
+    "explanation": "Núi Bà **Đen** (Tây Ninh) cao 986 m được mệnh danh là nóc nhà của vùng đất Đông Nam Bộ.",
+    "hint": "Ngọn núi nổi tiếng ở tỉnh Tây Ninh.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_43",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Đồng bằng Nam Bộ do phù sa của hệ thống sông Đồng Nai và sông ___ bồi đắp màu mỡ.",
+    "options": [
+      "Cửu Long",
+      "Hồng",
+      "Hương",
+      "Mã"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Cửu Long"
+    ],
+    "wordBank": [
+      "Cửu Long",
+      "Hồng",
+      "Hương",
+      "Mã"
+    ],
+    "explanation": "Sông **Cửu Long** (gồm sông Tiền và sông Hậu) bồi đắp lượng phù sa khổng lồ cho đồng bằng.",
+    "hint": "Chín nhánh sông rồng đổ ra biển lớn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_22",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thiên nhiên vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Nối đặc điểm thiên nhiên Nam Bộ với vùng đất tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Đất phù sa ngọt",
+        "right": "Màu mỡ phì nhiêu ven sông Tiền, sông Hậu thuận lợi trồng lúa"
+      },
+      {
+        "left": "Đất ba-dan và đất xám",
+        "right": "Phân bố nhiều ở Đông Nam Bộ, rất hợp trồng cao su, điều, hồ tiêu"
+      },
+      {
+        "left": "Khí hậu",
+        "right": "Nhiệt độ cao quanh năm, có 2 mùa mưa và mùa khô sâu sắc"
+      },
+      {
+        "left": "Hệ sinh thái rừng ngập mặn",
+        "right": "Phát triển mạnh ở ven biển Cà Mau với rừng đước, tràm bạt ngàn"
+      }
+    ],
+    "explanation": "Thiên nhiên Nam Bộ: **Phù sa ngọt** (ven sông Cửu Long), **Đất ba-dan** (Đông Nam Bộ trồng cao su), **Rừng ngập mặn** (rừng đước Cà Mau).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_045",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Nam Bộ",
+    "difficulty": "easy",
+    "question": "Những dân tộc nào cùng chung sống lâu đời và gắn bó đoàn kết ở vùng Nam Bộ?",
+    "options": [
+      "Chỉ có người Kinh",
+      "Người Kinh, người Khơ-me, người Hoa, người Chăm",
+      "Chỉ có người Tày và Nùng",
+      "Chỉ có người Mông"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ở Nam Bộ, **người Kinh, người Khơ-me, người Hoa, người Chăm** cùng chung sống hoà thuận từ lâu đời.",
+    "hint": "Bốn dân tộc đông đúc tiêu biểu ở miền Nam.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_046",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Ngành công nghiệp khai thác khoáng sản mũi nhọn ở vùng thềm lục địa Nam Bộ là ngành gì?",
+    "options": [
+      "Khai thác than đá",
+      "Khai thác quặng sắt",
+      "Khai thác dầu mỏ và khí đốt tự nhiên",
+      "Khai thác bô-xít"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thềm lục địa Bà Rịa - Vũng Tàu phát triển mạnh ngành **khai thác dầu mỏ và khí đốt tự nhiên**.",
+    "hint": "Vàng đen ngoài khơi biển Nam Bộ.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_44",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Đồng bằng sông Cửu Long là vựa lúa và vựa thuỷ hải sản lớn ___ của cả nước.",
+    "options": [
+      "nhất",
+      "nhì",
+      "ba",
+      "tư"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "nhất"
+    ],
+    "wordBank": [
+      "nhất",
+      "nhì",
+      "ba",
+      "tư"
+    ],
+    "explanation": "Đồng bằng sông Cửu Long là vựa lúa, vùng nuôi trồng xuất khẩu thuỷ sản lớn **nhất** nước ta.",
+    "hint": "Đứng đầu cả nước về sản lượng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_45",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Vùng công nghiệp phát triển sôi động và thu hút vốn đầu tư lớn nhất Nam Bộ là vùng ___.",
+    "options": [
+      "Đông Nam Bộ",
+      "Tây Nam Bộ",
+      "Bắc Trung Bộ",
+      "Tây Nguyên"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Đông Nam Bộ"
+    ],
+    "wordBank": [
+      "Đông Nam Bộ",
+      "Tây Nam Bộ",
+      "Bắc Trung Bộ",
+      "Tây Nguyên"
+    ],
+    "explanation": "Vùng **Đông Nam Bộ** (gồm TP.HCM, Bình Dương, Đồng Nai, Bà Rịa - Vũng Tàu) là trung tâm công nghiệp hàng đầu.",
+    "hint": "Nơi có TP. Hồ Chí Minh và các trung tâm công nghiệp lớn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_23",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Dân cư và hoạt động sản xuất ở vùng Nam Bộ",
+    "difficulty": "medium",
+    "question": "Nối hoạt động sản xuất thế mạnh ở Nam Bộ với đặc trưng tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Trồng lúa nước",
+        "right": "Đồng bằng sông Cửu Long sản xuất và xuất khẩu gạo lớn nhất cả nước"
+      },
+      {
+        "left": "Nuôi trồng thuỷ sản",
+        "right": "Bè nuôi cá tra, cá ba sa và vuông tôm xuất khẩu giá trị cao"
+      },
+      {
+        "left": "Khai thác dầu khí",
+        "right": "Khai thác dầu mỏ và khí đốt ở thềm lục địa thềm biển Bà Rịa - Vũng Tàu"
+      },
+      {
+        "left": "Chợ nổi trên sông",
+        "right": "Hình thức giao thương buôn bán nông sản độc đáo trên ghe thuyền"
+      }
+    ],
+    "explanation": "Sản xuất Nam Bộ: **Lúa gạo** (vựa lúa lớn nhất), **Thuỷ sản** (cá tra, tôm), **Dầu khí** (Vũng Tàu), **Chợ nổi** (buôn bán trên sông).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_047",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá và truyền thống yêu nước, cách mạng của đồng bào Nam Bộ",
+    "difficulty": "easy",
+    "question": "Trang phục truyền thống mộc mạc, gần gũi của người dân lao động Nam Bộ là trang phục nào?",
+    "options": [
+      "Áo dài gấm thêu hoa",
+      "Bộ quần áo bà ba giản dị kết hợp chiếc khăn rằn kẻ ô",
+      "Váy dạ hội phương Tây",
+      "Áo chàm vạt ngắn"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Bộ quần áo bà ba giản dị kết hợp chiếc khăn rằn kẻ ô** là trang phục truyền thống của người dân Nam Bộ.",
+    "hint": "Áo bà ba và khăn rằn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_048",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá và truyền thống yêu nước, cách mạng của đồng bào Nam Bộ",
+    "difficulty": "medium",
+    "question": "Vị anh hùng dân tộc nào đã khẳng định câu nói bất hủ: 'Bao giờ người Tây nhổ hết cỏ nước Nam thì mới hết người Nam đánh Tây'?",
+    "options": [
+      "Trương Định",
+      "Thủ Khoa Huân",
+      "Anh hùng dũng cảm Nguyễn Trung Trực",
+      "Nguyễn Tri Phương"
+    ],
+    "correctIndex": 2,
+    "explanation": "Câu nói bất hủ thể hiện khí phách kiên cường của **Anh hùng dũng cảm Nguyễn Trung Trực**.",
+    "hint": "Người chỉ huy đốt cháy tàu Ét-pê-răng trên sông Nhật Tảo.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_46",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá và truyền thống yêu nước, cách mạng của đồng bào Nam Bộ",
+    "difficulty": "medium",
+    "question": "Trang phục truyền thống mộc mạc gắn liền với người dân lao động Nam Bộ là bộ quần áo bà ba và chiếc ___ rằn.",
+    "options": [
+      "khăn",
+      "nón",
+      "dây",
+      "áo"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "khăn"
+    ],
+    "wordBank": [
+      "khăn",
+      "nón",
+      "dây",
+      "áo"
+    ],
+    "explanation": "Bộ áo bà ba và chiếc **khăn** rằn kẻ ô là biểu tượng mộc mạc, gần gũi của người dân sông nước Nam Bộ.",
+    "hint": "Chiếc khăn kẻ ô đen trắng vắt trên vai.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_47",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá và truyền thống yêu nước, cách mạng của đồng bào Nam Bộ",
+    "difficulty": "medium",
+    "question": "Do lòng dũng cảm bất khuất trong kháng chiến, Nam Bộ vinh dự được Bác Hồ tặng danh hiệu '___ Tổ quốc'.",
+    "options": [
+      "Thành đồng",
+      "Bức tường",
+      "Pháo đài",
+      "Ngọn cờ"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Thành đồng"
+    ],
+    "wordBank": [
+      "Thành đồng",
+      "Bức tường",
+      "Pháo đài",
+      "Ngọn cờ"
+    ],
+    "explanation": "Chủ tịch Hồ Chí Minh đã trao tặng nhân dân Nam Bộ danh hiệu vẻ vang: '**Thành đồng** Tổ quốc'.",
+    "hint": "Thể hiện sự kiên trung, bất khuất đi đầu chống giặc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_24",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Một số nét văn hoá và truyền thống yêu nước, cách mạng của đồng bào Nam Bộ",
+    "difficulty": "medium",
+    "question": "Nối anh hùng yêu nước kháng chiến Nam Bộ với chiến công bất tử:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Trương Định",
+        "right": "Được nhân dân tôn là 'Bình Tây Đại Nguyên soái' dựng cờ khởi nghĩa"
+      },
+      {
+        "left": "Nguyễn Trung Trực",
+        "right": "Chỉ huy nghĩa quân đốt cháy tàu giặc Ét-pê-răng trên sông Nhật Tảo"
+      },
+      {
+        "left": "Nguyễn Thị Định",
+        "right": "Nữ tướng lãnh đạo phong trào Đồng khởi Bến Tre nổi dậy năm 1960"
+      },
+      {
+        "left": "Nhà ở vùng sông nước",
+        "right": "Nhà sàn, nhà bè nổi ven kênh rạch thích nghi mùa nước nổi"
+      }
+    ],
+    "explanation": "Anh hùng Nam Bộ: **Trương Định** (Bình Tây Đại Nguyên soái), **Nguyễn Trung Trực** (đốt tàu giặc), **Nguyễn Thị Định** (Đồng khởi Bến Tre).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_049",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thành phố Hồ Chí Minh",
+    "difficulty": "easy",
+    "question": "Thời khắc lịch sử xe tăng giải phóng húc đổ cổng chính Dinh Độc Lập diễn ra vào lúc nào?",
+    "options": [
+      "Lúc 8 giờ sáng ngày 30 tháng 4 năm 1975",
+      "Lúc 11 giờ 30 phút ngày 30 tháng 4 năm 1975",
+      "Lúc 12 giờ đêm ngày 1 tháng 5 năm 1975",
+      "Lúc 17 giờ chiều ngày 2 tháng 9 năm 1975"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thời khắc lịch sử non sông thu về một mối là **lúc 11 giờ 30 phút ngày 30 tháng 4 năm 1975**.",
+    "hint": "Trưa ngày 30 tháng 4 năm 1975.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_050",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thành phố Hồ Chí Minh",
+    "difficulty": "medium",
+    "question": "Sự kiện lịch sử Nguyễn Tất Thành ra đi tìm đường cứu nước tại Bến Nhà Rồng diễn ra vào ngày tháng năm nào?",
+    "options": [
+      "Ngày 19 tháng 5 năm 1890",
+      "Ngày 2 tháng 9 năm 1945",
+      "Ngày 5 tháng 6 năm 1911 lừng danh",
+      "Ngày 3 tháng 2 năm 1930"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bác Hồ rời bến cảng Nhà Rồng trên con tàu Đô đốc La-tu-sơ Tơ-rê-vin vào **ngày 5 tháng 6 năm 1911**.",
+    "hint": "Ngày Bác Hồ ra đi tìm đường cứu nước.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_48",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thành phố Hồ Chí Minh",
+    "difficulty": "medium",
+    "question": "Ngày 5 tháng 6 năm 1911, từ Bến cảng ___, người thanh niên Nguyễn Tất Thành đã ra đi tìm đường cứu nước.",
+    "options": [
+      "Nhà Rồng",
+      "Bạch Đằng",
+      "Bến Thành",
+      "Cần Giờ"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Nhà Rồng"
+    ],
+    "wordBank": [
+      "Nhà Rồng",
+      "Bạch Đằng",
+      "Bến Thành",
+      "Cần Giờ"
+    ],
+    "explanation": "Ngày 5/6/1911, Bác Hồ (Nguyễn Tất Thành) xuất dương tìm đường cứu nước từ Bến cảng **Nhà Rồng**.",
+    "hint": "Di tích lịch sử nổi tiếng bên bờ sông Sài Gòn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_49",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thành phố Hồ Chí Minh",
+    "difficulty": "medium",
+    "question": "Trưa ngày 30 tháng 4 năm 1975, xe tăng giải phóng húc đổ cổng Dinh ___ ghi dấu mốc thống nhất đất nước.",
+    "options": [
+      "Độc Lập",
+      "Thống Nhất",
+      "Gia Định",
+      "Hội trường"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Độc Lập"
+    ],
+    "wordBank": [
+      "Độc Lập",
+      "Thống Nhất",
+      "Gia Định",
+      "Hội trường"
+    ],
+    "explanation": "Đúng 11 giờ 30 phút trưa ngày 30/4/1975, cờ cách mạng tung bay trên nóc Dinh **Độc Lập**.",
+    "hint": "Tòa dinh thự lịch sử trung tâm Quận 1.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_25",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thành phố Hồ Chí Minh",
+    "difficulty": "medium",
+    "question": "Nối địa danh lịch sử - văn hóa tại Thành phố Hồ Chí Minh với ý nghĩa tiêu biểu:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Bến Nhà Rồng",
+        "right": "Nơi người thanh niên yêu nước Nguyễn Tất Thành ra đi tìm đường cứu nước năm 1911"
+      },
+      {
+        "left": "Dinh Độc Lập",
+        "right": "Di tích lịch sử chứng kiến giờ phút đại thắng mùa xuân giải phóng miền Nam 30/4/1975"
+      },
+      {
+        "left": "Chợ Bến Thành",
+        "right": "Biểu tượng văn hoá thương mại giao thương sầm uất lâu đời của thành phố"
+      },
+      {
+        "left": "Đại học Quốc gia TP.HCM",
+        "right": "Trung tâm đào tạo đại học và nghiên cứu khoa học công nghệ hàng đầu"
+      }
+    ],
+    "explanation": "Địa danh TP.HCM: **Bến Nhà Rồng** (Bác Hồ ra đi tìm đường cứu nước), **Dinh Độc Lập** (30/4/1975), **Chợ Bến Thành** (thương mại).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_ord_05",
+    "questionType": "ordering",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Thành phố Hồ Chí Minh",
+    "difficulty": "medium",
+    "question": "Sắp xếp theo thứ tự thời gian các tên gọi lịch sử của vùng đất Thành phố Hồ Chí Minh:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Gia Định",
+      "Sài Gòn",
+      "Sài Gòn - Chợ Lớn",
+      "Thành phố Hồ Chí Minh (từ 1976)"
+    ],
+    "explanation": "Tiến trình tên gọi: **Gia Định → Sài Gòn → Sài Gòn - Chợ Lớn → Thành phố Hồ Chí Minh**.",
+    "hint": "Sắp xếp theo đúng trình tự tự nhiên hoặc tiến trình thời gian từ trước đến sau.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_051",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Địa đạo Củ Chi",
+    "difficulty": "easy",
+    "question": "Công dụng độc đáo của chiếc Bếp Hoàng Cầm trong hệ thống địa đạo Củ Chi là gì?",
+    "options": [
+      "Dùng để sưởi ấm mùa đông",
+      "Giúp nấu chín thức ăn ban ngày tản mỏng làn khói dưới lòng ngầm, tránh địch phát hiện căn cứ",
+      "Dùng để đun nước phát điện",
+      "Dùng để chế tạo vũ khí nổ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bếp Hoàng Cầm có hệ thống rãnh tản khói **giúp nấu chín thức ăn ban ngày tản mỏng làn khói, tránh địch phát hiện**.",
+    "hint": "Nấu ăn không khói dưới hầm ngầm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_052",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Địa đạo Củ Chi",
+    "difficulty": "medium",
+    "question": "Danh hiệu vẻ vang mà nhân dân cả nước phong tặng cho vùng đất kháng chiến Củ Chi anh hùng là gì?",
+    "options": [
+      "Thành phố hoa phượng đỏ",
+      "Thủ đô ngàn năm văn hiến",
+      "'Đất thép thành đồng' oai hùng rực lửa",
+      "Vương quốc tôm cá"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mảnh đất Củ Chi vinh dự được trao tặng danh hiệu '**Đất thép thành đồng**'.",
+    "hint": "Tượng trưng cho sự kiên cường không gì phá vỡ nổi.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_50",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Địa đạo Củ Chi",
+    "difficulty": "medium",
+    "question": "Địa đạo Củ Chi là công trình quân sự dưới lòng đất độc đáo được mệnh danh là 'Đất thép ___'.",
+    "options": [
+      "thành đồng",
+      "kim cương",
+      "anh hùng",
+      "kiên cường"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "thành đồng"
+    ],
+    "wordBank": [
+      "thành đồng",
+      "kim cương",
+      "anh hùng",
+      "kiên cường"
+    ],
+    "explanation": "Vùng đất kháng chiến Củ Chi được nhân dân cả nước phong tặng danh hiệu '**Đất thép thành đồng**'.",
+    "hint": "Cụm từ 4 chữ ca ngợi vùng đất anh dũng kiên cường.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_51",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Địa đạo Củ Chi",
+    "difficulty": "medium",
+    "question": "Bếp ___ là sáng chế bếp dã chiến tài tình dưới lòng đất giúp nấu nướng mà không bốc khói lên mặt đất.",
+    "options": [
+      "Hoàng Cầm",
+      "Nguyễn Du",
+      "Trương Định",
+      "Nguyễn Trung Trực"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Hoàng Cầm"
+    ],
+    "wordBank": [
+      "Hoàng Cầm",
+      "Nguyễn Du",
+      "Trương Định",
+      "Nguyễn Trung Trực"
+    ],
+    "explanation": "Bếp **Hoàng Cầm** có hệ thống rãnh tản khói mỏng dưới lòng đất, giúp tránh máy bay địch phát hiện.",
+    "hint": "Mang tên người chiến sĩ nuôi quân Hoàng Cầm.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_26",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Địa đạo Củ Chi",
+    "difficulty": "medium",
+    "question": "Nối bộ phận cấu trúc của Địa đạo Củ Chi với chức năng chiến đấu tương ứng:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Đường xương sống",
+        "right": "Trục đường hầm ngầm chính nối các nhánh hầm và công trình phụ"
+      },
+      {
+        "left": "Nắp hầm bí mật",
+        "right": "Ngụy trang khéo léo để chiến sĩ lên xuống cơ động tránh địch"
+      },
+      {
+        "left": "Bếp Hoàng Cầm",
+        "right": "Hệ thống hầm bếp tản khói nấu chín thức ăn ban ngày dưới lòng đất"
+      },
+      {
+        "left": "Miệng giếng thông khí",
+        "right": "Ngụy trang dạng tổ mối trên mặt đất để lấy không khí thở"
+      }
+    ],
+    "explanation": "Địa đạo Củ Chi: **Đường xương sống** (trục hầm chính), **Nắp hầm** (ngụy trang kín đáo), **Bếp Hoàng Cầm** (tản khói), **Miệng giếng** (tổ mối lấy khí).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_053",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập cuối năm học môn Lịch sử và Địa lí",
+    "difficulty": "easy",
+    "question": "Loại hình nghệ thuật âm nhạc đỉnh cao của Cố đô Huế được UNESCO vinh danh là gì?",
+    "options": [
+      "Đờn ca tài tử",
+      "Nhã nhạc cung đình Huế",
+      "Dân ca Quan họ",
+      "Hát Xoan Phú Thọ"
+    ],
+    "correctIndex": 1,
+    "explanation": "**Nhã nhạc cung đình Huế** là di sản văn hoá phi vật thể thế giới của xứ Huế.",
+    "hint": "Âm nhạc cung đình triều Nguyễn.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mc_054",
+    "questionType": "multiple_choice",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập cuối năm học môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Địa danh lịch sử nào tại TP. Hồ Chí Minh ghi dấu sự kiện người thanh niên Nguyễn Tất Thành xuất dương cứu nước?",
+    "options": [
+      "Chợ Bến Thành",
+      "Dinh Độc Lập",
+      "Bến cảng Nhà Rồng - Bảo tàng Hồ Chí Minh",
+      "Củ Chi đất thép"
+    ],
+    "correctIndex": 2,
+    "explanation": "**Bến cảng Nhà Rồng - Bảo tàng Hồ Chí Minh** là nơi Bác Hồ ra đi tìm đường cứu nước năm 1911.",
+    "hint": "Toà nhà có hình hai con rồng chầu mặt trăng trên nóc.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_52",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập cuối năm học môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Vườn quốc gia ___ ở Quảng Bình là Di sản thiên nhiên thế giới nổi tiếng với hệ thống hang động tráng lệ.",
+    "options": [
+      "Phong Nha - Kẻ Bàng",
+      "Cúc Phương",
+      "Ba Bể",
+      "Cát Tiên"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Phong Nha - Kẻ Bàng"
+    ],
+    "wordBank": [
+      "Phong Nha - Kẻ Bàng",
+      "Cúc Phương",
+      "Ba Bể",
+      "Cát Tiên"
+    ],
+    "explanation": "Vườn quốc gia **Phong Nha - Kẻ Bàng** sở hữu động Phong Nha, Sơn Đoòng nổi tiếng thế giới.",
+    "hint": "Thuộc tỉnh Quảng Bình.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_fil_53",
+    "questionType": "fill_in_blank",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập cuối năm học môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Biểu tượng tâm linh cổ kính trầm mặc soi bóng bên sông Hương của xứ Huế là chùa ___.",
+    "options": [
+      "Thiên Mụ",
+      "Cầu",
+      "Một Cột",
+      "Bái Đính"
+    ],
+    "correctIndex": 0,
+    "blankAnswers": [
+      "Thiên Mụ"
+    ],
+    "wordBank": [
+      "Thiên Mụ",
+      "Cầu",
+      "Một Cột",
+      "Bái Đính"
+    ],
+    "explanation": "Chùa **Thiên Mụ** với tháp Phước Duyên hình bát giác là danh lam cổ tự nổi tiếng nhất xứ Huế.",
+    "hint": "Cổ tự có tháp cao 7 tầng bên bờ sông Hương.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_mat_27",
+    "questionType": "matching",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập cuối năm học môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Nối các biểu tượng di sản tiêu biểu với các vùng miền trên khắp đất nước Việt Nam:",
+    "options": [],
+    "correctIndex": 0,
+    "matchingPairs": [
+      {
+        "left": "Không gian Cồng chiêng",
+        "right": "Di sản văn hóa phi vật thể kiệt tác của đồng bào Tây Nguyên"
+      },
+      {
+        "left": "Cố đô Huế, Phố cổ Hội An",
+        "right": "Những Di sản văn hóa thế giới cổ kính rực rỡ vùng Duyên hải miền Trung"
+      },
+      {
+        "left": "Áo bà ba và khăn rằn",
+        "right": "Nét trang phục truyền thống mộc mạc tần tảo vùng đất Nam Bộ"
+      },
+      {
+        "left": "Địa đạo Củ Chi",
+        "right": "Hệ thống thành lũy ngầm oai hùng của vùng Đất thép thành đồng"
+      }
+    ],
+    "explanation": "Ôn tập tổng kết: **Cồng chiêng** (Tây Nguyên), **Cố đô Huế & Hội An** (miền Trung), **Áo bà ba khăn rằn** (Nam Bộ), **Địa đạo Củ Chi** (Nam Bộ).",
+    "hint": "Hãy đọc kỹ thông tin từng vế để nối đúng các cặp đặc điểm tương ứng.",
+    "lang": "vi-VN"
+  },
+  {
+    "id": "lsdl4_ord_06",
+    "questionType": "ordering",
+    "subjectId": "lich_su_dia_li",
+    "grade": 4,
+    "curriculum": "Kết nối tri thức",
+    "topic": "Ôn tập cuối năm học môn Lịch sử và Địa lí",
+    "difficulty": "medium",
+    "question": "Sắp xếp đúng thứ tự các vùng miền của Việt Nam từ Bắc vào Nam theo hành trình đất nước:",
+    "options": [],
+    "correctIndex": 0,
+    "orderingItems": [
+      "Trung du và miền núi Bắc Bộ",
+      "Đồng bằng Bắc Bộ",
+      "Duyên hải miền Trung",
+      "Tây Nguyên",
+      "Nam Bộ"
+    ],
+    "explanation": "Hành trình từ Bắc vào Nam: **Trung du miền núi Bắc Bộ → Đồng bằng Bắc Bộ → Duyên hải miền Trung → Tây Nguyên → Nam Bộ**.",
+    "hint": "Sắp xếp theo đúng trình tự tự nhiên hoặc tiến trình thời gian từ trước đến sau.",
+    "lang": "vi-VN"
+  }
+]
